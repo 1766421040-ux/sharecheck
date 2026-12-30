@@ -2,6 +2,8 @@
 
 [中文](README.md) · **English** · [Offline reproduction](docs/REPRODUCE.md) · [SQL interface](docs/CONTRACT.md)
 
+**[Probe a citation (Chinese demo)](https://1766421040-ux.github.io/1766421040-ux/replay/sharecheck-sql.html)** · [Model rewrites](https://1766421040-ux.github.io/1766421040-ux/replay/sharecheck.html) · [All projects](https://1766421040-ux.github.io/1766421040-ux/?lang=en#projects)
+
 ShareCheck audits how handwritten or model-generated SQLite queries allocate citations to institutions. Choose a counting rule and it shows **which paper would change a report incorrectly if it received one more citation, and by how much**. The check applies to additive reports with fixed papers, authorships and affiliations.
 
 In the economics snapshot, [W7253587036](https://openalex.org/W7253587036) has no recorded authorships and zero citations. A [handwritten query](examples/no_empty.sql) drops it in an inner join. Other papers still contribute to the unknown institution, so **every current institutional total matches**. Give just this paper one more citation and the unknown group's total should rise from 1443/14 to 1457/14. The query stays at 1443/14.

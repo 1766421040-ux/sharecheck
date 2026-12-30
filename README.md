@@ -2,6 +2,8 @@
 
 **中文** · [English](README.en.md) · [离线复算](docs/REPRODUCE.md) · [SQL 接口](docs/CONTRACT.md)
 
+**[在线演示 · 模拟增加一次引用](https://1766421040-ux.github.io/1766421040-ux/replay/sharecheck-sql.html)** · [模型改稿对照](https://1766421040-ux.github.io/1766421040-ux/replay/sharecheck.html) · [全部项目](https://1766421040-ux.github.io/1766421040-ux/#projects)
+
 ShareCheck 帮你验收手写或模型生成的 SQLite 查询。选定机构计数口径后，它逐篇核对份额，指出**哪篇论文再多一次引用，会让哪家机构少记或多记多少**。这项检查适用于论文、署名与机构关系固定，且贡献按引用数线性相加的报表。
 
 经济学快照里，[W7253587036](https://openalex.org/W7253587036) 没有署名记录，引用数为 0。[手写查询](examples/no_empty.sql) 用内连接匹配署名，漏了整篇论文。其他论文仍贡献给未知机构，所以**当前每家机构的合计全对**。只给这篇模拟增加一次引用，未知机构应从 1443/14 增至 1457/14，查询结果却停在 1443/14。
