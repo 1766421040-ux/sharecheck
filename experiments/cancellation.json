@@ -1,0 +1,110 @@
+{
+  "row": {
+    "budget": 8,
+    "checks": {
+      "combined": true,
+      "current": true,
+      "exact": false,
+      "per_work": true,
+      "support": true,
+      "total": true
+    },
+    "different_works": 2,
+    "error": null,
+    "error_code": null,
+    "id": "opposite_errors",
+    "point": {
+      "calls": 2,
+      "cap": 2,
+      "first": 1,
+      "found": true,
+      "found_at_cap": true
+    },
+    "policy": "author",
+    "probe": {
+      "calls": 3,
+      "current_agreement": true,
+      "found": true,
+      "path": [],
+      "replays": 1,
+      "rounds": 1,
+      "sets": [
+        {
+          "different": true,
+          "size": 1
+        }
+      ],
+      "steps": 0
+    },
+    "seed": 20261230,
+    "split": "artificial",
+    "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+    "status": "fail",
+    "witness": {
+      "citations": 17,
+      "groups": [
+        {
+          "actual_after": "35/2",
+          "actual_before": "17",
+          "actual_delta": "1/2",
+          "actual_present": true,
+          "expected_after": "53/3",
+          "expected_before": "17",
+          "expected_delta": "2/3",
+          "expected_present": true,
+          "institution_id": "I1"
+        },
+        {
+          "actual_after": "35/2",
+          "actual_before": "17",
+          "actual_delta": "1/2",
+          "actual_present": true,
+          "expected_after": "52/3",
+          "expected_before": "17",
+          "expected_delta": "1/3",
+          "expected_present": true,
+          "institution_id": "I2"
+        }
+      ],
+      "work_id": "W1"
+    },
+    "witness_source": "probe"
+  },
+  "schema": "sharecheck.cancellation.v1",
+  "source": "artificial",
+  "sql": "WITH links AS (\nSELECT w.work_id, COALESCE(b.pos, 0) AS pos,\n       COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\nFROM works AS w\nLEFT JOIN byline AS b ON b.work_id = w.work_id\nLEFT JOIN affiliations AS a ON a.work_id = b.work_id AND a.pos = b.pos\n)\nSELECT work_id, institution_id, 1 AS num,\n       COUNT(*) OVER (PARTITION BY work_id) AS den\nFROM (SELECT DISTINCT work_id, institution_id FROM links)",
+  "works": [
+    {
+      "byline": [
+        [
+          "I1"
+        ],
+        [
+          "I1"
+        ],
+        [
+          "I2"
+        ]
+      ],
+      "citations": 17,
+      "topics": [],
+      "work_id": "W1"
+    },
+    {
+      "byline": [
+        [
+          "I1"
+        ],
+        [
+          "I2"
+        ],
+        [
+          "I2"
+        ]
+      ],
+      "citations": 17,
+      "topics": [],
+      "work_id": "W2"
+    }
+  ]
+}

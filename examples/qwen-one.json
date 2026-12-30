@@ -1,0 +1,41 @@
+{
+  "id": "one",
+  "schema": "sharecheck.data.v1",
+  "source": {
+    "dataset": "OpenAlex Works",
+    "license": "CC0-1.0",
+    "parent_sha256": "c5b654684d0f953d20011d04db42a9086964456f26cd6e11aa33814f4467a73d",
+    "parent_split": "holdout-eng",
+    "retrieved_utc_date": "2026-12-30",
+    "url": "https://api.openalex.org/works?filter=publication_year%3A2022%2Ctype%3Aarticle%2Ctopics.field.id%3A22&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8133&per_page=200"
+  },
+  "works": [
+    {
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "citations": 0,
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    }
+  ]
+}

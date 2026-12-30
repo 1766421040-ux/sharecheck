@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-12-30T14:24:55.685+00:00",
+  "python": "3.12.14",
+  "os": "Darwin",
+  "machine": "arm64",
+  "plan_sha256": "37dcdf226b7a6d6fd9ca5c235cc33a9ff18e547470fe116d04a4ecaeebac57b5",
+  "load_ms": 22783,
+  "finished_utc": "2026-12-30T14:29:39.459+00:00",
+  "wall_ms": 283773,
+  "summary": {
+    "requests": 16,
+    "nonempty_candidates": 16,
+    "envelopes": {
+      "plain": 16
+    },
+    "finish_reasons": {
+      "stop": 16
+    },
+    "input_tokens": 6315,
+    "output_tokens": 2922,
+    "inference_ms": 256542
+  },
+  "files": {
+    "raw.jsonl": "8b56d607970aacac915279b7dbf1a2cb52829ef8c0a1cfd75ac2fa88ae499c05",
+    "candidates.jsonl": "c1dacc1467d6c455cb8c11e5d7b4d68475bbe979d36568c774ce15d4e2d26a7e"
+  }
+}

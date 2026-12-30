@@ -1,0 +1,3728 @@
+{
+  "first_examples": [
+    {
+      "actual": {
+        "I15823474": "1/2",
+        "I32399674": "1/2"
+      },
+      "byline": [
+        [
+          "I32399674"
+        ],
+        [
+          "I15823474"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I15823474": "1",
+        "I32399674": "1"
+      },
+      "id": "want_full.use_equal",
+      "policy": "full",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10157",
+          "27"
+        ],
+        [
+          "T12260",
+          "33"
+        ],
+        [
+          "T13373",
+          "17"
+        ]
+      ],
+      "work_id": "W4406106096"
+    },
+    {
+      "actual": {
+        "I15823474": "1/2",
+        "I32399674": "1/2"
+      },
+      "byline": [
+        [
+          "I32399674"
+        ],
+        [
+          "I15823474"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I15823474": "1",
+        "I32399674": "1"
+      },
+      "id": "want_full.use_author",
+      "policy": "full",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10157",
+          "27"
+        ],
+        [
+          "T12260",
+          "33"
+        ],
+        [
+          "T13373",
+          "17"
+        ]
+      ],
+      "work_id": "W4406106096"
+    },
+    {
+      "actual": {
+        "I15823474": "1/2",
+        "I32399674": "1/2"
+      },
+      "byline": [
+        [
+          "I32399674"
+        ],
+        [
+          "I15823474"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I15823474": "1",
+        "I32399674": "1"
+      },
+      "id": "want_full.use_link",
+      "policy": "full",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10157",
+          "27"
+        ],
+        [
+          "T12260",
+          "33"
+        ],
+        [
+          "T13373",
+          "17"
+        ]
+      ],
+      "work_id": "W4406106096"
+    },
+    {
+      "actual": {
+        "I15823474": "1",
+        "I32399674": "1"
+      },
+      "byline": [
+        [
+          "I32399674"
+        ],
+        [
+          "I15823474"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I15823474": "1/2",
+        "I32399674": "1/2"
+      },
+      "id": "want_equal.use_full",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10157",
+          "27"
+        ],
+        [
+          "T12260",
+          "33"
+        ],
+        [
+          "T13373",
+          "17"
+        ]
+      ],
+      "work_id": "W4406106096"
+    },
+    {
+      "actual": {
+        "I71580170": "1/4",
+        "__UNKNOWN__": "3/4"
+      },
+      "byline": [
+        [],
+        [
+          "I71580170"
+        ],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I71580170": "1/2",
+        "__UNKNOWN__": "1/2"
+      },
+      "id": "want_equal.use_author",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10052",
+          "17"
+        ],
+        [
+          "T10100",
+          "17"
+        ],
+        [
+          "T10036",
+          "17"
+        ]
+      ],
+      "work_id": "W4406591308"
+    },
+    {
+      "actual": {
+        "I71580170": "1/4",
+        "__UNKNOWN__": "3/4"
+      },
+      "byline": [
+        [],
+        [
+          "I71580170"
+        ],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I71580170": "1/2",
+        "__UNKNOWN__": "1/2"
+      },
+      "id": "want_equal.use_link",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10052",
+          "17"
+        ],
+        [
+          "T10100",
+          "17"
+        ],
+        [
+          "T10036",
+          "17"
+        ]
+      ],
+      "work_id": "W4406591308"
+    },
+    {
+      "actual": {
+        "I15823474": "1",
+        "I32399674": "1"
+      },
+      "byline": [
+        [
+          "I32399674"
+        ],
+        [
+          "I15823474"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I15823474": "1/2",
+        "I32399674": "1/2"
+      },
+      "id": "want_author.use_full",
+      "policy": "author",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10157",
+          "27"
+        ],
+        [
+          "T12260",
+          "33"
+        ],
+        [
+          "T13373",
+          "17"
+        ]
+      ],
+      "work_id": "W4406106096"
+    },
+    {
+      "actual": {
+        "I71580170": "1/2",
+        "__UNKNOWN__": "1/2"
+      },
+      "byline": [
+        [],
+        [
+          "I71580170"
+        ],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I71580170": "1/4",
+        "__UNKNOWN__": "3/4"
+      },
+      "id": "want_author.use_equal",
+      "policy": "author",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10052",
+          "17"
+        ],
+        [
+          "T10100",
+          "17"
+        ],
+        [
+          "T10036",
+          "17"
+        ]
+      ],
+      "work_id": "W4406591308"
+    },
+    {
+      "actual": {
+        "I241749": "1/4",
+        "I40120149": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "byline": [
+        [],
+        [],
+        [
+          "I241749",
+          "I40120149"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I241749": "1/6",
+        "I40120149": "1/6",
+        "__UNKNOWN__": "2/3"
+      },
+      "id": "want_author.use_link",
+      "policy": "author",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10273",
+          "17"
+        ],
+        [
+          "T11689",
+          "17"
+        ],
+        [
+          "T11424",
+          "17"
+        ]
+      ],
+      "work_id": "W4412862650"
+    },
+    {
+      "actual": {
+        "I15823474": "1",
+        "I32399674": "1"
+      },
+      "byline": [
+        [
+          "I32399674"
+        ],
+        [
+          "I15823474"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I15823474": "1/2",
+        "I32399674": "1/2"
+      },
+      "id": "want_link.use_full",
+      "policy": "link",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10157",
+          "27"
+        ],
+        [
+          "T12260",
+          "33"
+        ],
+        [
+          "T13373",
+          "17"
+        ]
+      ],
+      "work_id": "W4406106096"
+    },
+    {
+      "actual": {
+        "I71580170": "1/2",
+        "__UNKNOWN__": "1/2"
+      },
+      "byline": [
+        [],
+        [
+          "I71580170"
+        ],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I71580170": "1/4",
+        "__UNKNOWN__": "3/4"
+      },
+      "id": "want_link.use_equal",
+      "policy": "link",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10052",
+          "17"
+        ],
+        [
+          "T10100",
+          "17"
+        ],
+        [
+          "T10036",
+          "17"
+        ]
+      ],
+      "work_id": "W4406591308"
+    },
+    {
+      "actual": {
+        "I241749": "1/6",
+        "I40120149": "1/6",
+        "__UNKNOWN__": "2/3"
+      },
+      "byline": [
+        [],
+        [],
+        [
+          "I241749",
+          "I40120149"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I241749": "1/4",
+        "I40120149": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "id": "want_link.use_author",
+      "policy": "link",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10273",
+          "17"
+        ],
+        [
+          "T11689",
+          "17"
+        ],
+        [
+          "T11424",
+          "17"
+        ]
+      ],
+      "work_id": "W4412862650"
+    },
+    {
+      "actual": {
+        "I71580170": "1",
+        "__UNKNOWN__": "3"
+      },
+      "byline": [
+        [],
+        [
+          "I71580170"
+        ],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I71580170": "1",
+        "__UNKNOWN__": "1"
+      },
+      "id": "raw_pairs",
+      "policy": "full",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10052",
+          "17"
+        ],
+        [
+          "T10100",
+          "17"
+        ],
+        [
+          "T10036",
+          "17"
+        ]
+      ],
+      "work_id": "W4406591308"
+    },
+    {
+      "actual": {
+        "I15823474": "3",
+        "I32399674": "3"
+      },
+      "byline": [
+        [
+          "I32399674"
+        ],
+        [
+          "I15823474"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I15823474": "1",
+        "I32399674": "1"
+      },
+      "id": "topic_join",
+      "policy": "full",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10157",
+          "27"
+        ],
+        [
+          "T12260",
+          "33"
+        ],
+        [
+          "T13373",
+          "17"
+        ]
+      ],
+      "work_id": "W4406106096"
+    },
+    {
+      "actual": {
+        "I15823474": "3/2",
+        "I32399674": "3/2"
+      },
+      "byline": [
+        [
+          "I32399674"
+        ],
+        [
+          "I15823474"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I15823474": "1/2",
+        "I32399674": "1/2"
+      },
+      "id": "weighted_topic",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "topics": [
+        [
+          "T10157",
+          "27"
+        ],
+        [
+          "T12260",
+          "33"
+        ],
+        [
+          "T13373",
+          "17"
+        ]
+      ],
+      "work_id": "W4406106096"
+    },
+    {
+      "actual": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1",
+        "I4210131362": "1",
+        "__UNKNOWN__": "1"
+      },
+      "id": "want_full.use_equal",
+      "policy": "full",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I4210085867": "1/4",
+        "I4210131362": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1",
+        "I4210131362": "1",
+        "__UNKNOWN__": "1"
+      },
+      "id": "want_full.use_author",
+      "policy": "full",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1",
+        "I4210131362": "1",
+        "__UNKNOWN__": "1"
+      },
+      "id": "want_full.use_link",
+      "policy": "full",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I4210085867": "1",
+        "I4210131362": "1",
+        "__UNKNOWN__": "1"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "id": "want_equal.use_full",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I4210085867": "1/4",
+        "I4210131362": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "id": "want_equal.use_author",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I179097149": "1/3",
+        "I2802331213": "1/6",
+        "I4210110695": "1/3",
+        "I4392738279": "1/6"
+      },
+      "byline": [
+        [
+          "I2802331213"
+        ],
+        [
+          "I179097149",
+          "I4210110695"
+        ],
+        [
+          "I179097149",
+          "I4210110695",
+          "I4392738279"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I179097149": "1/4",
+        "I2802331213": "1/4",
+        "I4210110695": "1/4",
+        "I4392738279": "1/4"
+      },
+      "id": "want_equal.use_link",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T11059",
+          "20"
+        ],
+        [
+          "T11711",
+          "20"
+        ],
+        [
+          "T11898",
+          "20"
+        ]
+      ],
+      "work_id": "W4383567583"
+    },
+    {
+      "actual": {
+        "I4210085867": "1",
+        "I4210131362": "1",
+        "__UNKNOWN__": "1"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1/4",
+        "I4210131362": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "id": "want_author.use_full",
+      "policy": "author",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1/4",
+        "I4210131362": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "id": "want_author.use_equal",
+      "policy": "author",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1/4",
+        "I4210131362": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "id": "want_author.use_link",
+      "policy": "author",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I4210085867": "1",
+        "I4210131362": "1",
+        "__UNKNOWN__": "1"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "id": "want_link.use_full",
+      "policy": "link",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "I179097149": "1/4",
+        "I2802331213": "1/4",
+        "I4210110695": "1/4",
+        "I4392738279": "1/4"
+      },
+      "byline": [
+        [
+          "I2802331213"
+        ],
+        [
+          "I179097149",
+          "I4210110695"
+        ],
+        [
+          "I179097149",
+          "I4210110695",
+          "I4392738279"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I179097149": "1/3",
+        "I2802331213": "1/6",
+        "I4210110695": "1/3",
+        "I4392738279": "1/6"
+      },
+      "id": "want_link.use_equal",
+      "policy": "link",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T11059",
+          "20"
+        ],
+        [
+          "T11711",
+          "20"
+        ],
+        [
+          "T11898",
+          "20"
+        ]
+      ],
+      "work_id": "W4383567583"
+    },
+    {
+      "actual": {
+        "I4210085867": "1/4",
+        "I4210131362": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "byline": [
+        [],
+        [
+          "I4210085867",
+          "I4210131362"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "id": "want_link.use_author",
+      "policy": "link",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10319",
+          "23"
+        ],
+        [
+          "T13961",
+          "20"
+        ],
+        [
+          "T13136",
+          "14"
+        ]
+      ],
+      "work_id": "W4323354460"
+    },
+    {
+      "actual": {
+        "__UNKNOWN__": "5"
+      },
+      "byline": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "__UNKNOWN__": "1"
+      },
+      "id": "raw_pairs",
+      "policy": "full",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T10953",
+          "33"
+        ],
+        [
+          "T11257",
+          "20"
+        ],
+        [
+          "T12902",
+          "33"
+        ]
+      ],
+      "work_id": "W4360994690"
+    },
+    {
+      "actual": {
+        "I153515283": "3"
+      },
+      "byline": [
+        [
+          "I153515283"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I153515283": "1"
+      },
+      "id": "topic_join",
+      "policy": "full",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T13074",
+          "20"
+        ],
+        [
+          "T14317",
+          "20"
+        ],
+        [
+          "T10127",
+          "20"
+        ]
+      ],
+      "work_id": "W4318477017"
+    },
+    {
+      "actual": {
+        "I153515283": "3"
+      },
+      "byline": [
+        [
+          "I153515283"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I153515283": "1"
+      },
+      "id": "weighted_topic",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "topics": [
+        [
+          "T13074",
+          "20"
+        ],
+        [
+          "T14317",
+          "20"
+        ],
+        [
+          "T10127",
+          "20"
+        ]
+      ],
+      "work_id": "W4318477017"
+    },
+    {
+      "actual": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1",
+        "I2801771032": "1",
+        "I3123046734": "1"
+      },
+      "id": "want_full.use_equal",
+      "policy": "full",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "1/4",
+        "I2801771032": "1/4",
+        "I3123046734": "1/2"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1",
+        "I2801771032": "1",
+        "I3123046734": "1"
+      },
+      "id": "want_full.use_author",
+      "policy": "full",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1",
+        "I2801771032": "1",
+        "I3123046734": "1"
+      },
+      "id": "want_full.use_link",
+      "policy": "full",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "1",
+        "I2801771032": "1",
+        "I3123046734": "1"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "id": "want_equal.use_full",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "1/4",
+        "I2801771032": "1/4",
+        "I3123046734": "1/2"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "id": "want_equal.use_author",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "2/3",
+        "I226567900": "1/6",
+        "I51209816": "1/6"
+      },
+      "byline": [
+        [
+          "I110525433"
+        ],
+        [
+          "I226567900"
+        ],
+        [
+          "I51209816"
+        ],
+        [
+          "I110525433"
+        ],
+        [
+          "I110525433"
+        ],
+        [
+          "I110525433"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1/3",
+        "I226567900": "1/3",
+        "I51209816": "1/3"
+      },
+      "id": "want_equal.use_link",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T11007",
+          "21"
+        ],
+        [
+          "T14444",
+          "21"
+        ],
+        [
+          "T11185",
+          "22"
+        ]
+      ],
+      "work_id": "W7164563146"
+    },
+    {
+      "actual": {
+        "I110525433": "1",
+        "I2801771032": "1",
+        "I3123046734": "1"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1/4",
+        "I2801771032": "1/4",
+        "I3123046734": "1/2"
+      },
+      "id": "want_author.use_full",
+      "policy": "author",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1/4",
+        "I2801771032": "1/4",
+        "I3123046734": "1/2"
+      },
+      "id": "want_author.use_equal",
+      "policy": "author",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1/4",
+        "I2801771032": "1/4",
+        "I3123046734": "1/2"
+      },
+      "id": "want_author.use_link",
+      "policy": "author",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "1",
+        "I2801771032": "1",
+        "I3123046734": "1"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "id": "want_link.use_full",
+      "policy": "link",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "I110525433": "1/3",
+        "I226567900": "1/3",
+        "I51209816": "1/3"
+      },
+      "byline": [
+        [
+          "I110525433"
+        ],
+        [
+          "I226567900"
+        ],
+        [
+          "I51209816"
+        ],
+        [
+          "I110525433"
+        ],
+        [
+          "I110525433"
+        ],
+        [
+          "I110525433"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "2/3",
+        "I226567900": "1/6",
+        "I51209816": "1/6"
+      },
+      "id": "want_link.use_equal",
+      "policy": "link",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T11007",
+          "21"
+        ],
+        [
+          "T14444",
+          "21"
+        ],
+        [
+          "T11185",
+          "22"
+        ]
+      ],
+      "work_id": "W7164563146"
+    },
+    {
+      "actual": {
+        "I110525433": "1/4",
+        "I2801771032": "1/4",
+        "I3123046734": "1/2"
+      },
+      "byline": [
+        [
+          "I110525433",
+          "I2801771032"
+        ],
+        [
+          "I3123046734"
+        ]
+      ],
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "id": "want_link.use_author",
+      "policy": "link",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10323",
+          "22"
+        ],
+        [
+          "T10187",
+          "22"
+        ],
+        [
+          "T10363",
+          "22"
+        ]
+      ],
+      "work_id": "W4283583122"
+    },
+    {
+      "actual": {
+        "__UNKNOWN__": "4"
+      },
+      "byline": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "__UNKNOWN__": "1"
+      },
+      "id": "raw_pairs",
+      "policy": "full",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10698",
+          "33"
+        ],
+        [
+          "T11223",
+          "22"
+        ],
+        [
+          "T12725",
+          "33"
+        ]
+      ],
+      "work_id": "W4221130055"
+    },
+    {
+      "actual": {
+        "__UNKNOWN__": "3"
+      },
+      "byline": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "__UNKNOWN__": "1"
+      },
+      "id": "topic_join",
+      "policy": "full",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10698",
+          "33"
+        ],
+        [
+          "T11223",
+          "22"
+        ],
+        [
+          "T12725",
+          "33"
+        ]
+      ],
+      "work_id": "W4221130055"
+    },
+    {
+      "actual": {
+        "__UNKNOWN__": "3"
+      },
+      "byline": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": true
+      },
+      "citations": 0,
+      "expected": {
+        "__UNKNOWN__": "1"
+      },
+      "id": "weighted_topic",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "topics": [
+        [
+          "T10698",
+          "33"
+        ],
+        [
+          "T11223",
+          "22"
+        ],
+        [
+          "T12725",
+          "33"
+        ]
+      ],
+      "work_id": "W4221130055"
+    }
+  ],
+  "rows": [
+    {
+      "id": "want_full.use_full",
+      "policy": "full",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 115,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 85,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_equal",
+      "policy": "full",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 58,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 17,
+        "miss_combined": 0,
+        "miss_current": 17,
+        "n": 85,
+        "pass": 68,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_author",
+      "policy": "full",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 58,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 17,
+        "miss_combined": 0,
+        "miss_current": 17,
+        "n": 85,
+        "pass": 68,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_link",
+      "policy": "full",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 58,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 17,
+        "miss_combined": 0,
+        "miss_current": 17,
+        "n": 85,
+        "pass": 68,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_full",
+      "policy": "equal",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 58,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 17,
+        "miss_combined": 0,
+        "miss_current": 17,
+        "n": 85,
+        "pass": 68,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_equal",
+      "policy": "equal",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 115,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 85,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_author",
+      "policy": "equal",
+      "positive": {
+        "fail": 46,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 69,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 14,
+        "miss_combined": 14,
+        "miss_current": 14,
+        "n": 85,
+        "pass": 71,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_link",
+      "policy": "equal",
+      "positive": {
+        "fail": 46,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 69,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 14,
+        "miss_combined": 14,
+        "miss_current": 14,
+        "n": 85,
+        "pass": 71,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_full",
+      "policy": "author",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 58,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 17,
+        "miss_combined": 0,
+        "miss_current": 17,
+        "n": 85,
+        "pass": 68,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_equal",
+      "policy": "author",
+      "positive": {
+        "fail": 46,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 69,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 14,
+        "miss_combined": 14,
+        "miss_current": 14,
+        "n": 85,
+        "pass": 71,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_author",
+      "policy": "author",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 115,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 85,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_link",
+      "policy": "author",
+      "positive": {
+        "fail": 21,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 94,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 1,
+        "miss_combined": 1,
+        "miss_current": 1,
+        "n": 85,
+        "pass": 84,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_full",
+      "policy": "link",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 58,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 17,
+        "miss_combined": 0,
+        "miss_current": 17,
+        "n": 85,
+        "pass": 68,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_equal",
+      "policy": "link",
+      "positive": {
+        "fail": 46,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 69,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 14,
+        "miss_combined": 14,
+        "miss_current": 14,
+        "n": 85,
+        "pass": 71,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_author",
+      "policy": "link",
+      "positive": {
+        "fail": 21,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 94,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 1,
+        "miss_combined": 1,
+        "miss_current": 1,
+        "n": 85,
+        "pass": 84,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_link",
+      "policy": "link",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 115,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 85,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "raw_pairs",
+      "policy": "full",
+      "positive": {
+        "fail": 95,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 20,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "e0f6894a3749a02e3b478e48ce97d6305427b935924bcca72f3c9a1b57a9a621",
+      "zero": {
+        "fail": 50,
+        "miss_combined": 0,
+        "miss_current": 50,
+        "n": 85,
+        "pass": 35,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "topic_join",
+      "policy": "full",
+      "positive": {
+        "fail": 115,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 0,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "e2dd607d7126b77c26fb8bed6746d042a0e7ba43c5e2976fd576e3f6c0790b15",
+      "zero": {
+        "fail": 85,
+        "miss_combined": 0,
+        "miss_current": 85,
+        "n": 85,
+        "pass": 0,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "drop_unknown",
+      "policy": "full",
+      "positive": {
+        "fail": 23,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 92,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "96053fe40c84fe8d1521400c78041264e6770b2bbd48c15260cc9fa2c49b9fce",
+      "zero": {
+        "fail": 42,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 43,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "inner_author",
+      "policy": "author",
+      "positive": {
+        "fail": 23,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 92,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "77d108af2d3a71aba927b90ede9c68d0a4507b854df207ee5af3e7a634b8b968",
+      "zero": {
+        "fail": 42,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 43,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "no_empty",
+      "policy": "author",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 115,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "addd76bd1a248aac8d7514f7281fd4dd368ab35c9b033132a4e398c8530e5e73",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 85,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "first_author",
+      "policy": "author",
+      "positive": {
+        "fail": 55,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 60,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "deb4ca43bf4b0467323f49608466ee9ba2c5f43b6c0a4bab70559bc1d98e3b7e",
+      "zero": {
+        "fail": 16,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 69,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "weighted_topic",
+      "policy": "equal",
+      "positive": {
+        "fail": 115,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 0,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "7051d5bbc53a6bf377bc0bb98c6846c581b434dc7fe0e2036c23e3d0f6289214",
+      "zero": {
+        "fail": 85,
+        "miss_combined": 0,
+        "miss_current": 85,
+        "n": 85,
+        "pass": 0,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "min_id",
+      "policy": "equal",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 115,
+        "pass": 58,
+        "unsupported": 0
+      },
+      "split": "holdout-cs",
+      "sql_sha256": "00de77f282da485366f1fa89f2769770a6a3fa1b0d27009a0c035fbebe4a9e8d",
+      "zero": {
+        "fail": 17,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 85,
+        "pass": 68,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_full",
+      "policy": "full",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 136,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 64,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_equal",
+      "policy": "full",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 79,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 11,
+        "miss_combined": 0,
+        "miss_current": 11,
+        "n": 64,
+        "pass": 53,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_author",
+      "policy": "full",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 79,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 11,
+        "miss_combined": 0,
+        "miss_current": 11,
+        "n": 64,
+        "pass": 53,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_link",
+      "policy": "full",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 79,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 11,
+        "miss_combined": 0,
+        "miss_current": 11,
+        "n": 64,
+        "pass": 53,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_full",
+      "policy": "equal",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 79,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 11,
+        "miss_combined": 0,
+        "miss_current": 11,
+        "n": 64,
+        "pass": 53,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_equal",
+      "policy": "equal",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 136,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 64,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_author",
+      "policy": "equal",
+      "positive": {
+        "fail": 40,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 96,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 4,
+        "miss_combined": 4,
+        "miss_current": 4,
+        "n": 64,
+        "pass": 60,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_link",
+      "policy": "equal",
+      "positive": {
+        "fail": 36,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 100,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 3,
+        "miss_combined": 3,
+        "miss_current": 3,
+        "n": 64,
+        "pass": 61,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_full",
+      "policy": "author",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 79,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 11,
+        "miss_combined": 0,
+        "miss_current": 11,
+        "n": 64,
+        "pass": 53,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_equal",
+      "policy": "author",
+      "positive": {
+        "fail": 40,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 96,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 4,
+        "miss_combined": 4,
+        "miss_current": 4,
+        "n": 64,
+        "pass": 60,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_author",
+      "policy": "author",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 136,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 64,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_link",
+      "policy": "author",
+      "positive": {
+        "fail": 19,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 117,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 2,
+        "miss_combined": 2,
+        "miss_current": 2,
+        "n": 64,
+        "pass": 62,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_full",
+      "policy": "link",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 79,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 11,
+        "miss_combined": 0,
+        "miss_current": 11,
+        "n": 64,
+        "pass": 53,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_equal",
+      "policy": "link",
+      "positive": {
+        "fail": 36,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 100,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 3,
+        "miss_combined": 3,
+        "miss_current": 3,
+        "n": 64,
+        "pass": 61,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_author",
+      "policy": "link",
+      "positive": {
+        "fail": 19,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 117,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 2,
+        "miss_combined": 2,
+        "miss_current": 2,
+        "n": 64,
+        "pass": 62,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_link",
+      "policy": "link",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 136,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 64,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "raw_pairs",
+      "policy": "full",
+      "positive": {
+        "fail": 83,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 53,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "e0f6894a3749a02e3b478e48ce97d6305427b935924bcca72f3c9a1b57a9a621",
+      "zero": {
+        "fail": 27,
+        "miss_combined": 0,
+        "miss_current": 27,
+        "n": 64,
+        "pass": 37,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "topic_join",
+      "policy": "full",
+      "positive": {
+        "fail": 136,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 0,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "e2dd607d7126b77c26fb8bed6746d042a0e7ba43c5e2976fd576e3f6c0790b15",
+      "zero": {
+        "fail": 64,
+        "miss_combined": 0,
+        "miss_current": 64,
+        "n": 64,
+        "pass": 0,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "drop_unknown",
+      "policy": "full",
+      "positive": {
+        "fail": 29,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 107,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "96053fe40c84fe8d1521400c78041264e6770b2bbd48c15260cc9fa2c49b9fce",
+      "zero": {
+        "fail": 39,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 25,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "inner_author",
+      "policy": "author",
+      "positive": {
+        "fail": 29,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 107,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "77d108af2d3a71aba927b90ede9c68d0a4507b854df207ee5af3e7a634b8b968",
+      "zero": {
+        "fail": 39,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 25,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "no_empty",
+      "policy": "author",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 136,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "addd76bd1a248aac8d7514f7281fd4dd368ab35c9b033132a4e398c8530e5e73",
+      "zero": {
+        "fail": 1,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 63,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "first_author",
+      "policy": "author",
+      "positive": {
+        "fail": 53,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 83,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "deb4ca43bf4b0467323f49608466ee9ba2c5f43b6c0a4bab70559bc1d98e3b7e",
+      "zero": {
+        "fail": 9,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 55,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "weighted_topic",
+      "policy": "equal",
+      "positive": {
+        "fail": 136,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 0,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "7051d5bbc53a6bf377bc0bb98c6846c581b434dc7fe0e2036c23e3d0f6289214",
+      "zero": {
+        "fail": 64,
+        "miss_combined": 0,
+        "miss_current": 64,
+        "n": 64,
+        "pass": 0,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "min_id",
+      "policy": "equal",
+      "positive": {
+        "fail": 57,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 136,
+        "pass": 79,
+        "unsupported": 0
+      },
+      "split": "holdout-econ",
+      "sql_sha256": "00de77f282da485366f1fa89f2769770a6a3fa1b0d27009a0c035fbebe4a9e8d",
+      "zero": {
+        "fail": 11,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 64,
+        "pass": 53,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_full",
+      "policy": "full",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 166,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 34,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_equal",
+      "policy": "full",
+      "positive": {
+        "fail": 98,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 68,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 7,
+        "miss_combined": 0,
+        "miss_current": 7,
+        "n": 34,
+        "pass": 27,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_author",
+      "policy": "full",
+      "positive": {
+        "fail": 98,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 68,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 7,
+        "miss_combined": 0,
+        "miss_current": 7,
+        "n": 34,
+        "pass": 27,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_full.use_link",
+      "policy": "full",
+      "positive": {
+        "fail": 98,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 68,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 7,
+        "miss_combined": 0,
+        "miss_current": 7,
+        "n": 34,
+        "pass": 27,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_full",
+      "policy": "equal",
+      "positive": {
+        "fail": 98,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 68,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 7,
+        "miss_combined": 0,
+        "miss_current": 7,
+        "n": 34,
+        "pass": 27,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_equal",
+      "policy": "equal",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 166,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 34,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_author",
+      "policy": "equal",
+      "positive": {
+        "fail": 78,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 88,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 3,
+        "miss_combined": 3,
+        "miss_current": 3,
+        "n": 34,
+        "pass": 31,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_equal.use_link",
+      "policy": "equal",
+      "positive": {
+        "fail": 80,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 86,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 2,
+        "miss_combined": 2,
+        "miss_current": 2,
+        "n": 34,
+        "pass": 32,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_full",
+      "policy": "author",
+      "positive": {
+        "fail": 98,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 68,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 7,
+        "miss_combined": 0,
+        "miss_current": 7,
+        "n": 34,
+        "pass": 27,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_equal",
+      "policy": "author",
+      "positive": {
+        "fail": 78,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 88,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 3,
+        "miss_combined": 3,
+        "miss_current": 3,
+        "n": 34,
+        "pass": 31,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_author",
+      "policy": "author",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 166,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 34,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_author.use_link",
+      "policy": "author",
+      "positive": {
+        "fail": 41,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 125,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 1,
+        "miss_combined": 1,
+        "miss_current": 1,
+        "n": 34,
+        "pass": 33,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_full",
+      "policy": "link",
+      "positive": {
+        "fail": 98,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 68,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "3c346d0313095f159c2e3e8555361d6fcec1decad2dcf260d2c50aa8e310f4ac",
+      "zero": {
+        "fail": 7,
+        "miss_combined": 0,
+        "miss_current": 7,
+        "n": 34,
+        "pass": 27,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_equal",
+      "policy": "link",
+      "positive": {
+        "fail": 80,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 86,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "7cb3e4b06df14bf33e1ddef6b51b4011a7d68104f78c83f10f0658bf52f3868a",
+      "zero": {
+        "fail": 2,
+        "miss_combined": 2,
+        "miss_current": 2,
+        "n": 34,
+        "pass": 32,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_author",
+      "policy": "link",
+      "positive": {
+        "fail": 41,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 125,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "5ddeb95906d3813142a9c4cc2a3211f8980601e3528e90262bd28e9627f1899e",
+      "zero": {
+        "fail": 1,
+        "miss_combined": 1,
+        "miss_current": 1,
+        "n": 34,
+        "pass": 33,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "want_link.use_link",
+      "policy": "link",
+      "positive": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 166,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "9a917903d548d2b92cb5ff80c0e7d955c941df2904ad3daa0b0e5e99e4354654",
+      "zero": {
+        "fail": 0,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 34,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "raw_pairs",
+      "policy": "full",
+      "positive": {
+        "fail": 151,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 15,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "e0f6894a3749a02e3b478e48ce97d6305427b935924bcca72f3c9a1b57a9a621",
+      "zero": {
+        "fail": 25,
+        "miss_combined": 0,
+        "miss_current": 25,
+        "n": 34,
+        "pass": 9,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "topic_join",
+      "policy": "full",
+      "positive": {
+        "fail": 166,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 0,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "e2dd607d7126b77c26fb8bed6746d042a0e7ba43c5e2976fd576e3f6c0790b15",
+      "zero": {
+        "fail": 34,
+        "miss_combined": 0,
+        "miss_current": 34,
+        "n": 34,
+        "pass": 0,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "drop_unknown",
+      "policy": "full",
+      "positive": {
+        "fail": 30,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 136,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "96053fe40c84fe8d1521400c78041264e6770b2bbd48c15260cc9fa2c49b9fce",
+      "zero": {
+        "fail": 22,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 12,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "inner_author",
+      "policy": "author",
+      "positive": {
+        "fail": 30,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 136,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "77d108af2d3a71aba927b90ede9c68d0a4507b854df207ee5af3e7a634b8b968",
+      "zero": {
+        "fail": 22,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 12,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "no_empty",
+      "policy": "author",
+      "positive": {
+        "fail": 1,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 165,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "addd76bd1a248aac8d7514f7281fd4dd368ab35c9b033132a4e398c8530e5e73",
+      "zero": {
+        "fail": 1,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 33,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "first_author",
+      "policy": "author",
+      "positive": {
+        "fail": 92,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 74,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "deb4ca43bf4b0467323f49608466ee9ba2c5f43b6c0a4bab70559bc1d98e3b7e",
+      "zero": {
+        "fail": 6,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 28,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "weighted_topic",
+      "policy": "equal",
+      "positive": {
+        "fail": 166,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 0,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "7051d5bbc53a6bf377bc0bb98c6846c581b434dc7fe0e2036c23e3d0f6289214",
+      "zero": {
+        "fail": 34,
+        "miss_combined": 0,
+        "miss_current": 34,
+        "n": 34,
+        "pass": 0,
+        "unsupported": 0
+      }
+    },
+    {
+      "id": "min_id",
+      "policy": "equal",
+      "positive": {
+        "fail": 98,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 166,
+        "pass": 68,
+        "unsupported": 0
+      },
+      "split": "holdout-eng",
+      "sql_sha256": "00de77f282da485366f1fa89f2769770a6a3fa1b0d27009a0c035fbebe4a9e8d",
+      "zero": {
+        "fail": 7,
+        "miss_combined": 0,
+        "miss_current": 0,
+        "n": 34,
+        "pass": 27,
+        "unsupported": 0
+      }
+    }
+  ],
+  "schema": "sharecheck.individual.v1",
+  "snapshots": [
+    {
+      "field_id": "17",
+      "id": "holdout-cs",
+      "n_byline": 667,
+      "n_empty": 0,
+      "n_missing": 65,
+      "n_multi": 25,
+      "n_organizations": 66,
+      "n_works": 200,
+      "n_zero": 85,
+      "sha256": "a160ac9734bebeeb92447e00f7b8318f23d072fe3fd4ca473007ef426c9092c6",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2025%2Ctype%3Aarticle%2Ctopics.field.id%3A17&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8131&per_page=200",
+      "year": 2025
+    },
+    {
+      "field_id": "20",
+      "id": "holdout-econ",
+      "n_byline": 488,
+      "n_empty": 1,
+      "n_missing": 67,
+      "n_multi": 27,
+      "n_organizations": 61,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "e1c94e06c17d37c3296352aa4c14003a487b7b862d6520b399f985b7842fe013",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2023%2Ctype%3Aarticle%2Ctopics.field.id%3A20&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8132&per_page=200",
+      "year": 2023
+    },
+    {
+      "field_id": "22",
+      "id": "holdout-eng",
+      "n_byline": 867,
+      "n_empty": 2,
+      "n_missing": 50,
+      "n_multi": 51,
+      "n_organizations": 88,
+      "n_works": 200,
+      "n_zero": 34,
+      "sha256": "c5b654684d0f953d20011d04db42a9086964456f26cd6e11aa33814f4467a73d",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2022%2Ctype%3Aarticle%2Ctopics.field.id%3A22&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8133&per_page=200",
+      "year": 2022
+    }
+  ],
+  "source": "hand"
+}

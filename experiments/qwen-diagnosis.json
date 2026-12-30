@@ -1,0 +1,1256 @@
+{
+  "anchor_summary": [
+    {
+      "calls": 71,
+      "split": "dev",
+      "status": {
+        "certified": 1,
+        "counterexample": 1
+      },
+      "supported": 2,
+      "unsupported": 14
+    },
+    {
+      "calls": 76,
+      "split": "holdout-cs",
+      "status": {
+        "certified": 1,
+        "counterexample": 1
+      },
+      "supported": 2,
+      "unsupported": 14
+    },
+    {
+      "calls": 79,
+      "split": "holdout-econ",
+      "status": {
+        "certified": 1,
+        "counterexample": 1
+      },
+      "supported": 2,
+      "unsupported": 14
+    },
+    {
+      "calls": 63,
+      "split": "holdout-eng",
+      "status": {
+        "certified": 1,
+        "counterexample": 1
+      },
+      "supported": 2,
+      "unsupported": 14
+    }
+  ],
+  "author_combined_misses_on_zero_singletons": [
+    {
+      "actual": {
+        "I241749": "1/4",
+        "I40120149": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "audit": {
+        "budget": 8,
+        "checks": {
+          "combined": true,
+          "current": true,
+          "exact": false,
+          "per_work": true,
+          "support": true,
+          "total": true
+        },
+        "different_works": 1,
+        "error": null,
+        "error_code": null,
+        "id": "q3_english_author",
+        "point": {
+          "calls": 2,
+          "cap": 1,
+          "first": 1,
+          "found": true,
+          "found_at_cap": true
+        },
+        "policy": "author",
+        "probe": {
+          "calls": 3,
+          "current_agreement": true,
+          "found": true,
+          "path": [],
+          "replays": 1,
+          "rounds": 1,
+          "sets": [
+            {
+              "different": true,
+              "size": 1
+            }
+          ],
+          "steps": 0
+        },
+        "seed": 20261230,
+        "split": "one",
+        "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+        "status": "fail",
+        "witness": {
+          "citations": 0,
+          "groups": [
+            {
+              "actual_after": "1/4",
+              "actual_before": "0",
+              "actual_delta": "1/4",
+              "actual_present": true,
+              "expected_after": "1/6",
+              "expected_before": "0",
+              "expected_delta": "1/6",
+              "expected_present": true,
+              "institution_id": "I241749"
+            },
+            {
+              "actual_after": "1/4",
+              "actual_before": "0",
+              "actual_delta": "1/4",
+              "actual_present": true,
+              "expected_after": "1/6",
+              "expected_before": "0",
+              "expected_delta": "1/6",
+              "expected_present": true,
+              "institution_id": "I40120149"
+            },
+            {
+              "actual_after": "1/2",
+              "actual_before": "0",
+              "actual_delta": "1/2",
+              "actual_present": true,
+              "expected_after": "2/3",
+              "expected_before": "0",
+              "expected_delta": "2/3",
+              "expected_present": true,
+              "institution_id": "__UNKNOWN__"
+            }
+          ],
+          "work_id": "W4412862650"
+        },
+        "witness_source": "probe"
+      },
+      "expected": {
+        "I241749": "1/6",
+        "I40120149": "1/6",
+        "__UNKNOWN__": "2/3"
+      },
+      "parent_split": "holdout-cs",
+      "work": {
+        "byline": [
+          [],
+          [],
+          [
+            "I241749",
+            "I40120149"
+          ]
+        ],
+        "citations": 0,
+        "topics": [
+          [
+            "T10273",
+            "17"
+          ],
+          [
+            "T11689",
+            "17"
+          ],
+          [
+            "T11424",
+            "17"
+          ]
+        ],
+        "work_id": "W4412862650"
+      }
+    },
+    {
+      "actual": {
+        "I4210085867": "1/3",
+        "I4210131362": "1/3",
+        "__UNKNOWN__": "1/3"
+      },
+      "audit": {
+        "budget": 8,
+        "checks": {
+          "combined": true,
+          "current": true,
+          "exact": false,
+          "per_work": true,
+          "support": true,
+          "total": true
+        },
+        "different_works": 1,
+        "error": null,
+        "error_code": null,
+        "id": "q3_english_author",
+        "point": {
+          "calls": 2,
+          "cap": 1,
+          "first": 1,
+          "found": true,
+          "found_at_cap": true
+        },
+        "policy": "author",
+        "probe": {
+          "calls": 3,
+          "current_agreement": true,
+          "found": true,
+          "path": [],
+          "replays": 1,
+          "rounds": 1,
+          "sets": [
+            {
+              "different": true,
+              "size": 1
+            }
+          ],
+          "steps": 0
+        },
+        "seed": 20261230,
+        "split": "one",
+        "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+        "status": "fail",
+        "witness": {
+          "citations": 0,
+          "groups": [
+            {
+              "actual_after": "1/3",
+              "actual_before": "0",
+              "actual_delta": "1/3",
+              "actual_present": true,
+              "expected_after": "1/4",
+              "expected_before": "0",
+              "expected_delta": "1/4",
+              "expected_present": true,
+              "institution_id": "I4210085867"
+            },
+            {
+              "actual_after": "1/3",
+              "actual_before": "0",
+              "actual_delta": "1/3",
+              "actual_present": true,
+              "expected_after": "1/4",
+              "expected_before": "0",
+              "expected_delta": "1/4",
+              "expected_present": true,
+              "institution_id": "I4210131362"
+            },
+            {
+              "actual_after": "1/3",
+              "actual_before": "0",
+              "actual_delta": "1/3",
+              "actual_present": true,
+              "expected_after": "1/2",
+              "expected_before": "0",
+              "expected_delta": "1/2",
+              "expected_present": true,
+              "institution_id": "__UNKNOWN__"
+            }
+          ],
+          "work_id": "W4323354460"
+        },
+        "witness_source": "probe"
+      },
+      "expected": {
+        "I4210085867": "1/4",
+        "I4210131362": "1/4",
+        "__UNKNOWN__": "1/2"
+      },
+      "parent_split": "holdout-econ",
+      "work": {
+        "byline": [
+          [],
+          [
+            "I4210085867",
+            "I4210131362"
+          ]
+        ],
+        "citations": 0,
+        "topics": [
+          [
+            "T10319",
+            "23"
+          ],
+          [
+            "T13961",
+            "20"
+          ],
+          [
+            "T13136",
+            "14"
+          ]
+        ],
+        "work_id": "W4323354460"
+      }
+    },
+    {
+      "actual": {
+        "I179097149": "1/3",
+        "I2802331213": "1/6",
+        "I4210110695": "1/3",
+        "I4392738279": "1/6"
+      },
+      "audit": {
+        "budget": 8,
+        "checks": {
+          "combined": true,
+          "current": true,
+          "exact": false,
+          "per_work": true,
+          "support": true,
+          "total": true
+        },
+        "different_works": 1,
+        "error": null,
+        "error_code": null,
+        "id": "q3_english_author",
+        "point": {
+          "calls": 2,
+          "cap": 1,
+          "first": 1,
+          "found": true,
+          "found_at_cap": true
+        },
+        "policy": "author",
+        "probe": {
+          "calls": 3,
+          "current_agreement": true,
+          "found": true,
+          "path": [],
+          "replays": 1,
+          "rounds": 1,
+          "sets": [
+            {
+              "different": true,
+              "size": 1
+            }
+          ],
+          "steps": 0
+        },
+        "seed": 20261230,
+        "split": "one",
+        "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+        "status": "fail",
+        "witness": {
+          "citations": 0,
+          "groups": [
+            {
+              "actual_after": "1/3",
+              "actual_before": "0",
+              "actual_delta": "1/3",
+              "actual_present": true,
+              "expected_after": "5/18",
+              "expected_before": "0",
+              "expected_delta": "5/18",
+              "expected_present": true,
+              "institution_id": "I179097149"
+            },
+            {
+              "actual_after": "1/6",
+              "actual_before": "0",
+              "actual_delta": "1/6",
+              "actual_present": true,
+              "expected_after": "1/3",
+              "expected_before": "0",
+              "expected_delta": "1/3",
+              "expected_present": true,
+              "institution_id": "I2802331213"
+            },
+            {
+              "actual_after": "1/3",
+              "actual_before": "0",
+              "actual_delta": "1/3",
+              "actual_present": true,
+              "expected_after": "5/18",
+              "expected_before": "0",
+              "expected_delta": "5/18",
+              "expected_present": true,
+              "institution_id": "I4210110695"
+            },
+            {
+              "actual_after": "1/6",
+              "actual_before": "0",
+              "actual_delta": "1/6",
+              "actual_present": true,
+              "expected_after": "1/9",
+              "expected_before": "0",
+              "expected_delta": "1/9",
+              "expected_present": true,
+              "institution_id": "I4392738279"
+            }
+          ],
+          "work_id": "W4383567583"
+        },
+        "witness_source": "probe"
+      },
+      "expected": {
+        "I179097149": "5/18",
+        "I2802331213": "1/3",
+        "I4210110695": "5/18",
+        "I4392738279": "1/9"
+      },
+      "parent_split": "holdout-econ",
+      "work": {
+        "byline": [
+          [
+            "I2802331213"
+          ],
+          [
+            "I179097149",
+            "I4210110695"
+          ],
+          [
+            "I179097149",
+            "I4210110695",
+            "I4392738279"
+          ]
+        ],
+        "citations": 0,
+        "topics": [
+          [
+            "T11059",
+            "20"
+          ],
+          [
+            "T11711",
+            "20"
+          ],
+          [
+            "T11898",
+            "20"
+          ]
+        ],
+        "work_id": "W4383567583"
+      }
+    },
+    {
+      "actual": {
+        "I110525433": "1/3",
+        "I2801771032": "1/3",
+        "I3123046734": "1/3"
+      },
+      "audit": {
+        "budget": 8,
+        "checks": {
+          "combined": true,
+          "current": true,
+          "exact": false,
+          "per_work": true,
+          "support": true,
+          "total": true
+        },
+        "different_works": 1,
+        "error": null,
+        "error_code": null,
+        "id": "q3_english_author",
+        "point": {
+          "calls": 2,
+          "cap": 1,
+          "first": 1,
+          "found": true,
+          "found_at_cap": true
+        },
+        "policy": "author",
+        "probe": {
+          "calls": 3,
+          "current_agreement": true,
+          "found": true,
+          "path": [],
+          "replays": 1,
+          "rounds": 1,
+          "sets": [
+            {
+              "different": true,
+              "size": 1
+            }
+          ],
+          "steps": 0
+        },
+        "seed": 20261230,
+        "split": "one",
+        "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+        "status": "fail",
+        "witness": {
+          "citations": 0,
+          "groups": [
+            {
+              "actual_after": "1/3",
+              "actual_before": "0",
+              "actual_delta": "1/3",
+              "actual_present": true,
+              "expected_after": "1/4",
+              "expected_before": "0",
+              "expected_delta": "1/4",
+              "expected_present": true,
+              "institution_id": "I110525433"
+            },
+            {
+              "actual_after": "1/3",
+              "actual_before": "0",
+              "actual_delta": "1/3",
+              "actual_present": true,
+              "expected_after": "1/4",
+              "expected_before": "0",
+              "expected_delta": "1/4",
+              "expected_present": true,
+              "institution_id": "I2801771032"
+            },
+            {
+              "actual_after": "1/3",
+              "actual_before": "0",
+              "actual_delta": "1/3",
+              "actual_present": true,
+              "expected_after": "1/2",
+              "expected_before": "0",
+              "expected_delta": "1/2",
+              "expected_present": true,
+              "institution_id": "I3123046734"
+            }
+          ],
+          "work_id": "W4283583122"
+        },
+        "witness_source": "probe"
+      },
+      "expected": {
+        "I110525433": "1/4",
+        "I2801771032": "1/4",
+        "I3123046734": "1/2"
+      },
+      "parent_split": "holdout-eng",
+      "work": {
+        "byline": [
+          [
+            "I110525433",
+            "I2801771032"
+          ],
+          [
+            "I3123046734"
+          ]
+        ],
+        "citations": 0,
+        "topics": [
+          [
+            "T10323",
+            "22"
+          ],
+          [
+            "T10187",
+            "22"
+          ],
+          [
+            "T10363",
+            "22"
+          ]
+        ],
+        "work_id": "W4283583122"
+      }
+    }
+  ],
+  "candidate_sha256": "c1dacc1467d6c455cb8c11e5d7b4d68475bbe979d36568c774ce15d4e2d26a7e",
+  "post_hoc": true,
+  "report_sha256": "649dafd08630ffd912be408ca3a1fa35921d80cdd9af2df1cee2bb2f28cf0f1b",
+  "rows": [
+    {
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "83942c4c1f91abab4815f647f2c8434f05520d263dcf29ef98527d011ea62623",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "9041bad69e88756716876f9a91d2e23dd06ee398056255a7c6af22eecfecc456",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "policy": "author",
+      "split": "dev",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "policy": "link",
+      "split": "dev",
+      "sql_sha256": "a20368033f7fa814529bce4b5c570313857119c7fb2007b1ae57620b52698f90",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "policy": "author",
+      "split": "dev",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "policy": "link",
+      "split": "dev",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "02c912094d37b76ff9a233f29299d932ba0c04465b98d3e3987c1b81e356ac37",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "policy": "author",
+      "split": "dev",
+      "sql_sha256": "5deedd8d0a4d5492bffc1586d92c097a6e1a9612735cef213a5baaeb363bd70d",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "policy": "link",
+      "split": "dev",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "id",
+      "id": "q3_example_full",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "policy": "link",
+      "split": "dev",
+      "sql_sha256": "bb8720bb5211149295505ce54a58619b16c7e1d6fb24934f3da50a7d967591d4",
+      "status": "unsupported"
+    },
+    {
+      "anchor": {
+        "calls": 61,
+        "current_agreement": true,
+        "first_difference": null,
+        "id": "q3_english_full",
+        "policy": "full",
+        "replays": 0,
+        "rounds": 60,
+        "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+        "status": "certified",
+        "steps": 0,
+        "witness_work": null
+      },
+      "compatible": [
+        "full"
+      ],
+      "different_works": {
+        "author": 82,
+        "equal": 82,
+        "full": 0,
+        "link": 82
+      },
+      "error_code": null,
+      "id": "q3_english_full",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "a6efea97783eeb4d0914c57366c17786c35465d0df98f5e2f9c0e4d520c1aad5",
+      "status": "unsupported"
+    },
+    {
+      "anchor": {
+        "calls": 10,
+        "current_agreement": false,
+        "first_difference": {
+          "mask": "anchor/W4383605189",
+          "n": 141
+        },
+        "id": "q3_english_author",
+        "policy": "author",
+        "replays": 1,
+        "rounds": 1,
+        "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+        "status": "counterexample",
+        "steps": 7,
+        "witness_work": "W4392904763"
+      },
+      "compatible": [
+        "link"
+      ],
+      "different_works": {
+        "author": 26,
+        "equal": 57,
+        "full": 82,
+        "link": 0
+      },
+      "error_code": null,
+      "id": "q3_english_author",
+      "policy": "author",
+      "split": "dev",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "policy": "full",
+      "split": "holdout-cs",
+      "sql_sha256": "83942c4c1f91abab4815f647f2c8434f05520d263dcf29ef98527d011ea62623",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "sql_sha256": "9041bad69e88756716876f9a91d2e23dd06ee398056255a7c6af22eecfecc456",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "policy": "author",
+      "split": "holdout-cs",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "policy": "link",
+      "split": "holdout-cs",
+      "sql_sha256": "a20368033f7fa814529bce4b5c570313857119c7fb2007b1ae57620b52698f90",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "policy": "author",
+      "split": "holdout-cs",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "policy": "link",
+      "split": "holdout-cs",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "policy": "full",
+      "split": "holdout-cs",
+      "sql_sha256": "02c912094d37b76ff9a233f29299d932ba0c04465b98d3e3987c1b81e356ac37",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "policy": "author",
+      "split": "holdout-cs",
+      "sql_sha256": "5deedd8d0a4d5492bffc1586d92c097a6e1a9612735cef213a5baaeb363bd70d",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "policy": "link",
+      "split": "holdout-cs",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "id",
+      "id": "q3_example_full",
+      "policy": "full",
+      "split": "holdout-cs",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "policy": "link",
+      "split": "holdout-cs",
+      "sql_sha256": "bb8720bb5211149295505ce54a58619b16c7e1d6fb24934f3da50a7d967591d4",
+      "status": "unsupported"
+    },
+    {
+      "anchor": {
+        "calls": 66,
+        "current_agreement": true,
+        "first_difference": null,
+        "id": "q3_english_full",
+        "policy": "full",
+        "replays": 0,
+        "rounds": 65,
+        "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+        "status": "certified",
+        "steps": 0,
+        "witness_work": null
+      },
+      "compatible": [
+        "full"
+      ],
+      "different_works": {
+        "author": 74,
+        "equal": 74,
+        "full": 0,
+        "link": 74
+      },
+      "error_code": null,
+      "id": "q3_english_full",
+      "policy": "full",
+      "split": "holdout-cs",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "sql_sha256": "a6efea97783eeb4d0914c57366c17786c35465d0df98f5e2f9c0e4d520c1aad5",
+      "status": "unsupported"
+    },
+    {
+      "anchor": {
+        "calls": 10,
+        "current_agreement": false,
+        "first_difference": {
+          "mask": "anchor/W4406193720",
+          "n": 136
+        },
+        "id": "q3_english_author",
+        "policy": "author",
+        "replays": 1,
+        "rounds": 1,
+        "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+        "status": "counterexample",
+        "steps": 7,
+        "witness_work": "W4406502506"
+      },
+      "compatible": [
+        "link"
+      ],
+      "different_works": {
+        "author": 22,
+        "equal": 60,
+        "full": 74,
+        "link": 0
+      },
+      "error_code": null,
+      "id": "q3_english_author",
+      "policy": "author",
+      "split": "holdout-cs",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "policy": "full",
+      "split": "holdout-econ",
+      "sql_sha256": "83942c4c1f91abab4815f647f2c8434f05520d263dcf29ef98527d011ea62623",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "sql_sha256": "9041bad69e88756716876f9a91d2e23dd06ee398056255a7c6af22eecfecc456",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "policy": "author",
+      "split": "holdout-econ",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "policy": "link",
+      "split": "holdout-econ",
+      "sql_sha256": "a20368033f7fa814529bce4b5c570313857119c7fb2007b1ae57620b52698f90",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "policy": "author",
+      "split": "holdout-econ",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "policy": "link",
+      "split": "holdout-econ",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "policy": "full",
+      "split": "holdout-econ",
+      "sql_sha256": "02c912094d37b76ff9a233f29299d932ba0c04465b98d3e3987c1b81e356ac37",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "policy": "author",
+      "split": "holdout-econ",
+      "sql_sha256": "5deedd8d0a4d5492bffc1586d92c097a6e1a9612735cef213a5baaeb363bd70d",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "policy": "link",
+      "split": "holdout-econ",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "id",
+      "id": "q3_example_full",
+      "policy": "full",
+      "split": "holdout-econ",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "policy": "link",
+      "split": "holdout-econ",
+      "sql_sha256": "bb8720bb5211149295505ce54a58619b16c7e1d6fb24934f3da50a7d967591d4",
+      "status": "unsupported"
+    },
+    {
+      "anchor": {
+        "calls": 69,
+        "current_agreement": true,
+        "first_difference": null,
+        "id": "q3_english_full",
+        "policy": "full",
+        "replays": 0,
+        "rounds": 68,
+        "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+        "status": "certified",
+        "steps": 0,
+        "witness_work": null
+      },
+      "compatible": [
+        "full"
+      ],
+      "different_works": {
+        "author": 68,
+        "equal": 68,
+        "full": 0,
+        "link": 68
+      },
+      "error_code": null,
+      "id": "q3_english_full",
+      "policy": "full",
+      "split": "holdout-econ",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "sql_sha256": "a6efea97783eeb4d0914c57366c17786c35465d0df98f5e2f9c0e4d520c1aad5",
+      "status": "unsupported"
+    },
+    {
+      "anchor": {
+        "calls": 10,
+        "current_agreement": false,
+        "first_difference": {
+          "mask": "anchor/W4315491312",
+          "n": 133
+        },
+        "id": "q3_english_author",
+        "policy": "author",
+        "replays": 1,
+        "rounds": 1,
+        "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+        "status": "counterexample",
+        "steps": 7,
+        "witness_work": "W2921906707"
+      },
+      "compatible": [
+        "link"
+      ],
+      "different_works": {
+        "author": 21,
+        "equal": 39,
+        "full": 68,
+        "link": 0
+      },
+      "error_code": null,
+      "id": "q3_english_author",
+      "policy": "author",
+      "split": "holdout-econ",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "policy": "full",
+      "split": "holdout-eng",
+      "sql_sha256": "83942c4c1f91abab4815f647f2c8434f05520d263dcf29ef98527d011ea62623",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "sql_sha256": "9041bad69e88756716876f9a91d2e23dd06ee398056255a7c6af22eecfecc456",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "policy": "author",
+      "split": "holdout-eng",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "policy": "link",
+      "split": "holdout-eng",
+      "sql_sha256": "a20368033f7fa814529bce4b5c570313857119c7fb2007b1ae57620b52698f90",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "policy": "author",
+      "split": "holdout-eng",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "policy": "link",
+      "split": "holdout-eng",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "policy": "full",
+      "split": "holdout-eng",
+      "sql_sha256": "02c912094d37b76ff9a233f29299d932ba0c04465b98d3e3987c1b81e356ac37",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "policy": "author",
+      "split": "holdout-eng",
+      "sql_sha256": "5deedd8d0a4d5492bffc1586d92c097a6e1a9612735cef213a5baaeb363bd70d",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "policy": "link",
+      "split": "holdout-eng",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "id",
+      "id": "q3_example_full",
+      "policy": "full",
+      "split": "holdout-eng",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "policy": "link",
+      "split": "holdout-eng",
+      "sql_sha256": "bb8720bb5211149295505ce54a58619b16c7e1d6fb24934f3da50a7d967591d4",
+      "status": "unsupported"
+    },
+    {
+      "anchor": {
+        "calls": 53,
+        "current_agreement": true,
+        "first_difference": null,
+        "id": "q3_english_full",
+        "policy": "full",
+        "replays": 0,
+        "rounds": 52,
+        "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+        "status": "certified",
+        "steps": 0,
+        "witness_work": null
+      },
+      "compatible": [
+        "full"
+      ],
+      "different_works": {
+        "author": 105,
+        "equal": 105,
+        "full": 0,
+        "link": 105
+      },
+      "error_code": null,
+      "id": "q3_english_full",
+      "policy": "full",
+      "split": "holdout-eng",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass"
+    },
+    {
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "sql_sha256": "a6efea97783eeb4d0914c57366c17786c35465d0df98f5e2f9c0e4d520c1aad5",
+      "status": "unsupported"
+    },
+    {
+      "anchor": {
+        "calls": 10,
+        "current_agreement": false,
+        "first_difference": {
+          "mask": "anchor/W4210412509",
+          "n": 149
+        },
+        "id": "q3_english_author",
+        "policy": "author",
+        "replays": 1,
+        "rounds": 1,
+        "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+        "status": "counterexample",
+        "steps": 7,
+        "witness_work": "W3167667302"
+      },
+      "compatible": [
+        "link"
+      ],
+      "different_works": {
+        "author": 42,
+        "equal": 82,
+        "full": 105,
+        "link": 0
+      },
+      "error_code": null,
+      "id": "q3_english_author",
+      "policy": "author",
+      "split": "holdout-eng",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail"
+    }
+  ],
+  "schema": "sharecheck.qwen_diagnosis.v1",
+  "source": "external"
+}

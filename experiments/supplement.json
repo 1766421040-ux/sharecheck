@@ -1,0 +1,255 @@
+{
+  "examples": [
+    {
+      "budget": 8,
+      "candidate_id": "no_empty",
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": false,
+        "total": true
+      },
+      "different_works": 1,
+      "error": null,
+      "error_code": null,
+      "id": "no_empty.holdout-econ",
+      "name": "经济学保留集里，哪篇论文消失了？",
+      "note": "候选用内连接匹配署名，漏掉一篇零引用论文。当前各机构汇总仍一致，逐篇核对即可发现。",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "author",
+      "probe": {
+        "calls": 10,
+        "current_agreement": true,
+        "found": true,
+        "path": [
+          {
+            "keep": "right",
+            "left": 48,
+            "right": 48
+          },
+          {
+            "keep": "right",
+            "left": 24,
+            "right": 24
+          },
+          {
+            "keep": "right",
+            "left": 12,
+            "right": 12
+          },
+          {
+            "keep": "right",
+            "left": 6,
+            "right": 6
+          },
+          {
+            "keep": "right",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 96
+          }
+        ],
+        "steps": 7
+      },
+      "scenario": "main",
+      "seed": 20261230,
+      "source": "hand",
+      "split": "holdout-econ",
+      "sql": "WITH links AS (\nSELECT w.work_id, COALESCE(b.pos, 0) AS pos,\n       COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\nFROM works AS w\nJOIN byline AS b ON b.work_id = w.work_id\nLEFT JOIN affiliations AS a ON a.work_id = b.work_id AND a.pos = b.pos\n)\nSELECT a.work_id, a.institution_id, 1 AS num,\n       b.n * COUNT(*) OVER (PARTITION BY a.work_id, a.pos) AS den\nFROM links AS a JOIN (SELECT work_id, COUNT(DISTINCT pos) AS n\n                      FROM links GROUP BY work_id) AS b\nON b.work_id = a.work_id",
+      "sql_sha256": "addd76bd1a248aac8d7514f7281fd4dd368ab35c9b033132a4e398c8530e5e73",
+      "status": "fail",
+      "witness": {
+        "citations": 0,
+        "groups": [
+          {
+            "actual_after": "1443/14",
+            "actual_before": "1443/14",
+            "actual_delta": "0",
+            "actual_present": true,
+            "expected_after": "1457/14",
+            "expected_before": "1443/14",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "__UNKNOWN__"
+          }
+        ],
+        "work_id": "W7253587036"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "candidate_id": "no_empty",
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": false,
+        "total": true
+      },
+      "different_works": 1,
+      "error": null,
+      "error_code": null,
+      "id": "no_empty.seed33",
+      "name": "换个随机种子，八轮都没抽到",
+      "note": "同一篇、同一条手写 SQL，改用种子 33。前八轮均未抽到这篇，单篇见证来自精确明细。该次复演已计入种子扫描，不另计入主汇总。",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "author",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 113
+          },
+          {
+            "different": false,
+            "size": 111
+          },
+          {
+            "different": false,
+            "size": 97
+          },
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 97
+          },
+          {
+            "different": false,
+            "size": 85
+          },
+          {
+            "different": false,
+            "size": 108
+          },
+          {
+            "different": false,
+            "size": 101
+          }
+        ],
+        "steps": 0
+      },
+      "scenario": "replay",
+      "seed": 33,
+      "source": "hand",
+      "split": "holdout-econ",
+      "sql": "WITH links AS (\nSELECT w.work_id, COALESCE(b.pos, 0) AS pos,\n       COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\nFROM works AS w\nJOIN byline AS b ON b.work_id = w.work_id\nLEFT JOIN affiliations AS a ON a.work_id = b.work_id AND a.pos = b.pos\n)\nSELECT a.work_id, a.institution_id, 1 AS num,\n       b.n * COUNT(*) OVER (PARTITION BY a.work_id, a.pos) AS den\nFROM links AS a JOIN (SELECT work_id, COUNT(DISTINCT pos) AS n\n                      FROM links GROUP BY work_id) AS b\nON b.work_id = a.work_id",
+      "sql_sha256": "addd76bd1a248aac8d7514f7281fd4dd368ab35c9b033132a4e398c8530e5e73",
+      "status": "fail",
+      "witness": {
+        "citations": 0,
+        "groups": [
+          {
+            "actual_after": "1443/14",
+            "actual_before": "1443/14",
+            "actual_delta": "0",
+            "actual_present": true,
+            "expected_after": "1457/14",
+            "expected_before": "1443/14",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "__UNKNOWN__"
+          }
+        ],
+        "work_id": "W7253587036"
+      },
+      "witness_source": "exact"
+    }
+  ],
+  "schema": "sharecheck.supplement.v1",
+  "snapshots": [
+    {
+      "field_id": "20",
+      "id": "holdout-econ",
+      "n_byline": 488,
+      "n_empty": 1,
+      "n_missing": 67,
+      "n_multi": 27,
+      "n_organizations": 61,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "e1c94e06c17d37c3296352aa4c14003a487b7b862d6520b399f985b7842fe013",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2023%2Ctype%3Aarticle%2Ctopics.field.id%3A20&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8132&per_page=200",
+      "year": 2023
+    }
+  ],
+  "stories": [
+    {
+      "byline": [],
+      "citations": 0,
+      "note": "经济学保留片中这篇没有署名。四种合同都要求机构未知时保留一份。",
+      "split": "holdout-econ",
+      "title": "无署名论文的第一条引用",
+      "topics": [
+        [
+          "T10471",
+          "20"
+        ],
+        [
+          "T10797",
+          "14"
+        ],
+        [
+          "T10880",
+          "14"
+        ]
+      ],
+      "weights": {
+        "author": {
+          "__UNKNOWN__": "1"
+        },
+        "equal": {
+          "__UNKNOWN__": "1"
+        },
+        "full": {
+          "__UNKNOWN__": "1"
+        },
+        "link": {
+          "__UNKNOWN__": "1"
+        }
+      },
+      "work_id": "W7253587036"
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data:;connect-src 'none';object-src 'none';base-uri 'none';form-action 'none'">
+<link rel="icon" href="data:,">
+<title>ShareCheck · 同一份 SQL 的两次重写</title>
+<style>
+:root{--paper:#f6f7f3;--ink:#172f31;--dim:#506965;--line:#dce4dd;--fog:#eff3ef;--green:#126656;--mint:#e5f4ed;--ochre:#9c481c;--warm:#fcf0e6;--blue:#435d74;--ice:#eff3f7;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--title:"Avenir Next","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:18px}
+body{background:var(--paper);color:var(--ink);margin:0;font:15px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;text-rendering:optimizeLegibility;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+button,select{font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button{border:0;background:transparent;padding:0;font-weight:610}
+button:hover:not(:disabled){filter:brightness(.88)}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,[tabindex="0"]:focus-visible{outline:3px solid #16869b;outline-offset:3px}
+button:disabled{cursor:default;opacity:.5}
+h1,h2,h3,p,pre,ul,ol,figure{margin:0}
+h1,h2,h3{font:700 21px/1.38 var(--title);letter-spacing:-.02em}
+h1{font-size:clamp(28px,2.7vw,39px);font-weight:760}
+h1 span{display:inline-block}
+h3{font-size:16px}
+code,.mono{font:13px/1.6 var(--mono);overflow-wrap:anywhere}
+a,.link{color:var(--green);font-weight:620;text-underline-offset:3px}
+.link{min-height:32px;text-align:left;font-size:14px}
+.link:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.flex,.spread,.row,.tools,.nav,.versions,.brand,.brand i{display:flex;align-items:center}
+.spread{justify-content:space-between;gap:12px;flex-wrap:wrap}
+.row,.tools{gap:10px;flex-wrap:wrap}
+.tools{gap:8px}
+.wrap>*{min-width:0}
+header{background:white;border-bottom:1px solid var(--line)}
+header .wrap{min-height:66px;gap:20px}
+.brand{gap:10px;font:750 22px/1 var(--title);letter-spacing:-.04em}
+.brand i{background:#155d52;border-radius:9px;width:32px;height:32px;justify-content:center}
+.brand small{font:560 14px/1.5 system-ui;color:var(--dim);border-left:1px solid var(--line);padding-left:14px;margin-left:6px;letter-spacing:0}
+.nav{gap:clamp(20px,3vw,42px)}
+.nav button{font-size:14px;color:var(--dim);min-height:42px}
+.nav button:hover{color:var(--green)}
+.quiet{font-size:13px;color:var(--dim)}
+.eyebrow{font-size:12px;letter-spacing:.08em;font-weight:680;color:var(--green);display:flex;align-items:center;gap:8px}
+.eyebrow:before{width:20px;height:2px;background:currentColor;content:""}
+.hero{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(355px,1fr);align-items:center;gap:44px;padding:32px 0 28px}
+.hero h1{margin:9px 0 10px}
+.hero .lead{font-size:15px;color:var(--dim);line-height:1.77;max-width:665px}
+.lead strong{color:var(--ink);font-weight:670}
+.hero-table{padding-left:25px;border-left:1px solid #cdd9d0}
+.hero-table table{font-size:14px}
+.hero-table th,.hero-table td{padding:6px 4px}
+.hero-table td{font:690 23px/1.3 var(--title);white-space:nowrap;letter-spacing:-.035em}
+.hero-table .smallnum{font-size:14px;font-weight:550;color:var(--dim);letter-spacing:0}
+.hero-table td:last-child{color:var(--ochre)}
+.hero-table th:last-child,.hero-table td:last-child{text-align:right}
+.panel{border:1px solid var(--line);border-radius:16px;background:white;box-shadow:0 2px 4px #1a332406;min-width:0}
+.pad{padding:clamp(20px,2vw,28px)}
+main section+section,main>details{margin-top:18px}
+.rule{margin-top:21px;padding-top:19px;border-top:1px solid var(--line)}
+.head{gap:14px;margin-bottom:17px}
+.head h2{font-size:20px}
+.label{color:var(--dim);font-size:13px;font-weight:590;white-space:nowrap}
+.select{position:relative;display:inline-flex;min-width:0;max-width:100%}
+.select:after{content:"";position:absolute;right:14px;top:42%;width:7px;height:7px;border-bottom:1.5px solid var(--dim);border-right:1.5px solid var(--dim);transform:translateY(-50%) rotate(45deg);pointer-events:none}
+select{appearance:none;width:100%;min-width:0;padding:9px 32px 9px 12px;border:1px solid #cbd9cf;border-radius:8px;background:#fff;min-height:42px;font-size:14px;font-weight:590}
+.pick{width:236px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:9px 12px;border:1px solid #ccd9d1;background:#fff;border-radius:8px;font-size:14px;line-height:1.5;min-height:42px}
+.btn.arrow{width:40px;font-size:19px;padding:4px 5px;font-weight:500}
+.btn.main{background:var(--green);border-color:var(--green);color:white}
+.caption{font-size:13px;color:var(--dim)}
+.title-block{background:#f2f6f2;padding:14px 17px;border-radius:11px;border-left:3px solid #31836c}
+.title-block h3{font-size:18px;color:#145747}
+.title-block p{font-size:14px;margin-top:4px;line-height:1.6;color:#3f5e57}
+.title-block .mono{font-size:12px;color:var(--dim)}
+.versions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:15px 0;align-items:stretch}
+.version{border:1px solid var(--line);border-radius:11px;padding:14px 15px;min-width:0}
+.version .spread{gap:6px}
+.version .note{font-size:13px;color:var(--dim);margin:6px 0 0}
+.version b{font-size:14px;font-weight:650}
+.version .line{font-size:14px;overflow-wrap:anywhere}
+.badge{display:inline-block;border-radius:6px;font-weight:650;font-size:12px;line-height:1.55;padding:4px 8px;white-space:nowrap}
+.unsupported{background:var(--ice);color:var(--blue)}
+.fail{background:var(--warm);color:var(--ochre)}
+.pass{background:var(--mint);color:var(--green)}
+.feedback{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:15px;align-items:center;font-size:14px}
+.feedback code{font-size:13px;background:#f7f6f2;padding:9px 12px;border-radius:7px;white-space:pre-wrap}
+.segment{padding:4px;border-radius:9px;background:#edf2ed;display:inline-flex;max-width:100%;gap:2px;align-items:stretch}
+.segment button{padding:5px 12px;font-size:13px;color:var(--dim);white-space:nowrap;border-radius:6px;min-height:32px}
+.segment button[aria-pressed=true]{color:var(--green);background:#fff;box-shadow:0 1px 4px #17322218;font-weight:680}
+.code-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:12px}
+.code-panel{background:#163739;color:#e4f1e9;border-radius:11px;overflow:hidden}
+.code-header{border-bottom:1px solid #426063;padding:8px 14px;font-weight:600;font-size:13px;color:#f1f8f3;gap:6px}
+.code-header button{font-size:12px;color:#bfdfd7;min-height:26px}
+.code-panel pre{max-height:415px;overflow:auto;tab-size:3;font:12.8px/1.68 var(--mono);padding:11px 0 14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.code-panel .ln{display:block;position:relative;padding:1px 14px 1px 47px;min-height:1.67em}
+.ln:before{content:attr(data-n);position:absolute;left:10px;width:24px;text-align:right;color:#aac6bf;font-size:11px}
+.ln.lost{background:#663f2c;color:#ffdfbb}
+.ln.gain{background:#135846;color:#e9fcdf}
+.ln.lost:before{color:#f6c39b}
+.ln.gain:before{color:#b4efd7}
+.ln.skip{color:#afc9c5}
+.ln b{font-weight:650;color:#9be1cd}
+.ln i{color:#ffd8a8;font-style:normal}
+.ln.lost b,.ln.gain b{color:inherit}
+#code-note{margin-top:10px}
+#evidence{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+#evidence .item:only-child{grid-column:1/-1}
+.item{min-width:0}
+.item h3{font-size:16px}
+.item p{margin-top:5px}
+.item .subhead{margin-top:12px}
+.error-box{font-size:13px;color:var(--blue);padding:11px 14px;background:var(--ice);margin-top:10px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere}
+.table-wrap{overflow:auto;max-width:100%;min-width:0}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;text-align:left}
+th,td{padding:11px 8px;border-bottom:1px solid #e4ebe5;vertical-align:middle}
+th{font-weight:570;color:var(--dim);font-size:13px}
+th:first-child,td:first-child{padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+tbody th{color:var(--ink);font-weight:610;font-size:14px}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.strip th,.strip td{white-space:nowrap}
+.keyrow[data-current=true]{background:#eff7f0}
+.keyrow:hover{background:#f4f7f4}
+.keyrow td,.keyrow th{padding-block:8px}
+.item td{white-space:nowrap}
+.item td.hot{font-weight:670;color:var(--ochre)}
+.item td.good{font-weight:670;color:var(--green)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+details{min-width:0}
+summary{display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:15px;font-weight:630;cursor:pointer;list-style:none}
+summary:after{content:"+";color:var(--green);font-size:20px}
+details[open]>summary:after{content:"−"}
+summary::-webkit-details-marker{display:none}
+.panel>summary{padding:16px 24px}
+.details-body{padding:2px 24px 22px}
+.detail-open{border:1px solid var(--line);border-radius:10px;margin-top:17px}
+.detail-open summary{padding:12px 16px}
+.detail-open .details-body{padding:3px 16px 16px}
+.plain{white-space:pre-wrap;font:13px/1.6 var(--mono);overflow-wrap:anywhere;border-radius:8px;background:#f3f6f3;padding:13px 15px;max-height:335px;overflow:auto;margin-top:7px}
+.prose{white-space:pre-wrap;padding:12px 14px;background:#f5f7f3;font-size:14px;border-radius:8px;overflow-wrap:anywhere;margin-top:7px}
+.details-body h3:not(:first-child){margin-top:14px}
+.details-body p{margin-top:7px}
+.details-body .detail-open{margin-top:13px}
+.selected-task{min-width:0}
+.batch-note{font-size:14px;color:var(--dim);margin-bottom:10px}
+.overall-table td{font-weight:600}
+.overall-table td small{font-size:12px;color:var(--dim);font-weight:450}
+.stat{background:#f1f6f2;padding:14px 16px;border-radius:10px}
+.stat h3{font-size:14px;color:#3d635b}
+.stat b{display:block;font:690 24px/1.5 var(--title);letter-spacing:-.02em}
+.stat p{font-size:13px;color:var(--dim)}
+.paired-outcome{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.stat.warm{background:#fbf4ec}
+.stat.warm h3,.stat.warm b{color:var(--ochre)}
+.cost-note{font-size:14px;margin-top:8px;color:var(--dim)}
+#all-cases .link{font-size:13px}
+#costs td{white-space:nowrap}
+.controls .quiet{font-size:13px}
+.boundary{padding-left:20px}
+.boundary li{margin-top:9px}
+footer{color:var(--dim);font-size:12px;margin:22px 0 18px;padding-top:14px;border-top:1px solid var(--line)}
+#failure{color:var(--ochre);padding:18px 0}
+#pager{font-size:13px;color:var(--dim)}
+.sr{width:1px;height:1px;position:absolute;clip-path:inset(50%);white-space:nowrap;overflow:hidden}
+#copy-source{white-space:pre}
+@media(max-width:1050px){
+ .wrap{width:94vw}
+ .hero{gap:22px;grid-template-columns:1.45fr minmax(315px,1fr)}
+ .hero-table{padding-left:16px}
+ .hero-table td{font-size:21px}
+ .hero-table tbody th{font-size:13px}
+ .code-panel pre{font-size:12px}
+ #evidence{grid-template-columns:1fr}
+ .grid2{gap:15px}
+}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;gap:12px;padding:22px 0}
+ .hero-table{border:0;padding:0}
+ .hero-table tbody th{width:42%}
+ .hero-table td{font-size:20px}
+ .controls{width:100%}
+ .controls>.row{flex:1}
+ .pick{width:auto;flex:1}
+ .code-grid,.grid2{grid-template-columns:minmax(0,1fr)}
+ .versions{gap:8px}
+ .version{padding:11px}
+ .feedback{grid-template-columns:1fr max-content;gap:4px 10px}
+ .feedback code{grid-column:1/-1;grid-row:2}
+ .paired-outcome{gap:8px}
+ .hero .lead{font-size:14px}
+ .nav{gap:18px}
+ .brand small{display:none}
+}
+@media(max-width:610px){
+ .wrap{width:calc(100% - 26px)}
+ header .wrap{gap:5px;min-height:58px}
+ .brand{font-size:18px;gap:6px}
+ .brand i{width:27px;height:27px}
+ .brand svg{width:18px}
+ .nav{gap:14px}
+ .nav button{font-size:13px}
+ .nav button:first-child{display:none}
+ .panel{border-radius:12px}
+ .pad{padding:15px}
+ .hero{padding:20px 0 16px;gap:9px}
+ .hero h1{margin:7px 0;font-size:26px}
+ .hero-table th,.hero-table td{padding:5px 2px}
+ .hero-table td{font-size:19px}
+ .hero-table th,.hero-table tbody th{font-size:12px}
+ .hero-table .smallnum{font-size:12px}
+ .eyebrow{font-size:11px}
+ .head h2,h2{font-size:18px}
+ .head{margin-bottom:12px;gap:10px}
+ .case-bar>.tools,.controls{width:100%;gap:6px}
+ .case-bar .select{flex:1}
+ .case-bar>.tools .label{display:none}
+ .controls>.row{flex-basis:100%;min-width:0;gap:6px}
+ .controls>.row .select{flex:1}
+ .controls .row>button{width:35px;font-size:18px}
+ .title-block{padding:10px 12px}
+ .title-block h3{font-size:16px}
+ .title-block p{font-size:13px}
+ .title-block .mono{font-size:11px}
+ .title-block .spread{gap:4px}
+ .versions{grid-template-columns:1fr;gap:7px;margin:12px 0}
+ .version{display:grid;grid-template-columns:1fr;padding:9px 12px;gap:0}
+ .version .note{margin-top:3px}
+ .version .line{font-size:13px}
+ .feedback{font-size:13px}
+ .feedback code{font-size:12px;line-height:1.55}
+ .code-grid{gap:10px}
+ .code-header{padding:6px 10px}
+ .code-panel pre{font-size:12px;max-height:310px}
+ .code-panel .ln{padding-left:37px;padding-right:9px}
+ .ln:before{left:3px}
+ .segment button{font-size:13px;padding:5px 10px}
+ .rule{margin-top:16px;padding-top:14px}
+ .panel>summary{padding:13px 15px}
+ .details-body{padding:0 15px 16px}
+ .detail-open .details-body{padding:2px 12px 13px}
+ .detail-open summary{padding:10px 12px}
+ summary{font-size:14px}
+ .plain,.prose{font-size:12px;padding:10px 11px}
+ .cost-note,.batch-note,.boundary{font-size:13px}
+ .paired-outcome{grid-template-columns:1fr}
+ .stat{padding:11px 13px}
+ .stat b{font-size:21px}
+ table,tbody th,.keyrow .link{font-size:13px}
+ th,td{padding:8px 6px}
+ .strip th{font-size:12px}
+ #quick{font-size:13px}
+ .mobile-help{display:block}
+ footer.spread{gap:4px}
+}
+@media(max-width:365px){
+ .wrap{width:calc(100% - 20px)}
+ .brand{font-size:16px}
+ .hero h1{font-size:24px}
+ .pad{padding:12px}
+ .nav{gap:9px}
+ .segment button{font-size:12px;padding-inline:7px}
+}
+@media print{
+ header,.nav,.btn,.link#quick,.controls,footer,.segment{display:none}
+ body{background:#fff;font-size:12px}
+ .wrap{width:100%}
+ .panel{break-inside:auto;box-shadow:none}
+ .code-panel,.stat,.version,.badge{print-color-adjust:exact;-webkit-print-color-adjust:exact;break-inside:avoid}
+ .code-panel pre,.plain,.table-wrap{max-height:none;overflow:visible}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap spread">
+  <div class="brand"><i aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none"><path d="M3 12h4c4 0 4-7 9-7h5M7 12c4 0 4 7 9 7h5" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/><circle cx="3" cy="12" r="2.5" fill="#fff"/><circle cx="20" cy="5" r="2.5" fill="#a5e1cf"/><circle cx="20" cy="19" r="2.5" fill="#ffbc74"/></svg></i>ShareCheck <small>配对重写实验</small></div>
+  <nav class="nav" aria-label="章节"><button data-go="one">逐条复盘</button><button data-go="batch">整批结果</button><button data-go="limits">结论边界</button></nav>
+</div></header>
+<main class="wrap">
+<noscript>请在支持 JavaScript 的浏览器中打开此文件。本地展示不需要联网。</noscript>
+<p id="failure" hidden>无法读取演示记录，请核对 HTML 是否完整。</p>
+<div class="hero">
+  <div><div class="eyebrow">Qwen3-14B · 4 位量化 · 开发快照</div>
+    <h1><span>多给一条反馈，</span><span>SQL 改对了吗？</span></h1>
+    <p class="lead" id="lead"></p>
+  </div>
+  <div class="hero-table">
+   <table aria-label="开发快照上的重写结果"><thead><tr><th scope="col">重写条件</th><th scope="col">可核对份额</th><th scope="col">通过</th></tr></thead><tbody id="hero-totals"></tbody></table>
+  </div>
+</div>
+
+<section class="panel pad" id="one">
+  <div class="spread head case-bar">
+    <div class="row"><h2 tabindex="-1">逐条复盘</h2><span id="pager"></span></div>
+    <div class="controls tools">
+      <div class="row">
+        <button class="btn arrow" id="prev" aria-label="上一个请求">←</button>
+        <label class="select pick"><select id="item" aria-label="选择原始请求"></select></label>
+        <button class="btn arrow" id="next" aria-label="下一个请求">→</button>
+      </div>
+      <div class="row">
+        <label class="select"><select id="split" aria-label="选择评分快照"></select></label>
+      </div>
+    </div>
+  </div>
+  <div class="title-block" aria-live="polite">
+    <div class="spread"><h3 id="item-title"></h3><span class="mono" id="case-id"></span></div>
+    <p id="case-explain"></p>
+  </div>
+  <div class="versions" id="versions"></div>
+  <div class="feedback" id="feedback">
+    <strong id="feedback-label"></strong><code id="extra"></code>
+    <button class="link" id="see-feedback">看完整提问与反馈 ↓</button>
+  </div>
+  <div id="editor" class="rule">
+    <div class="spread">
+      <div class="row"><h3>SQL 对照</h3>
+      <div class="segment" id="arm" role="group" aria-label="选择改稿">
+        <button data-v="a" aria-pressed="false">A 自查</button><button data-v="b" aria-pressed="true">B 加反馈</button>
+      </div></div>
+      <div class="segment" id="mode" role="group" aria-label="选择 SQL 视图">
+       <button data-v="change" aria-pressed="true">改动行</button><button data-v="full" aria-pressed="false">全文</button>
+      </div>
+    </div>
+    <div class="code-grid">
+      <div class="code-panel">
+        <div class="spread code-header"><span>首稿</span><button data-select="base">选中全文</button></div>
+        <pre id="before" tabindex="0" aria-label="首稿 SQL"></pre>
+      </div>
+      <div class="code-panel">
+        <div class="spread code-header"><span id="modified-label"></span><button data-select="revision">选中全文</button></div>
+        <pre id="after" tabindex="0" aria-label="改写后 SQL"></pre>
+      </div>
+    </div>
+    <p class="quiet" id="code-note"></p>
+  </div>
+  <div class="rule" id="evidence"></div>
+  <details class="detail-open" id="prompts"><summary>原始请求、机器反馈与生成记录</summary><div class="details-body" id="prompt-body"></div></details>
+  <div class="rule">
+    <div class="spread"><h3>同一份改稿，换一份快照</h3><span class="quiet">选择快照可查看对应证据</span></div>
+    <div class="table-wrap" tabindex="0" aria-label="四份快照的结果">
+      <table class="strip"><thead><tr><th scope="col">快照</th><th scope="col">无署名论文</th><th scope="col">首稿</th><th scope="col">A 自查</th><th scope="col">B 加反馈</th></tr></thead><tbody id="four"></tbody></table>
+    </div>
+    <p id="four-note" class="caption"></p>
+  </div>
+  <div class="spread rule"><button class="link" id="quick"></button><button class="btn" data-go="all">查看全部请求 ↓</button></div>
+</section>
+
+<section class="panel pad" id="batch">
+  <div class="spread head"><h2 tabindex="-1">整批结果</h2>
+    <div class="segment" id="denom" role="group" aria-label="候选分母"><button data-v="pairs" aria-pressed="true">15 对重写</button><button data-v="all" aria-pressed="false">含保留稿 16 条</button></div>
+  </div>
+  <p class="batch-note" id="scope-note"></p>
+  <div class="table-wrap" tabindex="0" aria-label="分快照的完整评测表"><table class="strip overall-table">
+    <thead><tr><th scope="col">评分快照</th><th scope="col">首稿</th><th scope="col">A 自查</th><th scope="col">B 加反馈</th></tr></thead><tbody id="overall"></tbody>
+  </table></div>
+  <p class="caption">每格依次为通过、分配错误、不支持的条数。四个快照复用同一批 SQL。</p>
+  <div class="rule"><h3>开发快照上，15 对改稿的判定有何变化？</h3>
+    <div class="paired-outcome" id="movement"></div>
+    <p id="counterfactual" class="cost-note"></p>
+  </div>
+  <div class="rule"><h3>这 30 次重写花了多少？</h3>
+    <div class="table-wrap" tabindex="0" aria-label="开发快照上的重写代价"><table class="strip">
+      <thead><tr><th scope="col">条件</th><th scope="col">输入 token</th><th scope="col">输出 token</th><th scope="col">推理耗时</th><th scope="col">未通过</th></tr></thead>
+      <tbody id="costs"></tbody></table>
+    </div>
+    <p class="cost-note" id="usage-note"></p>
+  </div>
+</section>
+
+<details class="panel" id="all">
+  <summary>查找全部 16 份首稿与改稿</summary>
+  <div class="details-body"><p class="batch-note">下表按开发快照判定。选择题目回到逐条复盘，最后一列记录 B 相对首稿的变化。</p>
+    <div class="table-wrap" tabindex="0" aria-label="全部请求与判定"><table class="strip"><thead><tr><th>原始请求</th><th>首稿</th><th>A 自查</th><th>B 加反馈</th><th>B 的变化</th></tr></thead><tbody id="all-cases"></tbody></table></div>
+  </div>
+</details>
+<details class="panel" id="limits">
+  <summary>这些结果能说明什么？</summary>
+  <div class="details-body">
+    <ul class="boundary">
+      <li>两个分支看到相同的系统说明、用户请求、首稿和自查要求，都已知道首稿没有通过。B 额外获得开发快照的一段 JSON。输入随之变长，无法单独识别内容与长度各自的作用。</li>
+      <li>每份需重写的首稿对应两次独立对话。按原始顺序交替先运行 A 或先运行 B。生成温度为 0，关闭思考模式，每次最多 768 个 token。每组仅生成一次，不从首稿和改稿中择优。</li>
+      <li>首稿中有 14 条因 SQLite 或输出约定无法核对份额，只有 1 条提供了具体论文的增量差异。单个例子无法说明这类反馈的平均收益。不支持也不等于已经证明分配错误。</li>
+      <li>重写实验在首次评分后追加。四份快照的首轮结果均已知，后面三份只能观察改稿在不同数据上的表现，不能当作新盲测。题目由人工设计，不据此推断一般 SQL 任务的正确率。</li>
+    </ul>
+    <h3>怎样追溯原文？</h3><p class="quiet">在项目内用请求编号查找 model/ 与 repair/ 下的 freeze.json、evidence/raw.jsonl 和候选文件。重写规则见 repair/protocol.md，完整结果见 repair/results.md。以下为本页核验的文件摘要。</p>
+    <pre class="plain" id="provenance" tabindex="0"></pre>
+  </div>
+</details>
+<footer class="spread"><span>ShareCheck · 配对重写实验</span><span>离线复盘已保存的生成与判定记录，页面不会执行 SQL。</span></footer>
+</main>
+<pre class="sr" id="copy-source" aria-hidden="true"></pre>
+<div class="sr" id="announce" aria-live="polite"></div>
+<script id="payload" type="application/json">@@SHARECHECK_REPLAY@@</script>
+<script>
+"use strict";
+(()=>{
+const data=JSON.parse(document.getElementById("payload").textContent);
+const $=id=>document.getElementById(id);
+const text=(id,value)=>$(id).textContent=String(value);
+function el(tag,cls,value){
+  const n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(value!==undefined)n.textContent=String(value);
+  return n;
+}
+const fmt=n=>new Intl.NumberFormat("zh-CN").format(n);
+const time=ms=>(ms/1000).toFixed(1)+" 秒";
+const items=data.cases, pairs=items.filter(c=>!c.retained);
+const style={brief:"简要说明",boundary:"强调边界",example:"举例说明",english:"英文提问"};
+const policy={author:"署名均分",equal:"机构均分",link:"关联均分",full:"每家记全额"};
+const status={pass:"通过",fail:"分配错误",unsupported:"不支持"};
+const names={base:"首稿",a:"A 自查",b:"B 加反馈"};
+const legs=["base","a","b"];
+const label=c=>style[c.style]+" · "+policy[c.policy];
+const splitName=key=>{
+  const snap=data.snapshots.find(s=>s.id===key);
+  return (key==="dev"?"开发":"迁移")+" · "+snap.year+" "+({"17":"计算机","20":"经济学","22":"工程"}[snap.field_id]);
+};
+const score=(item,v,key="dev")=>item.versions[v].scores[key];
+const byId=key=>items.findIndex(c=>c.id===key);
+const mainId=byId("q3_example_link"), riskId=byId("q3_english_author");
+let current=mainId, split="dev", arm="b", mode="change", denom="pairs";
+const choice=()=>items[current];
+const badge=s=>el("span","badge "+s,status[s]);
+const mkButton=(message,fn)=>{const b=el("button","link",message);b.onclick=fn;return b;};
+const count=(group,v,key="dev")=>{
+  const out={pass:0,fail:0,unsupported:0};
+  for(const c of group)out[score(c,v,key).status]++;
+  return out;
+};
+function rowName(title){
+  const h=el("th","",typeof title==="string"?title:undefined);
+  h.scope="row";if(typeof title!=="string")h.append(title);return h;
+}
+function options(id,entries){
+  for(const [value,name] of entries){const o=el("option","",name);o.value=String(value);$(id).append(o);}
+}
+function press(id,v){
+  $(id).querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===v)));
+}
+function go(id){
+  const root=$(id);
+  if(root.tagName==="DETAILS")root.open=true;
+  const heading=root.querySelector("summary,h2");
+  if(heading)heading.focus({preventScroll:true});
+  root.scrollIntoView({block:"start"});
+}
+function move(index,bring=false){
+  current=(index+items.length)%items.length;
+  arm="b";mode="change";
+  renderCase();
+  if(bring)go("one");
+}
+function reason(row){
+  const err=row.error||"";
+  if(row.status==="pass")return "逐篇逐机构的份额相符";
+  if(row.status==="fail")return row.different_works+" 篇论文分配不符";
+  if(err.includes("DISTINCT is not supported"))return "窗口函数不支持 DISTINCT";
+  if(err.includes("ambiguous column"))return "字段名有歧义";
+  if(err.includes("no such column"))return "引用了找不到的字段";
+  if(err.includes("not authorized"))return "受限执行环境拒绝此操作";
+  return {weight:"分子或分母不合要求",columns:"输出列名或顺序不符",id:"返回了未知编号"}[row.error_code]||"SQLite 或接口拒绝";
+}
+function stage(c,v,key){
+  if(c.retained)return "首轮通过，沿用原稿";
+  const prev=score(c,"base",key),next=score(c,v,key);
+  if(prev.status==="unsupported"&&next.status==="fail")return "可核对了，分配仍未通过";
+  if(prev.status!=="unsupported"&&next.status==="unsupported")return "从可核对变成不支持";
+  if(next.status==="pass")return "通过份额核对";
+  if(c.versions.base.sql===c.versions[v].sql)return "SQL 与首稿相同";
+  if(next.status==="unsupported"){
+    const same=prev.error_code===next.error_code&&prev.error===next.error;
+    return same?"改了 SQL，报错相同":"报错变化，仍不支持";
+  }
+  return "改后仍有分配差异";
+}
+function summary(){
+  const accepted=["a","b"].map(v=>count(pairs,v));
+  const seen=accepted.map(x=>x.pass+x.fail);
+  $("lead").append(document.createTextNode("同样的 "+pairs.length+" 份未通过首稿，A、B 各重写一次。"),
+    el("strong","","两组均无一通过。"),document.createTextNode("加上机器反馈后，可核对份额的查询从 "+seen[0]+" 条增到 "+seen[1]+" 条，但这 "+seen[1]+" 条都分错了。"));
+  for(const [i,v] of ["a","b"].entries()){
+    const tr=el("tr","");
+    tr.append(rowName(v==="a"?"A 只提示自查":"B 另附反馈"));
+    for(const n of [seen[i],accepted[i].pass]){
+      const cell=el("td","",n);
+      cell.append(el("span","smallnum"," / "+pairs.length));tr.append(cell);
+    }
+    $("hero-totals").append(tr);
+  }
+  const firstBad=pairs.filter(c=>score(c,"base").status==="unsupported");
+  const introduced=firstBad.filter(c=>score(c,"b").status==="fail").length;
+  const lost=pairs.filter(c=>score(c,"base").status!=="unsupported"&&score(c,"b").status==="unsupported").length;
+  for(const [name,k,note,cls] of [
+    ["原先不支持，B 组能核对",introduced+" 条","这些查询都分错了。首稿没有可比份额，无法判断错误何时产生。",""],
+    ["原先能核对，B 组遭拒",lost+" 条","唯一收到单篇增量反馈的查询改用 SQLite 不支持的窗口写法。","warm"],
+    ["其余仍未进入核对",accepted[1].unsupported-lost+" 条","其中 "+firstBad.filter(c=>c.versions.base.sql===c.versions.b.sql).length+" 条 SQL 与首稿逐字相同。报错变化也不能单独证明修复。",""]
+  ]){
+    const block=el("div","stat "+cls);
+    block.append(el("h3","",name),el("b","",k),el("p","",note));$("movement").append(block);
+  }
+  const same=v=>pairs.filter(c=>c.versions.base.sql===c.versions[v].sql).length;
+  text("counterfactual","15 对中，仅 A 通过、仅 B 通过、两边都通过的各有 0 对，余下 15 对都未通过。提取后的 SQL 与首稿完全相同的，A 有 "+same("a")+" 条，B 有 "+same("b")+" 条。");
+  for(const [i,v] of ["a","b"].entries()){
+    const r=data.arms[v],tr=el("tr","");
+    tr.append(rowName(names[v]));
+    for(const val of [fmt(r.input_tokens),fmt(r.output_tokens),time(r.inference_ms),(pairs.length-accepted[i].pass)+" / "+pairs.length])tr.append(el("td","",val));
+    $("costs").append(tr);
+  }
+  text("usage-note","B 比 A 多用 "+fmt(data.arms.b.input_tokens-data.arms.a.input_tokens)+" 个输入 token。整轮共 "+time(data.wall_ms)+"，其中加载模型 "+time(data.load_ms)+"。首条请求计入 A，耗时 "+time(data.first_ms)+"，可能含首次推理准备时间。两组耗时不宜直接比较生成速度。");
+  const table=$("all-cases");
+  items.forEach((c,i)=>{
+    const tr=el("tr","");
+    const jump=mkButton(label(c),()=>{split="dev";move(i,true);});
+    jump.title=c.id;
+    tr.append(rowName(jump));
+    for(const v of legs){const td=el("td","");td.append(badge(score(c,v).status));tr.append(td);}
+    tr.append(el("td","quiet",stage(c,"b","dev")));table.append(tr);
+  });
+  text("provenance",Object.entries(data.digests).map(([name,value])=>name+"\n"+value).join("\n\n"));
+}
+function overall(){
+  press("denom",denom);
+  const group=denom==="pairs"?pairs:items;
+  text("scope-note",denom==="pairs"?"只看实际重写的 15 份首稿。开发快照中，首稿已经通过的 1 份没有重写。":
+    "本表加入 A、B 都原样保留的 q3_english_full。它带来的 1 份通过不计作重写成功。");
+  $("overall").replaceChildren();
+  for(const snap of data.snapshots){
+    const tr=el("tr","");tr.append(rowName(splitName(snap.id)));
+    for(const v of legs){
+      const n=count(group,v,snap.id);
+      const td=el("td","",n.pass+" / "+n.fail+" / "+n.unsupported);
+      td.setAttribute("aria-label",names[v]+"，通过 "+n.pass+"，分错 "+n.fail+"，不支持 "+n.unsupported);
+      tr.append(td);
+    }
+    $("overall").append(tr);
+  }
+}
+function renderCase(){
+  const c=choice(), orig=score(c,"base",split), revised=score(c,"b",split);
+  $("item").value=String(current);$("split").value=split;
+  text("pager",(current+1)+" / "+items.length);
+  text("case-id",c.id);
+  const snap=data.snapshots.find(s=>s.id===split);
+  let heading=stage(c,"b",split),detail=label(c)+"。"+reason(revised)+"。";
+  if(current===mainId){
+    heading=revised.status==="pass"?"同一份 B 改稿，在这份快照上通过了":"窗口函数能执行了，却漏掉了无署名论文";
+    detail="B 把 COUNT(DISTINCT pos) 改成 COUNT(*)，但原有 WHERE 条件会排除没有署名位置的论文。"+
+      (snap.n_empty?"这份快照有 "+snap.n_empty+" 篇无署名论文，都被漏掉了。":"这份快照没有无署名论文，无法触发这个错误。")+
+      "目标是按署名位置和机构之间的关联均分。";
+  }else if(current===riskId){
+    heading="拿到一篇错例后，改稿反而无法核对了";
+    detail="首稿按关联数分配，应先按署名分。A 沿用了相同的 SQL。B 尝试统计不同署名位置，使用的窗口函数写法被 SQLite 拒绝。";
+  }else if(c.retained){
+    heading="唯一通过开发快照的首稿，两组都原样保留";
+    detail="这份查询没有发出重写请求。它参与每份快照的 16 条全量评测，不进入 15 对改稿的分母。";
+  }else if(orig.status==="unsupported"&&revised.status==="fail"){
+    heading="B 能返回合规的份额了，但没有按全额计数";
+    detail="目标要求每家机构各记 1 份。首稿无法判断份额，B 的输出可以核对，发现 "+revised.different_works+" 篇论文分配错误。";
+  }else{
+    detail="目标口径为"+policy[c.policy]+"。首稿因"+reason(orig)+"未进入核对。B 的结果为"+reason(revised)+"。";
+  }
+  text("item-title",heading);text("case-explain",detail);
+  $("versions").replaceChildren();
+  for(const v of legs){
+    const q=score(c,v,split);
+    const card=el("div","version"),bar=el("div","spread");
+    bar.append(el("b","",names[v]),badge(q.status));
+    let small=v==="base"?splitName(split):stage(c,v,split);
+    card.append(bar,el("p","note",small),el("p","line",reason(q)));
+    $("versions").append(card);
+  }
+  text("feedback-label",c.retained?"未触发重写":"B 额外收到");
+  text("extra",c.retained?"首稿已通过，无新增反馈。":orig.status==="fail"?
+    "开发快照 · "+JSON.parse(c.extra).work_id+" 的署名关系与 "+JSON.parse(c.extra).groups.length+" 个机构的增量差异":c.extra);
+  text("see-feedback",c.retained?"查看首轮记录 ↓":"看完整提问与反馈 ↓");
+  $("arm").hidden=c.retained;
+  $("prompts").open=false;
+  codeView();promptDetails();fourSplits();
+  text("quick",current===riskId?"回看换快照后通过的改稿 →":"查看唯一收到分配错例的改稿 →");
+}
+function paintLine(container,line){
+  const chunks=line.split(/('(?:''|[^'])*'|\b(?:WITH|SELECT|AS|COUNT|SUM|ORDER|WHERE|OVER|DISTINCT|BY|FROM|JOIN|LEFT|COALESCE|ON|OR|AND|NOT|IS|NULL|GROUP|UNION|ALL|PARTITION|CASE|WHEN|THEN|ELSE|END|EXISTS)\b)/gi);
+  chunks.forEach((part,i)=>{
+    if(part)container.append(i%2?el(part.startsWith("'")?"i":"b","",part):document.createTextNode(part));
+  });
+}
+function renderSQL(target,sql,changed,kind,partial){
+  const pre=$(target);pre.replaceChildren();
+  const lines=sql.split("\n"), marks=new Set(changed);
+  let skipped=false;
+  lines.forEach((line,i)=>{
+    if(partial&&marks.size&&!marks.has(i)&&!marks.has(i+1)&&!marks.has(i-1)){
+      if(!skipped)pre.append(el("span","ln skip","…"));
+      skipped=true;return;
+    }
+    skipped=false;
+    const row=el("span","ln"+(marks.has(i)?" "+kind:""));row.dataset.n=i+1;
+    paintLine(row,line);pre.append(row);
+  });
+  pre.scrollTop=0;
+}
+function codeView(){
+  const item=choice(), original=item.versions.base, draft=item.versions[arm];
+  document.querySelectorAll("[data-select]").forEach(b=>b.textContent="选中全文");
+  $("copy-source").replaceChildren();
+  const same=original.sql===draft.sql;
+  press("arm",arm);press("mode",mode);
+  $("mode").hidden=same;
+  text("modified-label",item.retained?"A、B 均原样保留":names[arm]+" · "+(same?"未改动":"重写后"));
+  renderSQL("before",original.sql,draft.diff[0],"lost",mode==="change");
+  renderSQL("after",draft.sql,draft.diff[1],"gain",mode==="change");
+  const message=same?"两份送评 SQL 逐字相同。":(mode==="change"?"只列改动行及相邻上下文。":"显示两份完整 SQL。")+"棕色为首稿中被替换或删除的行，绿色为新增行。";
+  const tail=current===mainId&&arm==="b"?"两版都保留了 WHERE institution_id != '__UNKNOWN__' OR pos IS NOT NULL。无署名论文的机构为未知且位置为空，因此被过滤。":"";
+  text("code-note",message+tail);
+  evidence();
+}
+function selectAll(source){
+  const version=source==="base"?"base":arm;
+  const scratch=$("copy-source");
+  scratch.textContent=choice().versions[version].sql;
+  const range=document.createRange();range.selectNodeContents(scratch);
+  const selected=window.getSelection();selected.removeAllRanges();selected.addRange(range);
+  const button=document.querySelector('[data-select="'+source+'"]');
+  button.textContent="已选中全文";
+  window.setTimeout(()=>{button.textContent="选中全文";},1600);
+  text("announce","已选中"+names[version]+"全文，可用复制快捷键。");
+}
+function evidence(){
+  const box=$("evidence");box.replaceChildren();
+  const c=choice();
+  for(const leg of (c.retained?["base"]:["base",arm])){
+    const q=score(c,leg,split);
+    const area=el("div","item");
+    area.append(el("h3","",names[leg]+" · "+status[q.status]));
+    if(q.status==="unsupported"){
+      area.append(el("p","quiet","停在"+(q.error_code==="sqlite"?" SQLite 执行":"输出约定")+"阶段，无法判断份额是否正确。"),
+        el("div","error-box mono",q.error_code+" · "+q.error));
+    }else if(q.status==="pass"){
+      area.append(el("p","quiet","这份快照内，所有论文的机构份额均符合目标口径。换快照后需要重新核对。"));
+    }else{
+      const w=q.witness;
+      area.append(el("p","quiet","共 "+q.different_works+" 篇分错。只给 "+w.work_id+" 多记一次引用（"+w.citations+" → "+(w.citations+1)+"）。"));
+      const shell=el("div","table-wrap");shell.tabIndex=0;shell.setAttribute("aria-label",names[leg]+"差异机构的引用增量");
+      const t=el("table",""),h=el("thead",""),row=el("tr",""),body=el("tbody","");
+      for(const name of ["机构","应增加","实际增加"]){const cell=el("th","",name);cell.scope="col";row.append(cell);}
+      h.append(row);
+      for(const group of w.groups){
+        const row=el("tr","");
+        row.append(rowName(group.institution_id==="__UNKNOWN__"?"未知机构":group.institution_id),
+          el("td","good",group.expected_present===false?"缺组":group.expected_delta),
+          el("td","hot",group.actual_present===false?"缺组":group.actual_delta));body.append(row);
+      }
+      t.append(h,body);shell.append(t);area.append(shell);
+      const verdict=q.checks.current?"当前各机构汇总相同，单篇增量可以揭示上表差异。":"当前机构汇总已有差异，单篇改动可进一步定位。";
+      area.append(el("p","quiet",verdict));
+    }
+    box.append(area);
+  }
+}
+function promptDetails(){
+  const body=$("prompt-body"),c=choice();body.replaceChildren();
+  const block=(title,message,cls="plain")=>{
+    const s=el(cls==="plain"?"pre":"p",cls,message);if(cls==="plain")s.tabIndex=0;
+    body.append(el("h3","",title),s);
+  };
+  block("原始用户请求",c.user,"prose");
+  const details=el("details","detail-open");
+  details.append(el("summary","","系统提示词"),el("p","prose",data.systems[c.system]));
+  body.append(details);
+  if(!c.retained){
+    block("A 和 B 收到的相同自查要求",data.check,"prose");
+    block("B 在自查要求后额外收到的 JSON",c.extra);
+    body.append(el("p","quiet","完整的重写对话依次包含首轮系统说明、用户请求、首稿原始回答和自查要求。B 在最后一条消息中再空一行附上这段 JSON。反馈只来自开发快照。"));
+  }
+  for(const key of (c.retained?["base"]:legs)){
+    const v=c.versions[key],u=v.usage,record=el("details","detail-open");
+    const sub=el("div","details-body");
+    sub.append(el("p","quiet",fmt(u.input_tokens)+" 个输入 token，"+fmt(u.output_tokens)+" 个输出 token，推理耗时 "+time(u.inference_ms)+"。正常结束。"),
+      el("p","mono",v.request_id),el("p","mono","送评 SQL · SHA-256 · "+v.sha256));
+    const raw=el("pre","plain",v.raw);raw.tabIndex=0;sub.append(raw);
+    record.append(el("summary","",names[key]+" · 模型原始回答与用量"),sub);body.append(record);
+  }
+}
+function fourSplits(){
+  const table=$("four"),c=choice();table.replaceChildren();
+  for(const s of data.snapshots){
+    const tr=el("tr","keyrow");tr.dataset.current=String(s.id===split);
+    const button=mkButton(splitName(s.id),()=>{split=s.id;renderCase();go("one");});
+    button.setAttribute("aria-pressed",String(s.id===split));
+    tr.append(rowName(button),el("td","",s.n_empty+" / "+s.n_works));
+    for(const v of legs){
+      const row=score(c,v,s.id),td=el("td","");
+      td.append(badge(row.status));
+      if(row.status==="fail")td.append(el("span","caption"," "+row.different_works+" 篇"));
+      tr.append(td);
+    }
+    table.append(tr);
+  }
+  text("four-note",current===mainId?"B 的错篇数分别为 2、0、1、2，恰好与每份快照的无署名论文数一致。换一份数据得到通过，不能保证这条查询对所有输入都正确。":"每份快照 200 篇。切换只改变评分记录，两组重写时看到的反馈始终来自开发快照。");
+}
+function init(){
+  options("item",items.map((c,i)=>[i,(i+1)+" · "+label(c)+(c.retained?"（保留）":"")]));
+  options("split",data.snapshots.map(s=>[s.id,splitName(s.id)]));
+  $("item").onchange=e=>move(Number(e.target.value));
+  $("split").onchange=e=>{split=e.target.value;renderCase();};
+  $("prev").onclick=()=>move(current-1);
+  $("next").onclick=()=>move(current+1);
+  $("quick").onclick=()=>{split="dev";move(current===riskId?mainId:riskId,true);};
+  $("see-feedback").onclick=()=>go("prompts");
+  document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
+  document.querySelectorAll("[data-select]").forEach(b=>b.onclick=()=>selectAll(b.dataset.select));
+  for(const k of ["arm","mode","denom"]){
+    $(k).querySelectorAll("button").forEach(b=>b.onclick=()=>{
+      const v=b.dataset.v;
+      if(k==="denom"){denom=v;overall();return;}
+      if(k==="arm")arm=v;else mode=v;
+      codeView();
+    });
+  }
+  summary();overall();renderCase();
+}
+try{init();}catch(error){$("failure").hidden=false;throw error;}
+})();
+</script>
+</body>
+</html>

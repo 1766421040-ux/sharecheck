@@ -1,0 +1,20 @@
+{
+  "interventions": 400,
+  "rows": [
+    {
+      "id": "swap_same_count",
+      "interventions": 200,
+      "split": "dev",
+      "wrong": 2
+    },
+    {
+      "id": "lose_zero",
+      "interventions": 200,
+      "split": "dev",
+      "wrong": 1
+    }
+  ],
+  "schema": "sharecheck.basis.v1",
+  "source": "hand_stress",
+  "unsupported": 0
+}

@@ -1,0 +1,43 @@
+{
+  "started_utc": "2026-12-30T14:35:55.105+00:00",
+  "python": "3.12.14",
+  "machine": "arm64",
+  "os": "Darwin",
+  "plan_sha256": "453e6ae4a585fbd2c3b3ce727e46f438ebd0b19fffa7e3f56ec259265847a4f8",
+  "load_ms": 18915,
+  "finished_utc": "2026-12-30T14:43:34.030+00:00",
+  "wall_ms": 458932,
+  "arms": {
+    "a": {
+      "requests": 15,
+      "nonempty_candidates": 15,
+      "envelopes": {
+        "plain": 15
+      },
+      "finish_reasons": {
+        "stop": 15
+      },
+      "input_tokens": 9714,
+      "output_tokens": 2819,
+      "inference_ms": 245248
+    },
+    "b": {
+      "requests": 15,
+      "nonempty_candidates": 15,
+      "envelopes": {
+        "plain": 15
+      },
+      "finish_reasons": {
+        "stop": 15
+      },
+      "input_tokens": 10258,
+      "output_tokens": 2806,
+      "inference_ms": 184311
+    }
+  },
+  "files": {
+    "raw.jsonl": "f7a7a71698da0407723cfe661c6d372c456e3efb3630bba555f4dc2bf4ba8c12",
+    "candidates-a.jsonl": "fa223c0562bcfb99efc6227cf48b345f15d0ef870169c8f86c0a4c1be62cca50",
+    "candidates-b.jsonl": "a41a15e940d13d5827f04436ce84d68f0eba7b4c0d1047a8476030583060cefc"
+  }
+}

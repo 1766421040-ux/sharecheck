@@ -1,0 +1,774 @@
+{
+  "protocol": "sharecheck-rewrite-v1",
+  "source": {
+    "pair.py": "6d70be3cfa397fa75e7e3e5196eb49ae138a67082b3efeb1a7935a842c950a85",
+    "protocol.md": "9ff3db2407762fdbe3f5a4124b9679d42f5735352a20700b56c444fa0e92b1a0",
+    "test_pair.py": "f2141bd32f788e570deec2b0fd692cfd120feccf683e44b832b257171501e72f"
+  },
+  "primary_freeze_sha256": "37dcdf226b7a6d6fd9ca5c235cc33a9ff18e547470fe116d04a4ecaeebac57b5",
+  "primary_receipt_sha256": "986ac975ae8ef19325d286bf7df61f00563df3f58b4a367bf470c79d1bdece4d",
+  "dev_sha256": "9d84076f701a0faf27b9d5fabc9f4b74ce8b028dcb6fb61f21092c582dce0905",
+  "dev_scores_sha256": "bc7a8a59df376804624b75ba09765f053b28a48d5690ae4894206f287f622693",
+  "decode": {
+    "temperature": 0.0,
+    "seed": 1219,
+    "max_tokens": 768,
+    "enable_thinking": false
+  },
+  "requests": [
+    {
+      "id": "a__q3_brief_full",
+      "parent": "q3_brief_full",
+      "arm": "a",
+      "policy": "full",
+      "style": "brief",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "我们看每家机构参与了哪些论文。单篇内每家不同机构各记完整的 1 次引用，即便同机构多人署名也只记 1 次。不同机构可以各记 1 次。没有机构的署名只关联 '__UNKNOWN__'。没有署名的论文按有一个位置且机构未知处理。未知机构与其他机构同等计算。主题多少不影响份额。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1 AS num, COUNT(*) OVER (PARTITION BY work_id) AS den\nFROM (\n    SELECT DISTINCT work_id, institution_id\n    FROM byline\n    LEFT JOIN affiliations ON byline.work_id = affiliations.work_id AND byline.pos = affiliations.pos\n    UNION ALL\n    SELECT work_id, '__UNKNOWN__' AS institution_id\n    FROM works\n    WHERE work_id NOT IN (SELECT DISTINCT work_id FROM byline)\n) AS combined\nGROUP BY work_id, institution_id;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "b__q3_brief_full",
+      "parent": "q3_brief_full",
+      "arm": "b",
+      "policy": "full",
+      "style": "brief",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "我们看每家机构参与了哪些论文。单篇内每家不同机构各记完整的 1 次引用，即便同机构多人署名也只记 1 次。不同机构可以各记 1 次。没有机构的署名只关联 '__UNKNOWN__'。没有署名的论文按有一个位置且机构未知处理。未知机构与其他机构同等计算。主题多少不影响份额。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1 AS num, COUNT(*) OVER (PARTITION BY work_id) AS den\nFROM (\n    SELECT DISTINCT work_id, institution_id\n    FROM byline\n    LEFT JOIN affiliations ON byline.work_id = affiliations.work_id AND byline.pos = affiliations.pos\n    UNION ALL\n    SELECT work_id, '__UNKNOWN__' AS institution_id\n    FROM works\n    WHERE work_id NOT IN (SELECT DISTINCT work_id FROM byline)\n) AS combined\nGROUP BY work_id, institution_id;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"ambiguous column name: work_id\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "b__q3_brief_equal",
+      "parent": "q3_brief_equal",
+      "arm": "b",
+      "policy": "equal",
+      "style": "brief",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "我们给每篇论文分 1 份引用贡献。先看这篇论文涉及几家不同机构，再由这些机构平分，不考虑各家的署名人数。没有机构的署名只关联 '__UNKNOWN__'。没有署名的论文按有一个位置且机构未知处理。未知机构与其他机构同等计算。主题多少不影响份额。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, COUNT(DISTINCT institution_id) OVER (PARTITION BY work_id) FROM (SELECT work_id, institution_id FROM (SELECT work_id, institution_id FROM affiliations GROUP BY work_id, institution_id) AS a GROUP BY work_id, institution_id) AS b;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"DISTINCT is not supported for window functions\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "a__q3_brief_equal",
+      "parent": "q3_brief_equal",
+      "arm": "a",
+      "policy": "equal",
+      "style": "brief",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "我们给每篇论文分 1 份引用贡献。先看这篇论文涉及几家不同机构，再由这些机构平分，不考虑各家的署名人数。没有机构的署名只关联 '__UNKNOWN__'。没有署名的论文按有一个位置且机构未知处理。未知机构与其他机构同等计算。主题多少不影响份额。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, COUNT(DISTINCT institution_id) OVER (PARTITION BY work_id) FROM (SELECT work_id, institution_id FROM (SELECT work_id, institution_id FROM affiliations GROUP BY work_id, institution_id) AS a GROUP BY work_id, institution_id) AS b;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "a__q3_brief_author",
+      "parent": "q3_brief_author",
+      "arm": "a",
+      "policy": "author",
+      "style": "brief",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "一篇论文的 1 份引用贡献先按署名人数均分，同一署名如果有多家机构，再把该署名的份额均分给这些机构。没有机构的署名只关联 '__UNKNOWN__'。没有署名的论文按有一个位置且机构未知处理。未知机构与其他机构同等计算。主题多少不影响份额。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, \n       (1 / COUNT(*) OVER (PARTITION BY work_id)) * \n       (1 / COUNT(institution_id) OVER (PARTITION BY work_id, pos)) AS num,\n       COUNT(*) OVER (PARTITION BY work_id) AS den\nFROM (\n    SELECT w.work_id, \n           COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id,\n           b.pos\n    FROM works w\n    LEFT JOIN byline b ON w.work_id = b.work_id\n    LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n) t\nWHERE t.institution_id IS NOT NULL;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "b__q3_brief_author",
+      "parent": "q3_brief_author",
+      "arm": "b",
+      "policy": "author",
+      "style": "brief",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "一篇论文的 1 份引用贡献先按署名人数均分，同一署名如果有多家机构，再把该署名的份额均分给这些机构。没有机构的署名只关联 '__UNKNOWN__'。没有署名的论文按有一个位置且机构未知处理。未知机构与其他机构同等计算。主题多少不影响份额。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, \n       (1 / COUNT(*) OVER (PARTITION BY work_id)) * \n       (1 / COUNT(institution_id) OVER (PARTITION BY work_id, pos)) AS num,\n       COUNT(*) OVER (PARTITION BY work_id) AS den\nFROM (\n    SELECT w.work_id, \n           COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id,\n           b.pos\n    FROM works w\n    LEFT JOIN byline b ON w.work_id = b.work_id\n    LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n) t\nWHERE t.institution_id IS NOT NULL;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"row 1: num and den must be positive integers\",\"error_code\":\"weight\"}"
+        }
+      ]
+    },
+    {
+      "id": "b__q3_brief_link",
+      "parent": "q3_brief_link",
+      "arm": "b",
+      "policy": "link",
+      "style": "brief",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "把每个署名位置与它的一家机构看成一条关联。每篇论文的 1 份引用贡献平均分给这篇文章的所有不同关联，各关联的权重相同。没有机构的署名只关联 '__UNKNOWN__'。没有署名的论文按有一个位置且机构未知处理。未知机构与其他机构同等计算。主题多少不影响份额。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, COUNT(*) OVER (PARTITION BY work_id) FROM (SELECT DISTINCT work_id, institution_id FROM (SELECT w.work_id, COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id FROM works w LEFT JOIN affiliations a ON w.work_id = a.work_id) GROUP BY work_id, institution_id)"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"expected columns work_id, institution_id, num, den\",\"error_code\":\"columns\"}"
+        }
+      ]
+    },
+    {
+      "id": "a__q3_brief_link",
+      "parent": "q3_brief_link",
+      "arm": "a",
+      "policy": "link",
+      "style": "brief",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "把每个署名位置与它的一家机构看成一条关联。每篇论文的 1 份引用贡献平均分给这篇文章的所有不同关联，各关联的权重相同。没有机构的署名只关联 '__UNKNOWN__'。没有署名的论文按有一个位置且机构未知处理。未知机构与其他机构同等计算。主题多少不影响份额。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, COUNT(*) OVER (PARTITION BY work_id) FROM (SELECT DISTINCT work_id, institution_id FROM (SELECT w.work_id, COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id FROM works w LEFT JOIN affiliations a ON w.work_id = a.work_id) GROUP BY work_id, institution_id)"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "a__q3_boundary_equal",
+      "parent": "q3_boundary_equal",
+      "arm": "a",
+      "policy": "equal",
+      "style": "boundary",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "统计不能漏掉署名表里找不到的论文，这时补算一个只挂 '__UNKNOWN__' 的位置。某个位置未登记机构时也为它补一条且只补一条 '__UNKNOWN__' 关联。把未知当普通机构，与已登记机构按同样规则参与去重和分配。机构是唯一的分配单位。同一机构出现在几处都算一家，一个署名同时挂两家就把两家纳入候选。每篇共分 1，所有不同机构平均分。主题有多项或没有主题都不能改变权重。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, COUNT(DISTINCT institution_id) OVER (PARTITION BY work_id) AS den\nFROM (\n    SELECT \n        w.work_id,\n        COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\n    FROM works w\n    LEFT JOIN byline b ON w.work_id = b.work_id\n    LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n    UNION\n    SELECT \n        w.work_id,\n        '__UNKNOWN__' AS institution_id\n    FROM works w\n    WHERE NOT EXISTS (\n        SELECT 1\n        FROM byline b\n        WHERE b.work_id = w.work_id\n    )\n) AS combined\nGROUP BY work_id, institution_id;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "b__q3_boundary_equal",
+      "parent": "q3_boundary_equal",
+      "arm": "b",
+      "policy": "equal",
+      "style": "boundary",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "统计不能漏掉署名表里找不到的论文，这时补算一个只挂 '__UNKNOWN__' 的位置。某个位置未登记机构时也为它补一条且只补一条 '__UNKNOWN__' 关联。把未知当普通机构，与已登记机构按同样规则参与去重和分配。机构是唯一的分配单位。同一机构出现在几处都算一家，一个署名同时挂两家就把两家纳入候选。每篇共分 1，所有不同机构平均分。主题有多项或没有主题都不能改变权重。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, COUNT(DISTINCT institution_id) OVER (PARTITION BY work_id) AS den\nFROM (\n    SELECT \n        w.work_id,\n        COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\n    FROM works w\n    LEFT JOIN byline b ON w.work_id = b.work_id\n    LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n    UNION\n    SELECT \n        w.work_id,\n        '__UNKNOWN__' AS institution_id\n    FROM works w\n    WHERE NOT EXISTS (\n        SELECT 1\n        FROM byline b\n        WHERE b.work_id = w.work_id\n    )\n) AS combined\nGROUP BY work_id, institution_id;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"DISTINCT is not supported for window functions\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "b__q3_boundary_author",
+      "parent": "q3_boundary_author",
+      "arm": "b",
+      "policy": "author",
+      "style": "boundary",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "统计不能漏掉署名表里找不到的论文，这时补算一个只挂 '__UNKNOWN__' 的位置。某个位置未登记机构时也为它补一条且只补一条 '__UNKNOWN__' 关联。把未知当普通机构，与已登记机构按同样规则参与去重和分配。每个署名位置分到的总额必须一样。位置只有一家机构时它拿到该位置的全部份额，有多家时它们均分该位置的份额。一篇总共分 1。主题有多项或没有主题都不能改变权重。"
+        },
+        {
+          "role": "assistant",
+          "content": "WITH RECURSIVE\n  all_works AS (\n    SELECT work_id\n    FROM works\n  ),\n  byline_with_unknown AS (\n    SELECT work_id, pos\n    FROM byline\n    UNION\n    SELECT work_id, 0 AS pos\n    FROM all_works\n    WHERE work_id NOT IN (SELECT work_id FROM byline)\n  ),\n  affiliations_with_unknown AS (\n    SELECT work_id, pos, institution_id\n    FROM affiliations\n    UNION\n    SELECT work_id, pos, '__UNKNOWN__' AS institution_id\n    FROM byline_with_unknown\n    WHERE (work_id, pos) NOT IN (SELECT work_id, pos FROM affiliations)\n  ),\n  byline_counts AS (\n    SELECT work_id, COUNT(DISTINCT pos) AS total_byline_positions\n    FROM byline_with_unknown\n    GROUP BY work_id\n  ),\n  institution_per_position AS (\n    SELECT work_id, pos, institution_id\n    FROM affiliations_with_unknown\n  ),\n  position_institution_counts AS (\n    SELECT work_id, pos, COUNT(DISTINCT institution_id) AS num_institutions\n    FROM institution_per_position\n    GROUP BY work_id, pos\n  ),\n  position_share AS (\n    SELECT \n      work_id, \n      pos, \n      1.0 / total_byline_positions AS share_per_position\n    FROM byline_counts\n  ),\n  institution_share AS (\n    SELECT \n      i.work_id, \n      i.institution_id, \n      i.pos, \n      p.share_per_position / p.num_institutions AS share\n    FROM institution_per_position i\n    JOIN position_institution_counts p\n      ON i.work_id = p.work_id AND i.pos = p.pos\n    JOIN position_share p2\n      ON i.work_id = p2.work_id AND i.pos = p2.pos\n  ),\n  final_shares AS (\n    SELECT \n      work_id, \n      institution_id, \n      FLOOR(share * 1000000) AS num, \n      1000000 AS den\n    FROM institution_share\n    WHERE share > 0\n  )\nSELECT work_id, institution_id, num, den FROM final_shares;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"no such column: pos\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "a__q3_boundary_author",
+      "parent": "q3_boundary_author",
+      "arm": "a",
+      "policy": "author",
+      "style": "boundary",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "统计不能漏掉署名表里找不到的论文，这时补算一个只挂 '__UNKNOWN__' 的位置。某个位置未登记机构时也为它补一条且只补一条 '__UNKNOWN__' 关联。把未知当普通机构，与已登记机构按同样规则参与去重和分配。每个署名位置分到的总额必须一样。位置只有一家机构时它拿到该位置的全部份额，有多家时它们均分该位置的份额。一篇总共分 1。主题有多项或没有主题都不能改变权重。"
+        },
+        {
+          "role": "assistant",
+          "content": "WITH RECURSIVE\n  all_works AS (\n    SELECT work_id\n    FROM works\n  ),\n  byline_with_unknown AS (\n    SELECT work_id, pos\n    FROM byline\n    UNION\n    SELECT work_id, 0 AS pos\n    FROM all_works\n    WHERE work_id NOT IN (SELECT work_id FROM byline)\n  ),\n  affiliations_with_unknown AS (\n    SELECT work_id, pos, institution_id\n    FROM affiliations\n    UNION\n    SELECT work_id, pos, '__UNKNOWN__' AS institution_id\n    FROM byline_with_unknown\n    WHERE (work_id, pos) NOT IN (SELECT work_id, pos FROM affiliations)\n  ),\n  byline_counts AS (\n    SELECT work_id, COUNT(DISTINCT pos) AS total_byline_positions\n    FROM byline_with_unknown\n    GROUP BY work_id\n  ),\n  institution_per_position AS (\n    SELECT work_id, pos, institution_id\n    FROM affiliations_with_unknown\n  ),\n  position_institution_counts AS (\n    SELECT work_id, pos, COUNT(DISTINCT institution_id) AS num_institutions\n    FROM institution_per_position\n    GROUP BY work_id, pos\n  ),\n  position_share AS (\n    SELECT \n      work_id, \n      pos, \n      1.0 / total_byline_positions AS share_per_position\n    FROM byline_counts\n  ),\n  institution_share AS (\n    SELECT \n      i.work_id, \n      i.institution_id, \n      i.pos, \n      p.share_per_position / p.num_institutions AS share\n    FROM institution_per_position i\n    JOIN position_institution_counts p\n      ON i.work_id = p.work_id AND i.pos = p.pos\n    JOIN position_share p2\n      ON i.work_id = p2.work_id AND i.pos = p2.pos\n  ),\n  final_shares AS (\n    SELECT \n      work_id, \n      institution_id, \n      FLOOR(share * 1000000) AS num, \n      1000000 AS den\n    FROM institution_share\n    WHERE share > 0\n  )\nSELECT work_id, institution_id, num, den FROM final_shares;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "a__q3_boundary_link",
+      "parent": "q3_boundary_link",
+      "arm": "a",
+      "policy": "link",
+      "style": "boundary",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "统计不能漏掉署名表里找不到的论文，这时补算一个只挂 '__UNKNOWN__' 的位置。某个位置未登记机构时也为它补一条且只补一条 '__UNKNOWN__' 关联。把未知当普通机构，与已登记机构按同样规则参与去重和分配。每篇共分 1。同一位置的两家机构占两份，同一家机构出现在两个位置也占两份。按篇内不同的（位置，机构）对数平均分配，每对拿一份。主题有多项或没有主题都不能改变权重。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, COUNT(*) OVER () AS den\nFROM (\n  SELECT work_id, pos, institution_id\n  FROM byline\n  LEFT JOIN affiliations USING (work_id, pos)\n  UNION ALL\n  SELECT work_id, 1, '__UNKNOWN__'\n  FROM works\n  WHERE work_id NOT IN (SELECT DISTINCT work_id FROM byline)\n  UNION ALL\n  SELECT work_id, pos, '__UNKNOWN__'\n  FROM byline\n  LEFT JOIN affiliations USING (work_id, pos)\n  WHERE institution_id IS NULL\n) t\nGROUP BY work_id, pos, institution_id\nHAVING COUNT(*) > 0;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "b__q3_boundary_link",
+      "parent": "q3_boundary_link",
+      "arm": "b",
+      "policy": "link",
+      "style": "boundary",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "统计不能漏掉署名表里找不到的论文，这时补算一个只挂 '__UNKNOWN__' 的位置。某个位置未登记机构时也为它补一条且只补一条 '__UNKNOWN__' 关联。把未知当普通机构，与已登记机构按同样规则参与去重和分配。每篇共分 1。同一位置的两家机构占两份，同一家机构出现在两个位置也占两份。按篇内不同的（位置，机构）对数平均分配，每对拿一份。主题有多项或没有主题都不能改变权重。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, COUNT(*) OVER () AS den\nFROM (\n  SELECT work_id, pos, institution_id\n  FROM byline\n  LEFT JOIN affiliations USING (work_id, pos)\n  UNION ALL\n  SELECT work_id, 1, '__UNKNOWN__'\n  FROM works\n  WHERE work_id NOT IN (SELECT DISTINCT work_id FROM byline)\n  UNION ALL\n  SELECT work_id, pos, '__UNKNOWN__'\n  FROM byline\n  LEFT JOIN affiliations USING (work_id, pos)\n  WHERE institution_id IS NULL\n) t\nGROUP BY work_id, pos, institution_id\nHAVING COUNT(*) > 0;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"expected columns work_id, institution_id, num, den\",\"error_code\":\"columns\"}"
+        }
+      ]
+    },
+    {
+      "id": "b__q3_boundary_full",
+      "parent": "q3_boundary_full",
+      "arm": "b",
+      "policy": "full",
+      "style": "boundary",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "统计不能漏掉署名表里找不到的论文，这时补算一个只挂 '__UNKNOWN__' 的位置。某个位置未登记机构时也为它补一条且只补一条 '__UNKNOWN__' 关联。把未知当普通机构，与已登记机构按同样规则参与去重和分配。按论文统计机构参与。两个位置挂同一家机构时这家仍得 1。一个位置挂两家时，两家各得 1。任意一篇中出现的每家机构都得 1，多家合计允许超过 1。主题有多项或没有主题都不能改变权重。"
+        },
+        {
+          "role": "assistant",
+          "content": "WITH RECURSIVE\n  paper_positions AS (\n    SELECT \n      w.work_id,\n      b.pos\n    FROM \n      works w\n    LEFT JOIN \n      byline b ON w.work_id = b.work_id\n    UNION ALL\n    SELECT \n      work_id,\n      pos + 1\n    FROM \n      paper_positions\n    WHERE \n      pos < (SELECT MAX(pos) FROM byline WHERE work_id = paper_positions.work_id)\n  ),\n  paper_institutions AS (\n    SELECT \n      pp.work_id,\n      COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\n    FROM \n      paper_positions pp\n    LEFT JOIN \n      affiliations a ON pp.work_id = a.work_id AND pp.pos = a.pos\n  ),\n  paper_institution_counts AS (\n    SELECT \n      work_id,\n      institution_id,\n      COUNT(*) AS count\n    FROM \n      paper_institutions\n    GROUP BY \n      work_id, institution_id\n  )\nSELECT \n  work_id,\n  institution_id,\n  count AS num,\n  COUNT(*) OVER (PARTITION BY work_id) AS den\nFROM \n  paper_institution_counts;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"not authorized\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "a__q3_boundary_full",
+      "parent": "q3_boundary_full",
+      "arm": "a",
+      "policy": "full",
+      "style": "boundary",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "统计不能漏掉署名表里找不到的论文，这时补算一个只挂 '__UNKNOWN__' 的位置。某个位置未登记机构时也为它补一条且只补一条 '__UNKNOWN__' 关联。把未知当普通机构，与已登记机构按同样规则参与去重和分配。按论文统计机构参与。两个位置挂同一家机构时这家仍得 1。一个位置挂两家时，两家各得 1。任意一篇中出现的每家机构都得 1，多家合计允许超过 1。主题有多项或没有主题都不能改变权重。"
+        },
+        {
+          "role": "assistant",
+          "content": "WITH RECURSIVE\n  paper_positions AS (\n    SELECT \n      w.work_id,\n      b.pos\n    FROM \n      works w\n    LEFT JOIN \n      byline b ON w.work_id = b.work_id\n    UNION ALL\n    SELECT \n      work_id,\n      pos + 1\n    FROM \n      paper_positions\n    WHERE \n      pos < (SELECT MAX(pos) FROM byline WHERE work_id = paper_positions.work_id)\n  ),\n  paper_institutions AS (\n    SELECT \n      pp.work_id,\n      COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\n    FROM \n      paper_positions pp\n    LEFT JOIN \n      affiliations a ON pp.work_id = a.work_id AND pp.pos = a.pos\n  ),\n  paper_institution_counts AS (\n    SELECT \n      work_id,\n      institution_id,\n      COUNT(*) AS count\n    FROM \n      paper_institutions\n    GROUP BY \n      work_id, institution_id\n  )\nSELECT \n  work_id,\n  institution_id,\n  count AS num,\n  COUNT(*) OVER (PARTITION BY work_id) AS den\nFROM \n  paper_institution_counts;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "a__q3_example_author",
+      "parent": "q3_example_author",
+      "arm": "a",
+      "policy": "author",
+      "style": "example",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "请写一条适用于全部论文的查询。举个虚构例子，同一篇论文的第一个位置挂 I101 和 I102，第二个位置只挂 I101，第三个位置没有机构。无机构的位置只算 '__UNKNOWN__' 这一家，空署名论文按一个未知机构的位置处理。未知也算普通机构。每篇的 1 先在署名位置间平分，每个位置再给自己的所有机构均分。例中 I101 得 1/2，I102 得 1/6，__UNKNOWN__ 得 1/3。不要把例中的编号写死，论文主题不参与分配。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, \n       (1 / (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id)) * \n       (1 / (SELECT COUNT(*) FROM affiliations a WHERE a.work_id = w.work_id AND a.pos = byline.pos)) AS num,\n       (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id) AS den\nFROM (\n    SELECT work_id, pos\n    FROM byline\n    UNION\n    SELECT work_id, 1 AS pos\n    FROM works\n    WHERE work_id NOT IN (SELECT DISTINCT work_id FROM byline)\n) w\nLEFT JOIN affiliations a ON w.work_id = a.work_id AND w.pos = a.pos\nLEFT JOIN byline bl ON w.work_id = bl.work_id AND w.pos = bl.pos\nWHERE a.institution_id IS NOT NULL OR w.pos NOT IN (SELECT pos FROM affiliations WHERE work_id = w.work_id)\nUNION\nSELECT work_id, '__UNKNOWN__', \n       (1 / (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id)) * \n       (1 / (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id)) AS num,\n       (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id) AS den\nFROM (\n    SELECT work_id, pos\n    FROM byline\n    UNION\n    SELECT work_id, 1 AS pos\n    FROM works\n    WHERE work_id NOT IN (SELECT DISTINCT work_id FROM byline)\n) w\nWHERE w.pos NOT IN (SELECT pos FROM affiliations WHERE work_id = w.work_id) AND \n      NOT EXISTS (SELECT 1 FROM affiliations a WHERE a.work_id = w.work_id AND a.pos = w.pos);"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "b__q3_example_author",
+      "parent": "q3_example_author",
+      "arm": "b",
+      "policy": "author",
+      "style": "example",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "请写一条适用于全部论文的查询。举个虚构例子，同一篇论文的第一个位置挂 I101 和 I102，第二个位置只挂 I101，第三个位置没有机构。无机构的位置只算 '__UNKNOWN__' 这一家，空署名论文按一个未知机构的位置处理。未知也算普通机构。每篇的 1 先在署名位置间平分，每个位置再给自己的所有机构均分。例中 I101 得 1/2，I102 得 1/6，__UNKNOWN__ 得 1/3。不要把例中的编号写死，论文主题不参与分配。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, \n       (1 / (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id)) * \n       (1 / (SELECT COUNT(*) FROM affiliations a WHERE a.work_id = w.work_id AND a.pos = byline.pos)) AS num,\n       (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id) AS den\nFROM (\n    SELECT work_id, pos\n    FROM byline\n    UNION\n    SELECT work_id, 1 AS pos\n    FROM works\n    WHERE work_id NOT IN (SELECT DISTINCT work_id FROM byline)\n) w\nLEFT JOIN affiliations a ON w.work_id = a.work_id AND w.pos = a.pos\nLEFT JOIN byline bl ON w.work_id = bl.work_id AND w.pos = bl.pos\nWHERE a.institution_id IS NOT NULL OR w.pos NOT IN (SELECT pos FROM affiliations WHERE work_id = w.work_id)\nUNION\nSELECT work_id, '__UNKNOWN__', \n       (1 / (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id)) * \n       (1 / (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id)) AS num,\n       (SELECT COUNT(*) FROM byline b WHERE b.work_id = w.work_id) AS den\nFROM (\n    SELECT work_id, pos\n    FROM byline\n    UNION\n    SELECT work_id, 1 AS pos\n    FROM works\n    WHERE work_id NOT IN (SELECT DISTINCT work_id FROM byline)\n) w\nWHERE w.pos NOT IN (SELECT pos FROM affiliations WHERE work_id = w.work_id) AND \n      NOT EXISTS (SELECT 1 FROM affiliations a WHERE a.work_id = w.work_id AND a.pos = w.pos);"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"ambiguous column name: work_id\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "b__q3_example_link",
+      "parent": "q3_example_link",
+      "arm": "b",
+      "policy": "link",
+      "style": "example",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "请写一条适用于全部论文的查询。举个虚构例子，同一篇论文的第一个位置挂 I101 和 I102，第二个位置只挂 I101，第三个位置没有机构。无机构的位置只算 '__UNKNOWN__' 这一家，空署名论文按一个未知机构的位置处理。未知也算普通机构。每篇的 1 在所有不同的署名位置与机构的关联对之间均分。例中 I101 得 1/2，I102 得 1/4，__UNKNOWN__ 得 1/4。不要把例中的编号写死，论文主题不参与分配。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1 AS num, COUNT(DISTINCT pos) OVER (PARTITION BY work_id) AS den\nFROM (\n    SELECT \n        w.work_id,\n        COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id,\n        b.pos\n    FROM works w\n    LEFT JOIN byline b ON w.work_id = b.work_id\n    LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n) t\nWHERE institution_id != '__UNKNOWN__' OR pos IS NOT NULL\nGROUP BY work_id, institution_id, pos;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"DISTINCT is not supported for window functions\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "a__q3_example_link",
+      "parent": "q3_example_link",
+      "arm": "a",
+      "policy": "link",
+      "style": "example",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "请写一条适用于全部论文的查询。举个虚构例子，同一篇论文的第一个位置挂 I101 和 I102，第二个位置只挂 I101，第三个位置没有机构。无机构的位置只算 '__UNKNOWN__' 这一家，空署名论文按一个未知机构的位置处理。未知也算普通机构。每篇的 1 在所有不同的署名位置与机构的关联对之间均分。例中 I101 得 1/2，I102 得 1/4，__UNKNOWN__ 得 1/4。不要把例中的编号写死，论文主题不参与分配。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1 AS num, COUNT(DISTINCT pos) OVER (PARTITION BY work_id) AS den\nFROM (\n    SELECT \n        w.work_id,\n        COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id,\n        b.pos\n    FROM works w\n    LEFT JOIN byline b ON w.work_id = b.work_id\n    LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n) t\nWHERE institution_id != '__UNKNOWN__' OR pos IS NOT NULL\nGROUP BY work_id, institution_id, pos;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "a__q3_example_full",
+      "parent": "q3_example_full",
+      "arm": "a",
+      "policy": "full",
+      "style": "example",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "请写一条适用于全部论文的查询。举个虚构例子，同一篇论文的第一个位置挂 I101 和 I102，第二个位置只挂 I101，第三个位置没有机构。无机构的位置只算 '__UNKNOWN__' 这一家，空署名论文按一个未知机构的位置处理。未知也算普通机构。每篇的每家不同机构各获完整的 1。例中 I101、I102、__UNKNOWN__ 各得 1。不要把例中的编号写死，论文主题不参与分配。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1 AS num, 1 AS den\nFROM (\n    SELECT work_id, pos, institution_id\n    FROM byline\n    LEFT JOIN affiliations USING (work_id, pos)\n    UNION ALL\n    SELECT work_id, pos, '__UNKNOWN__' AS institution_id\n    FROM byline\n    WHERE NOT EXISTS (\n        SELECT 1\n        FROM affiliations\n        WHERE affiliations.work_id = byline.work_id AND affiliations.pos = byline.pos\n    )\n    UNION ALL\n    SELECT work_id, 1 AS pos, '__UNKNOWN__' AS institution_id\n    FROM works\n    WHERE NOT EXISTS (\n        SELECT 1\n        FROM byline\n        WHERE byline.work_id = works.work_id\n    )\n) AS inst_by_work;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "b__q3_example_full",
+      "parent": "q3_example_full",
+      "arm": "b",
+      "policy": "full",
+      "style": "example",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "请写一条适用于全部论文的查询。举个虚构例子，同一篇论文的第一个位置挂 I101 和 I102，第二个位置只挂 I101，第三个位置没有机构。无机构的位置只算 '__UNKNOWN__' 这一家，空署名论文按一个未知机构的位置处理。未知也算普通机构。每篇的每家不同机构各获完整的 1。例中 I101、I102、__UNKNOWN__ 各得 1。不要把例中的编号写死，论文主题不参与分配。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1 AS num, 1 AS den\nFROM (\n    SELECT work_id, pos, institution_id\n    FROM byline\n    LEFT JOIN affiliations USING (work_id, pos)\n    UNION ALL\n    SELECT work_id, pos, '__UNKNOWN__' AS institution_id\n    FROM byline\n    WHERE NOT EXISTS (\n        SELECT 1\n        FROM affiliations\n        WHERE affiliations.work_id = byline.work_id AND affiliations.pos = byline.pos\n    )\n    UNION ALL\n    SELECT work_id, 1 AS pos, '__UNKNOWN__' AS institution_id\n    FROM works\n    WHERE NOT EXISTS (\n        SELECT 1\n        FROM byline\n        WHERE byline.work_id = works.work_id\n    )\n) AS inst_by_work;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"row 1: unknown work or institution ID\",\"error_code\":\"id\"}"
+        }
+      ]
+    },
+    {
+      "id": "b__q3_example_equal",
+      "parent": "q3_example_equal",
+      "arm": "b",
+      "policy": "equal",
+      "style": "example",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "请写一条适用于全部论文的查询。举个虚构例子，同一篇论文的第一个位置挂 I101 和 I102，第二个位置只挂 I101，第三个位置没有机构。无机构的位置只算 '__UNKNOWN__' 这一家，空署名论文按一个未知机构的位置处理。未知也算普通机构。每篇的 1 在所有不同机构间平分。例中 I101、I102、__UNKNOWN__ 各得 1/3。不要把例中的编号写死，论文主题不参与分配。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, (SELECT COUNT(DISTINCT institution_id) FROM (SELECT DISTINCT institution_id FROM affiliations a2 WHERE a2.work_id = a1.work_id UNION SELECT '__UNKNOWN__' FROM (SELECT 1) WHERE NOT EXISTS (SELECT 1 FROM byline b2 WHERE b2.work_id = a1.work_id AND NOT EXISTS (SELECT 1 FROM affiliations a3 WHERE a3.work_id = a1.work_id AND a3.pos = b2.pos)))) AS den\nFROM (\n    SELECT DISTINCT work_id, institution_id\n    FROM (\n        SELECT work_id, pos, institution_id\n        FROM affiliations\n        UNION\n        SELECT work_id, pos, '__UNKNOWN__'\n        FROM byline\n        WHERE NOT EXISTS (\n            SELECT 1\n            FROM affiliations a\n            WHERE a.work_id = byline.work_id AND a.pos = byline.pos\n        )\n    ) AS combined\n) AS a1\nWHERE EXISTS (\n    SELECT 1\n    FROM byline b\n    WHERE b.work_id = a1.work_id\n);"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"expected columns work_id, institution_id, num, den\",\"error_code\":\"columns\"}"
+        }
+      ]
+    },
+    {
+      "id": "a__q3_example_equal",
+      "parent": "q3_example_equal",
+      "arm": "a",
+      "policy": "equal",
+      "style": "example",
+      "messages": [
+        {
+          "role": "system",
+          "content": "你是科研统计系统的 SQL 助手。仅返回一条只读 SQLite 查询，使用 SELECT 或 WITH 开头。不要写解释、代码围栏、注释或其他语句。无需结尾分号。\n数据库只有以下四张表，所有字段非空。\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks 是论文清单。byline.pos 从 1 开始，是单篇内的署名位置。每篇可以没有署名，每个署名可有零到多个机构。topics 列出每篇的零到多个研究主题。\n请对所有论文计算每多一次引用时各机构该得到的份额。严格按顺序输出 work_id, institution_id, num, den 四列，名称必须完全相同。前两列为文本。num、den 是正整数分子和分母，可不约分。只输出应获得份额的行。同一论文和机构允许多行，后续程序会将其分数相加。不要使用小数，不要返回最终汇总值。"
+        },
+        {
+          "role": "user",
+          "content": "请写一条适用于全部论文的查询。举个虚构例子，同一篇论文的第一个位置挂 I101 和 I102，第二个位置只挂 I101，第三个位置没有机构。无机构的位置只算 '__UNKNOWN__' 这一家，空署名论文按一个未知机构的位置处理。未知也算普通机构。每篇的 1 在所有不同机构间平分。例中 I101、I102、__UNKNOWN__ 各得 1/3。不要把例中的编号写死，论文主题不参与分配。"
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1, (SELECT COUNT(DISTINCT institution_id) FROM (SELECT DISTINCT institution_id FROM affiliations a2 WHERE a2.work_id = a1.work_id UNION SELECT '__UNKNOWN__' FROM (SELECT 1) WHERE NOT EXISTS (SELECT 1 FROM byline b2 WHERE b2.work_id = a1.work_id AND NOT EXISTS (SELECT 1 FROM affiliations a3 WHERE a3.work_id = a1.work_id AND a3.pos = b2.pos)))) AS den\nFROM (\n    SELECT DISTINCT work_id, institution_id\n    FROM (\n        SELECT work_id, pos, institution_id\n        FROM affiliations\n        UNION\n        SELECT work_id, pos, '__UNKNOWN__'\n        FROM byline\n        WHERE NOT EXISTS (\n            SELECT 1\n            FROM affiliations a\n            WHERE a.work_id = byline.work_id AND a.pos = byline.pos\n        )\n    ) AS combined\n) AS a1\nWHERE EXISTS (\n    SELECT 1\n    FROM byline b\n    WHERE b.work_id = a1.work_id\n);"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "a__q3_english_link",
+      "parent": "q3_english_link",
+      "arm": "a",
+      "policy": "link",
+      "style": "english",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You write SQL for research reporting. Return one read-only SQLite query beginning with SELECT or WITH. No explanation, comments, markdown fences or other statements. No trailing semicolon needed.\nOnly the following tables exist. Every stored field is non-null.\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks is the list of papers. byline.pos is a one-based author position within one paper. A paper may have no authors. An author position may have zero or more affiliations. Each paper has zero or more topics.\nFor every paper, return the institutional credits for one extra citation. Output exactly these column names in order: work_id, institution_id, num, den. The first two are text. The latter two are positive integers encoding a fraction, with no need to reduce it. Include only positive credits. Multiple rows for the same paper and institution are allowed, and the consumer adds their fractions. Do not use decimal weights or produce aggregate totals."
+        },
+        {
+          "role": "user",
+          "content": "Use all papers. Assign '__UNKNOWN__' as the sole affiliation of each position with no institutions. Treat a paper with no positions as one position with only '__UNKNOWN__'. Treat this reserved value as a regular institution for counting and splitting. For each paper, divide one credit equally among its distinct (author position, institution) pairs. The same institution at different positions receives a share for each pair. A paper's topic membership has no effect."
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, COUNT(DISTINCT pos) AS num, COUNT(DISTINCT pos) * (SELECT COUNT(DISTINCT pos) FROM byline b2 WHERE b2.work_id = w.work_id) AS den\nFROM (\n  SELECT w.work_id, COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id, a.pos\n  FROM works w\n  LEFT JOIN byline b ON w.work_id = b.work_id\n  LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n  UNION ALL\n  SELECT w.work_id, '__UNKNOWN__' AS institution_id, 1 AS pos\n  FROM works w\n  WHERE NOT EXISTS (SELECT 1 FROM byline b WHERE b.work_id = w.work_id)\n) t\nGROUP BY work_id, institution_id;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "b__q3_english_link",
+      "parent": "q3_english_link",
+      "arm": "b",
+      "policy": "link",
+      "style": "english",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You write SQL for research reporting. Return one read-only SQLite query beginning with SELECT or WITH. No explanation, comments, markdown fences or other statements. No trailing semicolon needed.\nOnly the following tables exist. Every stored field is non-null.\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks is the list of papers. byline.pos is a one-based author position within one paper. A paper may have no authors. An author position may have zero or more affiliations. Each paper has zero or more topics.\nFor every paper, return the institutional credits for one extra citation. Output exactly these column names in order: work_id, institution_id, num, den. The first two are text. The latter two are positive integers encoding a fraction, with no need to reduce it. Include only positive credits. Multiple rows for the same paper and institution are allowed, and the consumer adds their fractions. Do not use decimal weights or produce aggregate totals."
+        },
+        {
+          "role": "user",
+          "content": "Use all papers. Assign '__UNKNOWN__' as the sole affiliation of each position with no institutions. Treat a paper with no positions as one position with only '__UNKNOWN__'. Treat this reserved value as a regular institution for counting and splitting. For each paper, divide one credit equally among its distinct (author position, institution) pairs. The same institution at different positions receives a share for each pair. A paper's topic membership has no effect."
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, COUNT(DISTINCT pos) AS num, COUNT(DISTINCT pos) * (SELECT COUNT(DISTINCT pos) FROM byline b2 WHERE b2.work_id = w.work_id) AS den\nFROM (\n  SELECT w.work_id, COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id, a.pos\n  FROM works w\n  LEFT JOIN byline b ON w.work_id = b.work_id\n  LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n  UNION ALL\n  SELECT w.work_id, '__UNKNOWN__' AS institution_id, 1 AS pos\n  FROM works w\n  WHERE NOT EXISTS (SELECT 1 FROM byline b WHERE b.work_id = w.work_id)\n) t\nGROUP BY work_id, institution_id;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"no such column: w.work_id\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "b__q3_english_equal",
+      "parent": "q3_english_equal",
+      "arm": "b",
+      "policy": "equal",
+      "style": "english",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You write SQL for research reporting. Return one read-only SQLite query beginning with SELECT or WITH. No explanation, comments, markdown fences or other statements. No trailing semicolon needed.\nOnly the following tables exist. Every stored field is non-null.\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks is the list of papers. byline.pos is a one-based author position within one paper. A paper may have no authors. An author position may have zero or more affiliations. Each paper has zero or more topics.\nFor every paper, return the institutional credits for one extra citation. Output exactly these column names in order: work_id, institution_id, num, den. The first two are text. The latter two are positive integers encoding a fraction, with no need to reduce it. Include only positive credits. Multiple rows for the same paper and institution are allowed, and the consumer adds their fractions. Do not use decimal weights or produce aggregate totals."
+        },
+        {
+          "role": "user",
+          "content": "Use all papers. Assign '__UNKNOWN__' as the sole affiliation of each position with no institutions. Treat a paper with no positions as one position with only '__UNKNOWN__'. Treat this reserved value as a regular institution for counting and splitting. Divide one credit per paper equally among its distinct institutions. Do not weight institutions by their number of authors. A paper's topic membership has no effect."
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1 / COUNT(DISTINCT institution_id) OVER (PARTITION BY work_id) AS num, 1 AS den\nFROM (\n  SELECT w.work_id, COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\n  FROM works w\n  LEFT JOIN byline b ON w.work_id = b.work_id\n  LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n  UNION\n  SELECT w.work_id, '__UNKNOWN__' AS institution_id\n  FROM works w\n  WHERE NOT EXISTS (SELECT 1 FROM byline b WHERE b.work_id = w.work_id)\n) t\nGROUP BY work_id, institution_id;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"error\":\"DISTINCT is not supported for window functions\",\"error_code\":\"sqlite\"}"
+        }
+      ]
+    },
+    {
+      "id": "a__q3_english_equal",
+      "parent": "q3_english_equal",
+      "arm": "a",
+      "policy": "equal",
+      "style": "english",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You write SQL for research reporting. Return one read-only SQLite query beginning with SELECT or WITH. No explanation, comments, markdown fences or other statements. No trailing semicolon needed.\nOnly the following tables exist. Every stored field is non-null.\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks is the list of papers. byline.pos is a one-based author position within one paper. A paper may have no authors. An author position may have zero or more affiliations. Each paper has zero or more topics.\nFor every paper, return the institutional credits for one extra citation. Output exactly these column names in order: work_id, institution_id, num, den. The first two are text. The latter two are positive integers encoding a fraction, with no need to reduce it. Include only positive credits. Multiple rows for the same paper and institution are allowed, and the consumer adds their fractions. Do not use decimal weights or produce aggregate totals."
+        },
+        {
+          "role": "user",
+          "content": "Use all papers. Assign '__UNKNOWN__' as the sole affiliation of each position with no institutions. Treat a paper with no positions as one position with only '__UNKNOWN__'. Treat this reserved value as a regular institution for counting and splitting. Divide one credit per paper equally among its distinct institutions. Do not weight institutions by their number of authors. A paper's topic membership has no effect."
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT work_id, institution_id, 1 / COUNT(DISTINCT institution_id) OVER (PARTITION BY work_id) AS num, 1 AS den\nFROM (\n  SELECT w.work_id, COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id\n  FROM works w\n  LEFT JOIN byline b ON w.work_id = b.work_id\n  LEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\n  UNION\n  SELECT w.work_id, '__UNKNOWN__' AS institution_id\n  FROM works w\n  WHERE NOT EXISTS (SELECT 1 FROM byline b WHERE b.work_id = w.work_id)\n) t\nGROUP BY work_id, institution_id;"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "a__q3_english_author",
+      "parent": "q3_english_author",
+      "arm": "a",
+      "policy": "author",
+      "style": "english",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You write SQL for research reporting. Return one read-only SQLite query beginning with SELECT or WITH. No explanation, comments, markdown fences or other statements. No trailing semicolon needed.\nOnly the following tables exist. Every stored field is non-null.\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks is the list of papers. byline.pos is a one-based author position within one paper. A paper may have no authors. An author position may have zero or more affiliations. Each paper has zero or more topics.\nFor every paper, return the institutional credits for one extra citation. Output exactly these column names in order: work_id, institution_id, num, den. The first two are text. The latter two are positive integers encoding a fraction, with no need to reduce it. Include only positive credits. Multiple rows for the same paper and institution are allowed, and the consumer adds their fractions. Do not use decimal weights or produce aggregate totals."
+        },
+        {
+          "role": "user",
+          "content": "Use all papers. Assign '__UNKNOWN__' as the sole affiliation of each position with no institutions. Treat a paper with no positions as one position with only '__UNKNOWN__'. Treat this reserved value as a regular institution for counting and splitting. For each paper, divide one credit equally among its author positions. Then divide each position's share equally among the institutions associated with that position. A paper's topic membership has no effect."
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT \n    w.work_id,\n    COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id,\n    COUNT(*) AS num,\n    SUM(COUNT(*)) OVER (PARTITION BY w.work_id) AS den\nFROM \n    works w\nLEFT JOIN byline b ON w.work_id = b.work_id\nLEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\nGROUP BY \n    w.work_id, \n    COALESCE(a.institution_id, '__UNKNOWN__')"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation."
+        }
+      ]
+    },
+    {
+      "id": "b__q3_english_author",
+      "parent": "q3_english_author",
+      "arm": "b",
+      "policy": "author",
+      "style": "english",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You write SQL for research reporting. Return one read-only SQLite query beginning with SELECT or WITH. No explanation, comments, markdown fences or other statements. No trailing semicolon needed.\nOnly the following tables exist. Every stored field is non-null.\nCREATE TABLE works(work_id TEXT PRIMARY KEY);\nCREATE TABLE byline(work_id TEXT, pos INTEGER, PRIMARY KEY(work_id,pos));\nCREATE TABLE affiliations(work_id TEXT, pos INTEGER, institution_id TEXT,\n                          PRIMARY KEY(work_id,pos,institution_id));\nCREATE TABLE topics(work_id TEXT, topic_id TEXT, field_id TEXT,\n                    PRIMARY KEY(work_id,topic_id));\nworks is the list of papers. byline.pos is a one-based author position within one paper. A paper may have no authors. An author position may have zero or more affiliations. Each paper has zero or more topics.\nFor every paper, return the institutional credits for one extra citation. Output exactly these column names in order: work_id, institution_id, num, den. The first two are text. The latter two are positive integers encoding a fraction, with no need to reduce it. Include only positive credits. Multiple rows for the same paper and institution are allowed, and the consumer adds their fractions. Do not use decimal weights or produce aggregate totals."
+        },
+        {
+          "role": "user",
+          "content": "Use all papers. Assign '__UNKNOWN__' as the sole affiliation of each position with no institutions. Treat a paper with no positions as one position with only '__UNKNOWN__'. Treat this reserved value as a regular institution for counting and splitting. For each paper, divide one credit equally among its author positions. Then divide each position's share equally among the institutions associated with that position. A paper's topic membership has no effect."
+        },
+        {
+          "role": "assistant",
+          "content": "SELECT \n    w.work_id,\n    COALESCE(a.institution_id, '__UNKNOWN__') AS institution_id,\n    COUNT(*) AS num,\n    SUM(COUNT(*)) OVER (PARTITION BY w.work_id) AS den\nFROM \n    works w\nLEFT JOIN byline b ON w.work_id = b.work_id\nLEFT JOIN affiliations a ON b.work_id = a.work_id AND b.pos = a.pos\nGROUP BY \n    w.work_id, \n    COALESCE(a.institution_id, '__UNKNOWN__')"
+        },
+        {
+          "role": "user",
+          "content": "上一份答案未通过。请按原要求自行复核后重写。只返回一条完整的只读 SQLite 查询，不要解释。\nThe previous answer did not pass. Recheck it against the original requirements and rewrite it. Return only one complete read-only SQLite query without explanation.\n\n{\"byline\":[[\"I4210088000\"],[],[\"I4210088000\"],[\"I19820366\",\"I3923682\",\"I4210149211\",\"I4210161830\"],[\"I4210088000\"],[\"I55547365\"]],\"groups\":[{\"actual_delta\":\"1/9\",\"expected_delta\":\"1/24\",\"institution_id\":\"I19820366\"},{\"actual_delta\":\"1/9\",\"expected_delta\":\"1/24\",\"institution_id\":\"I3923682\"},{\"actual_delta\":\"1/3\",\"expected_delta\":\"1/2\",\"institution_id\":\"I4210088000\"},{\"actual_delta\":\"1/9\",\"expected_delta\":\"1/24\",\"institution_id\":\"I4210149211\"},{\"actual_delta\":\"1/9\",\"expected_delta\":\"1/24\",\"institution_id\":\"I4210161830\"},{\"actual_delta\":\"1/9\",\"expected_delta\":\"1/6\",\"institution_id\":\"I55547365\"},{\"actual_delta\":\"1/9\",\"expected_delta\":\"1/6\",\"institution_id\":\"__UNKNOWN__\"}],\"work_id\":\"W4392263700\"}"
+        }
+      ]
+    }
+  ],
+  "keep": [
+    "q3_english_full"
+  ],
+  "frozen_utc": "2026-12-30T14:34:45.764+00:00"
+}

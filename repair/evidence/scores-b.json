@@ -1,0 +1,2575 @@
+{
+  "budget": 8,
+  "rows": [
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": false
+      },
+      "different_works": 82,
+      "error": null,
+      "error_code": null,
+      "id": "q3_brief_full",
+      "point": {
+        "calls": 4,
+        "cap": 17,
+        "first": 3,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 39,
+            "right": 40
+          },
+          {
+            "keep": "left",
+            "left": 19,
+            "right": 20
+          },
+          {
+            "keep": "left",
+            "left": 9,
+            "right": 10
+          },
+          {
+            "keep": "left",
+            "left": 4,
+            "right": 5
+          },
+          {
+            "keep": "left",
+            "left": 2,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 79
+          }
+        ],
+        "steps": 6
+      },
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "39d287b05b4ef4a450a593b83170a7a5b4b58580e6cc1d960ee80e1b80f7348f",
+      "status": "fail",
+      "witness": {
+        "citations": 11,
+        "groups": [
+          {
+            "actual_after": "6",
+            "actual_before": "11/2",
+            "actual_delta": "1/2",
+            "actual_present": true,
+            "expected_after": "12",
+            "expected_before": "11",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4210122543"
+          },
+          {
+            "actual_after": "6",
+            "actual_before": "11/2",
+            "actual_delta": "1/2",
+            "actual_present": true,
+            "expected_after": "12",
+            "expected_before": "11",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4210151260"
+          }
+        ],
+        "work_id": "W4390655730"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "4c5140d9b51683e108b8dd0c4a47c6c9a0eb254a94664ff5a4769b98f6eb36dc",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "6ca4e02cacb9991a279a758cdc761e86d9ae35d7b714ea5f5788c09a4c3848c4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "29b8b3aa0f729291b484031595a165c9a3a1b73b78e12ae11ed38425b2473f80",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: pos",
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": false
+      },
+      "different_works": 167,
+      "error": null,
+      "error_code": null,
+      "id": "q3_boundary_full",
+      "point": {
+        "calls": 2,
+        "cap": 17,
+        "first": 1,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 39,
+            "right": 40
+          },
+          {
+            "keep": "left",
+            "left": 19,
+            "right": 20
+          },
+          {
+            "keep": "left",
+            "left": 9,
+            "right": 10
+          },
+          {
+            "keep": "left",
+            "left": 4,
+            "right": 5
+          },
+          {
+            "keep": "left",
+            "left": 2,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 79
+          }
+        ],
+        "steps": 6
+      },
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "d58554c9a0976c8284f44bb567dacadd6ee3a08f7f4306dc9cb5c2061fd28dee",
+      "status": "fail",
+      "witness": {
+        "citations": 11,
+        "groups": [
+          {
+            "actual_after": "6",
+            "actual_before": "11/2",
+            "actual_delta": "1/2",
+            "actual_present": true,
+            "expected_after": "12",
+            "expected_before": "11",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4210122543"
+          },
+          {
+            "actual_after": "6",
+            "actual_before": "11/2",
+            "actual_delta": "1/2",
+            "actual_present": true,
+            "expected_after": "12",
+            "expected_before": "11",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4210151260"
+          }
+        ],
+        "work_id": "W4390655730"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "d6660127f3479ec2234cd9b46d47bfb9bd9e8dd6bd74ada5094994f9f9758e21",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": false,
+        "total": false
+      },
+      "different_works": 2,
+      "error": null,
+      "error_code": null,
+      "id": "q3_example_link",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "link",
+      "probe": {
+        "calls": 11,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 55,
+            "right": 56
+          },
+          {
+            "keep": "right",
+            "left": 27,
+            "right": 28
+          },
+          {
+            "keep": "right",
+            "left": 14,
+            "right": 14
+          },
+          {
+            "keep": "left",
+            "left": 7,
+            "right": 7
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 4
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 2,
+        "sets": [
+          {
+            "different": false,
+            "size": 79
+          },
+          {
+            "different": true,
+            "size": 111
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "79f91c0875f9165bb0d6b9eb747bac77492e43529d37d7bad07dc114296223d2",
+      "status": "fail",
+      "witness": {
+        "citations": 1,
+        "groups": [
+          {
+            "actual_after": "184457/990",
+            "actual_before": "184457/990",
+            "actual_delta": "0",
+            "actual_present": true,
+            "expected_after": "186437/990",
+            "expected_before": "185447/990",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "__UNKNOWN__"
+          }
+        ],
+        "work_id": "W4401496288"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: unknown work or institution ID",
+      "error_code": "id",
+      "id": "q3_example_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_english_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "a42f4dc02c5113fbc68ddd1d9ca31413f5ee43fad2b56bbdd23a02db5b906b7c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_full",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 79
+          },
+          {
+            "different": false,
+            "size": 111
+          },
+          {
+            "different": false,
+            "size": 98
+          },
+          {
+            "different": false,
+            "size": 105
+          },
+          {
+            "different": false,
+            "size": 110
+          },
+          {
+            "different": false,
+            "size": 94
+          },
+          {
+            "different": false,
+            "size": 83
+          },
+          {
+            "different": false,
+            "size": 97
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 2: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_english_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "687552f6fd8cfabc8bd42b96ab2c643e6aa08062bc86fa760041d38d4ed55104",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_english_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "d22554b661e8284006161ff8e6d821916400bfb045ee861701876eee8fae1eb4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": false
+      },
+      "different_works": 74,
+      "error": null,
+      "error_code": null,
+      "id": "q3_brief_full",
+      "point": {
+        "calls": 7,
+        "cap": 17,
+        "first": 6,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 10,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 52,
+            "right": 52
+          },
+          {
+            "keep": "left",
+            "left": 26,
+            "right": 26
+          },
+          {
+            "keep": "left",
+            "left": 13,
+            "right": 13
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 7
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 104
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "39d287b05b4ef4a450a593b83170a7a5b4b58580e6cc1d960ee80e1b80f7348f",
+      "status": "fail",
+      "witness": {
+        "citations": 284,
+        "groups": [
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I102322142"
+          },
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I160606119"
+          },
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4403928339"
+          },
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I74775410"
+          },
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I90610274"
+          },
+          {
+            "actual_after": "347/3",
+            "actual_before": "231/2",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "398",
+            "expected_before": "397",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "__UNKNOWN__"
+          }
+        ],
+        "work_id": "W4406479451"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "4c5140d9b51683e108b8dd0c4a47c6c9a0eb254a94664ff5a4769b98f6eb36dc",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "6ca4e02cacb9991a279a758cdc761e86d9ae35d7b714ea5f5788c09a4c3848c4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "29b8b3aa0f729291b484031595a165c9a3a1b73b78e12ae11ed38425b2473f80",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: pos",
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": false
+      },
+      "different_works": 151,
+      "error": null,
+      "error_code": null,
+      "id": "q3_boundary_full",
+      "point": {
+        "calls": 6,
+        "cap": 17,
+        "first": 5,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 10,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 52,
+            "right": 52
+          },
+          {
+            "keep": "left",
+            "left": 26,
+            "right": 26
+          },
+          {
+            "keep": "left",
+            "left": 13,
+            "right": 13
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 7
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 104
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "d58554c9a0976c8284f44bb567dacadd6ee3a08f7f4306dc9cb5c2061fd28dee",
+      "status": "fail",
+      "witness": {
+        "citations": 284,
+        "groups": [
+          {
+            "actual_after": "190",
+            "actual_before": "568/3",
+            "actual_delta": "2/3",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I102322142"
+          },
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I160606119"
+          },
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4403928339"
+          },
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I74775410"
+          },
+          {
+            "actual_after": "95/2",
+            "actual_before": "142/3",
+            "actual_delta": "1/6",
+            "actual_present": true,
+            "expected_after": "285",
+            "expected_before": "284",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I90610274"
+          },
+          {
+            "actual_after": "2437/12",
+            "actual_before": "811/4",
+            "actual_delta": "1/3",
+            "actual_present": true,
+            "expected_after": "398",
+            "expected_before": "397",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "__UNKNOWN__"
+          }
+        ],
+        "work_id": "W4406479451"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "d6660127f3479ec2234cd9b46d47bfb9bd9e8dd6bd74ada5094994f9f9758e21",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_example_link",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "link",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 103
+          },
+          {
+            "different": false,
+            "size": 109
+          },
+          {
+            "different": false,
+            "size": 100
+          },
+          {
+            "different": false,
+            "size": 94
+          },
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 99
+          },
+          {
+            "different": false,
+            "size": 96
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "79f91c0875f9165bb0d6b9eb747bac77492e43529d37d7bad07dc114296223d2",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 3: unknown work or institution ID",
+      "error_code": "id",
+      "id": "q3_example_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 3: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_english_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "a42f4dc02c5113fbc68ddd1d9ca31413f5ee43fad2b56bbdd23a02db5b906b7c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_full",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 103
+          },
+          {
+            "different": false,
+            "size": 109
+          },
+          {
+            "different": false,
+            "size": 100
+          },
+          {
+            "different": false,
+            "size": 94
+          },
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 99
+          },
+          {
+            "different": false,
+            "size": 96
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_english_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "687552f6fd8cfabc8bd42b96ab2c643e6aa08062bc86fa760041d38d4ed55104",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_english_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "d22554b661e8284006161ff8e6d821916400bfb045ee861701876eee8fae1eb4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": false
+      },
+      "different_works": 68,
+      "error": null,
+      "error_code": null,
+      "id": "q3_brief_full",
+      "point": {
+        "calls": 2,
+        "cap": 17,
+        "first": 1,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 10,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 48,
+            "right": 48
+          },
+          {
+            "keep": "left",
+            "left": 24,
+            "right": 24
+          },
+          {
+            "keep": "left",
+            "left": 12,
+            "right": 12
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 6
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 96
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "39d287b05b4ef4a450a593b83170a7a5b4b58580e6cc1d960ee80e1b80f7348f",
+      "status": "fail",
+      "witness": {
+        "citations": 8,
+        "groups": [
+          {
+            "actual_after": "45/4",
+            "actual_before": "11",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "45",
+            "expected_before": "44",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4405290357"
+          },
+          {
+            "actual_after": "9/4",
+            "actual_before": "2",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "9",
+            "expected_before": "8",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I913958620"
+          },
+          {
+            "actual_after": "9/4",
+            "actual_before": "2",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "9",
+            "expected_before": "8",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I931913249"
+          },
+          {
+            "actual_after": "9/4",
+            "actual_before": "2",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "9",
+            "expected_before": "8",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I94616838"
+          }
+        ],
+        "work_id": "W3122369349"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "4c5140d9b51683e108b8dd0c4a47c6c9a0eb254a94664ff5a4769b98f6eb36dc",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "6ca4e02cacb9991a279a758cdc761e86d9ae35d7b714ea5f5788c09a4c3848c4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "29b8b3aa0f729291b484031595a165c9a3a1b73b78e12ae11ed38425b2473f80",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: pos",
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": false
+      },
+      "different_works": 133,
+      "error": null,
+      "error_code": null,
+      "id": "q3_boundary_full",
+      "point": {
+        "calls": 2,
+        "cap": 17,
+        "first": 1,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 48,
+            "right": 48
+          },
+          {
+            "keep": "left",
+            "left": 24,
+            "right": 24
+          },
+          {
+            "keep": "left",
+            "left": 12,
+            "right": 12
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 6
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 2
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 96
+          }
+        ],
+        "steps": 6
+      },
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "d58554c9a0976c8284f44bb567dacadd6ee3a08f7f4306dc9cb5c2061fd28dee",
+      "status": "fail",
+      "witness": {
+        "citations": 36,
+        "groups": [
+          {
+            "actual_after": "111",
+            "actual_before": "108",
+            "actual_delta": "3",
+            "actual_present": true,
+            "expected_after": "37",
+            "expected_before": "36",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I118501908"
+          }
+        ],
+        "work_id": "W2961454802"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "d6660127f3479ec2234cd9b46d47bfb9bd9e8dd6bd74ada5094994f9f9758e21",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": true,
+        "exact": false,
+        "per_work": false,
+        "support": false,
+        "total": true
+      },
+      "different_works": 1,
+      "error": null,
+      "error_code": null,
+      "id": "q3_example_link",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "link",
+      "probe": {
+        "calls": 10,
+        "current_agreement": true,
+        "found": true,
+        "path": [
+          {
+            "keep": "right",
+            "left": 48,
+            "right": 48
+          },
+          {
+            "keep": "right",
+            "left": 24,
+            "right": 24
+          },
+          {
+            "keep": "right",
+            "left": 12,
+            "right": 12
+          },
+          {
+            "keep": "right",
+            "left": 6,
+            "right": 6
+          },
+          {
+            "keep": "right",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 96
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "79f91c0875f9165bb0d6b9eb747bac77492e43529d37d7bad07dc114296223d2",
+      "status": "fail",
+      "witness": {
+        "citations": 0,
+        "groups": [
+          {
+            "actual_after": "21043/210",
+            "actual_before": "21043/210",
+            "actual_delta": "0",
+            "actual_present": true,
+            "expected_after": "21253/210",
+            "expected_before": "21043/210",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "__UNKNOWN__"
+          }
+        ],
+        "work_id": "W7253587036"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 26: unknown work or institution ID",
+      "error_code": "id",
+      "id": "q3_example_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 19: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_english_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "a42f4dc02c5113fbc68ddd1d9ca31413f5ee43fad2b56bbdd23a02db5b906b7c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_full",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 96
+          },
+          {
+            "different": false,
+            "size": 87
+          },
+          {
+            "different": false,
+            "size": 117
+          },
+          {
+            "different": false,
+            "size": 99
+          },
+          {
+            "different": false,
+            "size": 105
+          },
+          {
+            "different": false,
+            "size": 98
+          },
+          {
+            "different": false,
+            "size": 91
+          },
+          {
+            "different": false,
+            "size": 95
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_english_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "687552f6fd8cfabc8bd42b96ab2c643e6aa08062bc86fa760041d38d4ed55104",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_english_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "d22554b661e8284006161ff8e6d821916400bfb045ee861701876eee8fae1eb4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": false
+      },
+      "different_works": 105,
+      "error": null,
+      "error_code": null,
+      "id": "q3_brief_full",
+      "point": {
+        "calls": 2,
+        "cap": 17,
+        "first": 1,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 10,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 51,
+            "right": 52
+          },
+          {
+            "keep": "left",
+            "left": 25,
+            "right": 26
+          },
+          {
+            "keep": "left",
+            "left": 12,
+            "right": 13
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 6
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 103
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "39d287b05b4ef4a450a593b83170a7a5b4b58580e6cc1d960ee80e1b80f7348f",
+      "status": "fail",
+      "witness": {
+        "citations": 6,
+        "groups": [
+          {
+            "actual_after": "7/3",
+            "actual_before": "2",
+            "actual_delta": "1/3",
+            "actual_present": true,
+            "expected_after": "7",
+            "expected_before": "6",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4403928416"
+          },
+          {
+            "actual_after": "7/3",
+            "actual_before": "2",
+            "actual_delta": "1/3",
+            "actual_present": true,
+            "expected_after": "7",
+            "expected_before": "6",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I4610292"
+          },
+          {
+            "actual_after": "7/3",
+            "actual_before": "2",
+            "actual_delta": "1/3",
+            "actual_present": true,
+            "expected_after": "7",
+            "expected_before": "6",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I99065089"
+          }
+        ],
+        "work_id": "W3167667302"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "4c5140d9b51683e108b8dd0c4a47c6c9a0eb254a94664ff5a4769b98f6eb36dc",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "6ca4e02cacb9991a279a758cdc761e86d9ae35d7b714ea5f5788c09a4c3848c4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "29b8b3aa0f729291b484031595a165c9a3a1b73b78e12ae11ed38425b2473f80",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: pos",
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": true,
+        "total": false
+      },
+      "different_works": 184,
+      "error": null,
+      "error_code": null,
+      "id": "q3_boundary_full",
+      "point": {
+        "calls": 2,
+        "cap": 17,
+        "first": 1,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 51,
+            "right": 52
+          },
+          {
+            "keep": "left",
+            "left": 25,
+            "right": 26
+          },
+          {
+            "keep": "left",
+            "left": 12,
+            "right": 13
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 6
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 2
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 103
+          }
+        ],
+        "steps": 6
+      },
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "d58554c9a0976c8284f44bb567dacadd6ee3a08f7f4306dc9cb5c2061fd28dee",
+      "status": "fail",
+      "witness": {
+        "citations": 18,
+        "groups": [
+          {
+            "actual_after": "95",
+            "actual_before": "90",
+            "actual_delta": "5",
+            "actual_present": true,
+            "expected_after": "19",
+            "expected_before": "18",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "I20121455"
+          }
+        ],
+        "work_id": "W3096182901"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "d6660127f3479ec2234cd9b46d47bfb9bd9e8dd6bd74ada5094994f9f9758e21",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": false,
+        "support": false,
+        "total": false
+      },
+      "different_works": 2,
+      "error": null,
+      "error_code": null,
+      "id": "q3_example_link",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "link",
+      "probe": {
+        "calls": 12,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "right",
+            "left": 53,
+            "right": 54
+          },
+          {
+            "keep": "left",
+            "left": 27,
+            "right": 27
+          },
+          {
+            "keep": "left",
+            "left": 13,
+            "right": 14
+          },
+          {
+            "keep": "right",
+            "left": 6,
+            "right": 7
+          },
+          {
+            "keep": "right",
+            "left": 3,
+            "right": 4
+          },
+          {
+            "keep": "right",
+            "left": 2,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 3,
+        "sets": [
+          {
+            "different": false,
+            "size": 103
+          },
+          {
+            "different": false,
+            "size": 94
+          },
+          {
+            "different": true,
+            "size": 107
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "79f91c0875f9165bb0d6b9eb747bac77492e43529d37d7bad07dc114296223d2",
+      "status": "fail",
+      "witness": {
+        "citations": 1,
+        "groups": [
+          {
+            "actual_after": "99109/1020",
+            "actual_before": "99109/1020",
+            "actual_delta": "0",
+            "actual_present": true,
+            "expected_after": "101149/1020",
+            "expected_before": "100129/1020",
+            "expected_delta": "1",
+            "expected_present": true,
+            "institution_id": "__UNKNOWN__"
+          }
+        ],
+        "work_id": "W4308146881"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 54: unknown work or institution ID",
+      "error_code": "id",
+      "id": "q3_example_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 19: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_english_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "a42f4dc02c5113fbc68ddd1d9ca31413f5ee43fad2b56bbdd23a02db5b906b7c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_full",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 103
+          },
+          {
+            "different": false,
+            "size": 94
+          },
+          {
+            "different": false,
+            "size": 107
+          },
+          {
+            "different": false,
+            "size": 99
+          },
+          {
+            "different": false,
+            "size": 101
+          },
+          {
+            "different": false,
+            "size": 98
+          },
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 106
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 2: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_english_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "687552f6fd8cfabc8bd42b96ab2c643e6aa08062bc86fa760041d38d4ed55104",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_english_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "d22554b661e8284006161ff8e6d821916400bfb045ee861701876eee8fae1eb4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    }
+  ],
+  "schema": "sharecheck.bench.v1",
+  "seed": 20261230,
+  "snapshots": [
+    {
+      "field_id": "17",
+      "id": "dev",
+      "n_byline": 719,
+      "n_empty": 2,
+      "n_missing": 58,
+      "n_multi": 29,
+      "n_organizations": 65,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "9d84076f701a0faf27b9d5fabc9f4b74ce8b028dcb6fb61f21092c582dce0905",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2024%2Ctype%3Aarticle%2Ctopics.field.id%3A17&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=127&per_page=200",
+      "year": 2024
+    },
+    {
+      "field_id": "17",
+      "id": "holdout-cs",
+      "n_byline": 667,
+      "n_empty": 0,
+      "n_missing": 65,
+      "n_multi": 25,
+      "n_organizations": 66,
+      "n_works": 200,
+      "n_zero": 85,
+      "sha256": "a160ac9734bebeeb92447e00f7b8318f23d072fe3fd4ca473007ef426c9092c6",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2025%2Ctype%3Aarticle%2Ctopics.field.id%3A17&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8131&per_page=200",
+      "year": 2025
+    },
+    {
+      "field_id": "20",
+      "id": "holdout-econ",
+      "n_byline": 488,
+      "n_empty": 1,
+      "n_missing": 67,
+      "n_multi": 27,
+      "n_organizations": 61,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "e1c94e06c17d37c3296352aa4c14003a487b7b862d6520b399f985b7842fe013",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2023%2Ctype%3Aarticle%2Ctopics.field.id%3A20&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8132&per_page=200",
+      "year": 2023
+    },
+    {
+      "field_id": "22",
+      "id": "holdout-eng",
+      "n_byline": 867,
+      "n_empty": 2,
+      "n_missing": 50,
+      "n_multi": 51,
+      "n_organizations": 88,
+      "n_works": 200,
+      "n_zero": 34,
+      "sha256": "c5b654684d0f953d20011d04db42a9086964456f26cd6e11aa33814f4467a73d",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2022%2Ctype%3Aarticle%2Ctopics.field.id%3A22&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8133&per_page=200",
+      "year": 2022
+    }
+  ],
+  "source": "external",
+  "summary": [
+    {
+      "fail": 3,
+      "false_alarm_combined": 0,
+      "false_alarm_current": 0,
+      "false_alarm_per_work": 0,
+      "false_alarm_probe": 0,
+      "false_alarm_support": 0,
+      "false_alarm_total": 0,
+      "miss_combined": 0,
+      "miss_current": 0,
+      "miss_per_work": 0,
+      "miss_point": 1,
+      "miss_point_at_cap": 1,
+      "miss_probe": 0,
+      "miss_support": 2,
+      "miss_total": 0,
+      "n": 16,
+      "pass": 1,
+      "point_calls": 42,
+      "probe_calls": 38,
+      "source": "external",
+      "split": "dev",
+      "unsupported": 12
+    },
+    {
+      "fail": 2,
+      "false_alarm_combined": 0,
+      "false_alarm_current": 0,
+      "false_alarm_per_work": 0,
+      "false_alarm_probe": 0,
+      "false_alarm_support": 0,
+      "false_alarm_total": 0,
+      "miss_combined": 0,
+      "miss_current": 0,
+      "miss_per_work": 0,
+      "miss_point": 0,
+      "miss_point_at_cap": 0,
+      "miss_probe": 0,
+      "miss_support": 2,
+      "miss_total": 0,
+      "n": 16,
+      "pass": 2,
+      "point_calls": 49,
+      "probe_calls": 38,
+      "source": "external",
+      "split": "holdout-cs",
+      "unsupported": 12
+    },
+    {
+      "fail": 3,
+      "false_alarm_combined": 0,
+      "false_alarm_current": 0,
+      "false_alarm_per_work": 0,
+      "false_alarm_probe": 0,
+      "false_alarm_support": 0,
+      "false_alarm_total": 0,
+      "miss_combined": 0,
+      "miss_current": 1,
+      "miss_per_work": 0,
+      "miss_point": 1,
+      "miss_point_at_cap": 1,
+      "miss_probe": 0,
+      "miss_support": 2,
+      "miss_total": 1,
+      "n": 16,
+      "pass": 1,
+      "point_calls": 40,
+      "probe_calls": 38,
+      "source": "external",
+      "split": "holdout-econ",
+      "unsupported": 12
+    },
+    {
+      "fail": 3,
+      "false_alarm_combined": 0,
+      "false_alarm_current": 0,
+      "false_alarm_per_work": 0,
+      "false_alarm_probe": 0,
+      "false_alarm_support": 0,
+      "false_alarm_total": 0,
+      "miss_combined": 0,
+      "miss_current": 0,
+      "miss_per_work": 0,
+      "miss_point": 1,
+      "miss_point_at_cap": 1,
+      "miss_probe": 0,
+      "miss_support": 2,
+      "miss_total": 0,
+      "n": 16,
+      "pass": 1,
+      "point_calls": 40,
+      "probe_calls": 40,
+      "source": "external",
+      "split": "holdout-eng",
+      "unsupported": 12
+    }
+  ]
+}

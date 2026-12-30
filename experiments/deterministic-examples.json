@@ -1,0 +1,483 @@
+{
+  "cases": [
+    {
+      "deterministic": {
+        "by_method": {
+          "all": {
+            "block_sizes": [],
+            "calls": 4,
+            "current_agreement": true,
+            "first_difference": {
+              "mask": "all",
+              "n": 3
+            },
+            "method": "all",
+            "path": [
+              {
+                "keep": "left",
+                "left": 1,
+                "right": 2
+              }
+            ],
+            "planned_screens": 1,
+            "replays": 1,
+            "rounds": 1,
+            "status": "counterexample",
+            "steps": 1,
+            "witness": {
+              "citations": 1,
+              "groups": [
+                {
+                  "actual_after": "11/4",
+                  "actual_before": "2",
+                  "actual_delta": "3/4",
+                  "actual_present": true,
+                  "expected_after": "5/2",
+                  "expected_before": "2",
+                  "expected_delta": "1/2",
+                  "expected_present": true,
+                  "institution_id": "I1"
+                },
+                {
+                  "actual_after": "9/4",
+                  "actual_before": "2",
+                  "actual_delta": "1/4",
+                  "actual_present": true,
+                  "expected_after": "5/2",
+                  "expected_before": "2",
+                  "expected_delta": "1/2",
+                  "expected_present": true,
+                  "institution_id": "I2"
+                }
+              ],
+              "work_id": "W1"
+            }
+          },
+          "blocks": {
+            "block_sizes": [
+              1,
+              1,
+              1
+            ],
+            "calls": 4,
+            "current_agreement": true,
+            "first_difference": {
+              "mask": "all",
+              "n": 3
+            },
+            "method": "blocks",
+            "path": [
+              {
+                "keep": "left",
+                "left": 1,
+                "right": 2
+              }
+            ],
+            "planned_screens": 3,
+            "replays": 1,
+            "rounds": 1,
+            "status": "counterexample",
+            "steps": 1,
+            "witness": {
+              "citations": 1,
+              "groups": [
+                {
+                  "actual_after": "11/4",
+                  "actual_before": "2",
+                  "actual_delta": "3/4",
+                  "actual_present": true,
+                  "expected_after": "5/2",
+                  "expected_before": "2",
+                  "expected_delta": "1/2",
+                  "expected_present": true,
+                  "institution_id": "I1"
+                },
+                {
+                  "actual_after": "9/4",
+                  "actual_before": "2",
+                  "actual_delta": "1/4",
+                  "actual_present": true,
+                  "expected_after": "5/2",
+                  "expected_before": "2",
+                  "expected_delta": "1/2",
+                  "expected_present": true,
+                  "institution_id": "I2"
+                }
+              ],
+              "work_id": "W1"
+            }
+          },
+          "code": {
+            "block_sizes": [],
+            "calls": 3,
+            "current_agreement": true,
+            "first_difference": null,
+            "method": "code",
+            "path": [],
+            "planned_screens": 2,
+            "replays": 0,
+            "rounds": 2,
+            "status": "inconclusive",
+            "steps": 0,
+            "witness": null
+          }
+        },
+        "id": "three",
+        "policy": "equal",
+        "split": "three",
+        "sql_sha256": "e54bf363a3a73c38b1b2f5befd7af212e33576eae5e0809810c77e8c652c1546",
+        "status": "fail"
+      },
+      "exact": {
+        "budget": 8,
+        "checks": {
+          "combined": true,
+          "current": true,
+          "exact": false,
+          "per_work": true,
+          "support": true,
+          "total": true
+        },
+        "different_works": 3,
+        "error": null,
+        "error_code": null,
+        "id": "three",
+        "point": {
+          "calls": 2,
+          "cap": 3,
+          "first": 1,
+          "found": true,
+          "found_at_cap": true
+        },
+        "policy": "equal",
+        "probe": {
+          "calls": 3,
+          "current_agreement": true,
+          "found": true,
+          "path": [],
+          "replays": 1,
+          "rounds": 1,
+          "sets": [
+            {
+              "different": true,
+              "size": 1
+            }
+          ],
+          "steps": 0
+        },
+        "seed": 20261230,
+        "split": "three",
+        "sql_sha256": "e54bf363a3a73c38b1b2f5befd7af212e33576eae5e0809810c77e8c652c1546",
+        "status": "fail",
+        "witness": {
+          "citations": 1,
+          "groups": [
+            {
+              "actual_after": "11/4",
+              "actual_before": "2",
+              "actual_delta": "3/4",
+              "actual_present": true,
+              "expected_after": "5/2",
+              "expected_before": "2",
+              "expected_delta": "1/2",
+              "expected_present": true,
+              "institution_id": "I1"
+            },
+            {
+              "actual_after": "9/4",
+              "actual_before": "2",
+              "actual_delta": "1/4",
+              "actual_present": true,
+              "expected_after": "5/2",
+              "expected_before": "2",
+              "expected_delta": "1/2",
+              "expected_present": true,
+              "institution_id": "I2"
+            }
+          ],
+          "work_id": "W1"
+        },
+        "witness_source": "probe"
+      },
+      "sql": "SELECT work_id, institution_id, CASE\nWHEN work_id IN ('W1', 'W2') THEN CASE WHEN institution_id='I1' THEN 3 ELSE 1 END\nWHEN work_id IN ('W3') THEN CASE WHEN institution_id='I1' THEN 1 ELSE 3 END\nELSE 2 END AS num, 4 AS den FROM affiliations",
+      "works": [
+        {
+          "byline": [
+            [
+              "I1"
+            ],
+            [
+              "I2"
+            ]
+          ],
+          "citations": 1,
+          "topics": [],
+          "work_id": "W1"
+        },
+        {
+          "byline": [
+            [
+              "I1"
+            ],
+            [
+              "I2"
+            ]
+          ],
+          "citations": 1,
+          "topics": [],
+          "work_id": "W2"
+        },
+        {
+          "byline": [
+            [
+              "I1"
+            ],
+            [
+              "I2"
+            ]
+          ],
+          "citations": 2,
+          "topics": [],
+          "work_id": "W3"
+        }
+      ]
+    },
+    {
+      "deterministic": {
+        "by_method": {
+          "all": {
+            "block_sizes": [],
+            "calls": 2,
+            "current_agreement": true,
+            "first_difference": null,
+            "method": "all",
+            "path": [],
+            "planned_screens": 1,
+            "replays": 0,
+            "rounds": 1,
+            "status": "inconclusive",
+            "steps": 0,
+            "witness": null
+          },
+          "blocks": {
+            "block_sizes": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "calls": 5,
+            "current_agreement": true,
+            "first_difference": {
+              "mask": "block/1",
+              "n": 1
+            },
+            "method": "blocks",
+            "path": [],
+            "planned_screens": 5,
+            "replays": 1,
+            "rounds": 3,
+            "status": "counterexample",
+            "steps": 0,
+            "witness": {
+              "citations": 1,
+              "groups": [
+                {
+                  "actual_after": "13/4",
+                  "actual_before": "5/2",
+                  "actual_delta": "3/4",
+                  "actual_present": true,
+                  "expected_after": "3",
+                  "expected_before": "5/2",
+                  "expected_delta": "1/2",
+                  "expected_present": true,
+                  "institution_id": "I1"
+                },
+                {
+                  "actual_after": "11/4",
+                  "actual_before": "5/2",
+                  "actual_delta": "1/4",
+                  "actual_present": true,
+                  "expected_after": "3",
+                  "expected_before": "5/2",
+                  "expected_delta": "1/2",
+                  "expected_present": true,
+                  "institution_id": "I2"
+                }
+              ],
+              "work_id": "W2"
+            }
+          },
+          "code": {
+            "block_sizes": [],
+            "calls": 4,
+            "current_agreement": true,
+            "first_difference": null,
+            "method": "code",
+            "path": [],
+            "planned_screens": 3,
+            "replays": 0,
+            "rounds": 3,
+            "status": "inconclusive",
+            "steps": 0,
+            "witness": null
+          }
+        },
+        "id": "five",
+        "policy": "equal",
+        "split": "five",
+        "sql_sha256": "b6a8dd2910534bea99d7fe71147732b223cec7164bad1292412f0ad3170be077",
+        "status": "fail"
+      },
+      "exact": {
+        "budget": 8,
+        "checks": {
+          "combined": true,
+          "current": true,
+          "exact": false,
+          "per_work": true,
+          "support": true,
+          "total": true
+        },
+        "different_works": 4,
+        "error": null,
+        "error_code": null,
+        "id": "five",
+        "point": {
+          "calls": 2,
+          "cap": 5,
+          "first": 1,
+          "found": true,
+          "found_at_cap": true
+        },
+        "policy": "equal",
+        "probe": {
+          "calls": 4,
+          "current_agreement": true,
+          "found": true,
+          "path": [
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "replays": 1,
+          "rounds": 1,
+          "sets": [
+            {
+              "different": true,
+              "size": 2
+            }
+          ],
+          "steps": 1
+        },
+        "seed": 20261230,
+        "split": "five",
+        "sql_sha256": "b6a8dd2910534bea99d7fe71147732b223cec7164bad1292412f0ad3170be077",
+        "status": "fail",
+        "witness": {
+          "citations": 1,
+          "groups": [
+            {
+              "actual_after": "11/4",
+              "actual_before": "5/2",
+              "actual_delta": "1/4",
+              "actual_present": true,
+              "expected_after": "3",
+              "expected_before": "5/2",
+              "expected_delta": "1/2",
+              "expected_present": true,
+              "institution_id": "I1"
+            },
+            {
+              "actual_after": "13/4",
+              "actual_before": "5/2",
+              "actual_delta": "3/4",
+              "actual_present": true,
+              "expected_after": "3",
+              "expected_before": "5/2",
+              "expected_delta": "1/2",
+              "expected_present": true,
+              "institution_id": "I2"
+            }
+          ],
+          "work_id": "W4"
+        },
+        "witness_source": "probe"
+      },
+      "sql": "SELECT work_id, institution_id, CASE\nWHEN work_id IN ('W2', 'W5') THEN CASE WHEN institution_id='I1' THEN 3 ELSE 1 END\nWHEN work_id IN ('W3', 'W4') THEN CASE WHEN institution_id='I1' THEN 1 ELSE 3 END\nELSE 2 END AS num, 4 AS den FROM affiliations",
+      "works": [
+        {
+          "byline": [
+            [
+              "I1"
+            ],
+            [
+              "I2"
+            ]
+          ],
+          "citations": 1,
+          "topics": [],
+          "work_id": "W1"
+        },
+        {
+          "byline": [
+            [
+              "I1"
+            ],
+            [
+              "I2"
+            ]
+          ],
+          "citations": 1,
+          "topics": [],
+          "work_id": "W2"
+        },
+        {
+          "byline": [
+            [
+              "I1"
+            ],
+            [
+              "I2"
+            ]
+          ],
+          "citations": 1,
+          "topics": [],
+          "work_id": "W3"
+        },
+        {
+          "byline": [
+            [
+              "I1"
+            ],
+            [
+              "I2"
+            ]
+          ],
+          "citations": 1,
+          "topics": [],
+          "work_id": "W4"
+        },
+        {
+          "byline": [
+            [
+              "I1"
+            ],
+            [
+              "I2"
+            ]
+          ],
+          "citations": 1,
+          "topics": [],
+          "work_id": "W5"
+        }
+      ]
+    }
+  ],
+  "post_hoc": true,
+  "schema": "sharecheck.deterministic_examples.v1",
+  "source": "artificial"
+}

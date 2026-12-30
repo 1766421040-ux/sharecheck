@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sharecheck"
+version = "1.0.0"
+description = "Check how additive SQL metrics allocate a unit of credit across groups"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sharecheck = "sharecheck.cli:main"
+
+[tool.setuptools]
+packages = ["sharecheck"]
+
+[tool.setuptools.package-data]
+sharecheck = ["assets/*.json", "assets/*.md"]

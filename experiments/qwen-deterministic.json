@@ -1,0 +1,2676 @@
+{
+  "post_hoc": true,
+  "rows": [
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "83942c4c1f91abab4815f647f2c8434f05520d263dcf29ef98527d011ea62623",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "9041bad69e88756716876f9a91d2e23dd06ee398056255a7c6af22eecfecc456",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "policy": "author",
+      "split": "dev",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "policy": "link",
+      "split": "dev",
+      "sql_sha256": "a20368033f7fa814529bce4b5c570313857119c7fb2007b1ae57620b52698f90",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "policy": "author",
+      "split": "dev",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "policy": "link",
+      "split": "dev",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "02c912094d37b76ff9a233f29299d932ba0c04465b98d3e3987c1b81e356ac37",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "policy": "author",
+      "split": "dev",
+      "sql_sha256": "5deedd8d0a4d5492bffc1586d92c097a6e1a9612735cef213a5baaeb363bd70d",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "policy": "link",
+      "split": "dev",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "id",
+      "id": "q3_example_full",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "policy": "link",
+      "split": "dev",
+      "sql_sha256": "bb8720bb5211149295505ce54a58619b16c7e1d6fb24934f3da50a7d967591d4",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 2,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "all",
+          "path": [],
+          "planned_screens": 1,
+          "replays": 0,
+          "rounds": 1,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        },
+        "blocks": {
+          "block_sizes": [
+            135,
+            7,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 72,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "blocks",
+          "path": [],
+          "planned_screens": 71,
+          "replays": 0,
+          "rounds": 71,
+          "status": "certified",
+          "steps": 0,
+          "witness": null
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 9,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "code",
+          "path": [],
+          "planned_screens": 8,
+          "replays": 0,
+          "rounds": 8,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        }
+      },
+      "id": "q3_english_full",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "a6efea97783eeb4d0914c57366c17786c35465d0df98f5e2f9c0e4d520c1aad5",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 11,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "all",
+          "path": [
+            {
+              "keep": "left",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "right",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "right",
+              "left": 6,
+              "right": 7
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 4
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 1,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 8,
+          "witness": {
+            "citations": 10,
+            "groups": [
+              {
+                "actual_after": "82/45",
+                "actual_before": "77/45",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "23/24",
+                "expected_before": "11/12",
+                "expected_delta": "1/24",
+                "expected_present": true,
+                "institution_id": "I19820366"
+              },
+              {
+                "actual_after": "26/9",
+                "actual_before": "25/9",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "31/24",
+                "expected_before": "5/4",
+                "expected_delta": "1/24",
+                "expected_present": true,
+                "institution_id": "I3923682"
+              },
+              {
+                "actual_after": "11/3",
+                "actual_before": "10/3",
+                "actual_delta": "1/3",
+                "actual_present": true,
+                "expected_after": "11/2",
+                "expected_before": "5",
+                "expected_delta": "1/2",
+                "expected_present": true,
+                "institution_id": "I4210088000"
+              },
+              {
+                "actual_after": "11/9",
+                "actual_before": "10/9",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "11/24",
+                "expected_before": "5/12",
+                "expected_delta": "1/24",
+                "expected_present": true,
+                "institution_id": "I4210149211"
+              },
+              {
+                "actual_after": "11/9",
+                "actual_before": "10/9",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "11/24",
+                "expected_before": "5/12",
+                "expected_delta": "1/24",
+                "expected_present": true,
+                "institution_id": "I4210161830"
+              },
+              {
+                "actual_after": "11/9",
+                "actual_before": "10/9",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "11/6",
+                "expected_before": "5/3",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I55547365"
+              },
+              {
+                "actual_after": "185557/990",
+                "actual_before": "185447/990",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "378167/1980",
+                "expected_before": "377837/1980",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "__UNKNOWN__"
+              }
+            ],
+            "work_id": "W4392263700"
+          }
+        },
+        "blocks": {
+          "block_sizes": [
+            135,
+            7,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 11,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "blocks",
+          "path": [
+            {
+              "keep": "left",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "right",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "right",
+              "left": 6,
+              "right": 7
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 4
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 71,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 8,
+          "witness": {
+            "citations": 10,
+            "groups": [
+              {
+                "actual_after": "82/45",
+                "actual_before": "77/45",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "23/24",
+                "expected_before": "11/12",
+                "expected_delta": "1/24",
+                "expected_present": true,
+                "institution_id": "I19820366"
+              },
+              {
+                "actual_after": "26/9",
+                "actual_before": "25/9",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "31/24",
+                "expected_before": "5/4",
+                "expected_delta": "1/24",
+                "expected_present": true,
+                "institution_id": "I3923682"
+              },
+              {
+                "actual_after": "11/3",
+                "actual_before": "10/3",
+                "actual_delta": "1/3",
+                "actual_present": true,
+                "expected_after": "11/2",
+                "expected_before": "5",
+                "expected_delta": "1/2",
+                "expected_present": true,
+                "institution_id": "I4210088000"
+              },
+              {
+                "actual_after": "11/9",
+                "actual_before": "10/9",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "11/24",
+                "expected_before": "5/12",
+                "expected_delta": "1/24",
+                "expected_present": true,
+                "institution_id": "I4210149211"
+              },
+              {
+                "actual_after": "11/9",
+                "actual_before": "10/9",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "11/24",
+                "expected_before": "5/12",
+                "expected_delta": "1/24",
+                "expected_present": true,
+                "institution_id": "I4210161830"
+              },
+              {
+                "actual_after": "11/9",
+                "actual_before": "10/9",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "11/6",
+                "expected_before": "5/3",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I55547365"
+              },
+              {
+                "actual_after": "185557/990",
+                "actual_before": "185447/990",
+                "actual_delta": "1/9",
+                "actual_present": true,
+                "expected_after": "378167/1980",
+                "expected_before": "377837/1980",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "__UNKNOWN__"
+              }
+            ],
+            "work_id": "W4392263700"
+          }
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 10,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "code/0",
+            "n": 100
+          },
+          "method": "code",
+          "path": [
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "right",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 7
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 8,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 7,
+          "witness": {
+            "citations": 40,
+            "groups": [
+              {
+                "actual_after": "164/5",
+                "actual_before": "32",
+                "actual_delta": "4/5",
+                "actual_present": true,
+                "expected_after": "287/8",
+                "expected_before": "35",
+                "expected_delta": "7/8",
+                "expected_present": true,
+                "institution_id": "I113940042"
+              },
+              {
+                "actual_after": "41/5",
+                "actual_before": "8",
+                "actual_delta": "1/5",
+                "actual_present": true,
+                "expected_after": "41/8",
+                "expected_before": "5",
+                "expected_delta": "1/8",
+                "expected_present": true,
+                "institution_id": "I12832649"
+              }
+            ],
+            "work_id": "W4392904763"
+          }
+        }
+      },
+      "id": "q3_english_author",
+      "policy": "author",
+      "split": "dev",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "policy": "full",
+      "split": "holdout-cs",
+      "sql_sha256": "83942c4c1f91abab4815f647f2c8434f05520d263dcf29ef98527d011ea62623",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "sql_sha256": "9041bad69e88756716876f9a91d2e23dd06ee398056255a7c6af22eecfecc456",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "policy": "author",
+      "split": "holdout-cs",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "policy": "link",
+      "split": "holdout-cs",
+      "sql_sha256": "a20368033f7fa814529bce4b5c570313857119c7fb2007b1ae57620b52698f90",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "policy": "author",
+      "split": "holdout-cs",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "policy": "link",
+      "split": "holdout-cs",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "policy": "full",
+      "split": "holdout-cs",
+      "sql_sha256": "02c912094d37b76ff9a233f29299d932ba0c04465b98d3e3987c1b81e356ac37",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "policy": "author",
+      "split": "holdout-cs",
+      "sql_sha256": "5deedd8d0a4d5492bffc1586d92c097a6e1a9612735cef213a5baaeb363bd70d",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "policy": "link",
+      "split": "holdout-cs",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "id",
+      "id": "q3_example_full",
+      "policy": "full",
+      "split": "holdout-cs",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "policy": "link",
+      "split": "holdout-cs",
+      "sql_sha256": "bb8720bb5211149295505ce54a58619b16c7e1d6fb24934f3da50a7d967591d4",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 2,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "all",
+          "path": [],
+          "planned_screens": 1,
+          "replays": 0,
+          "rounds": 1,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        },
+        "blocks": {
+          "block_sizes": [
+            126,
+            8,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 79,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "blocks",
+          "path": [],
+          "planned_screens": 78,
+          "replays": 0,
+          "rounds": 78,
+          "status": "certified",
+          "steps": 0,
+          "witness": null
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 9,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "code",
+          "path": [],
+          "planned_screens": 8,
+          "replays": 0,
+          "rounds": 8,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        }
+      },
+      "id": "q3_english_full",
+      "policy": "full",
+      "split": "holdout-cs",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "policy": "equal",
+      "split": "holdout-cs",
+      "sql_sha256": "a6efea97783eeb4d0914c57366c17786c35465d0df98f5e2f9c0e4d520c1aad5",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 10,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "all",
+          "path": [
+            {
+              "keep": "left",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "right",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 2
+            }
+          ],
+          "planned_screens": 1,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 7,
+          "witness": {
+            "citations": 8,
+            "groups": [
+              {
+                "actual_after": "9/4",
+                "actual_before": "2",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "3",
+                "expected_before": "8/3",
+                "expected_delta": "1/3",
+                "expected_present": true,
+                "institution_id": "I4210108369"
+              },
+              {
+                "actual_after": "9/4",
+                "actual_before": "2",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "3/2",
+                "expected_before": "4/3",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I63739035"
+              }
+            ],
+            "work_id": "W4406502506"
+          }
+        },
+        "blocks": {
+          "block_sizes": [
+            126,
+            8,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 10,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "blocks",
+          "path": [
+            {
+              "keep": "left",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "right",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 2
+            }
+          ],
+          "planned_screens": 78,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 7,
+          "witness": {
+            "citations": 8,
+            "groups": [
+              {
+                "actual_after": "9/4",
+                "actual_before": "2",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "3",
+                "expected_before": "8/3",
+                "expected_delta": "1/3",
+                "expected_present": true,
+                "institution_id": "I4210108369"
+              },
+              {
+                "actual_after": "9/4",
+                "actual_before": "2",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "3/2",
+                "expected_before": "4/3",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I63739035"
+              }
+            ],
+            "work_id": "W4406502506"
+          }
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 10,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "code/0",
+            "n": 100
+          },
+          "method": "code",
+          "path": [
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "right",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 8,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 7,
+          "witness": {
+            "citations": 8,
+            "groups": [
+              {
+                "actual_after": "27/7",
+                "actual_before": "24/7",
+                "actual_delta": "3/7",
+                "actual_present": true,
+                "expected_after": "15/4",
+                "expected_before": "10/3",
+                "expected_delta": "5/12",
+                "expected_present": true,
+                "institution_id": "I197869895"
+              },
+              {
+                "actual_after": "36/7",
+                "actual_before": "32/7",
+                "actual_delta": "4/7",
+                "actual_present": true,
+                "expected_after": "21/4",
+                "expected_before": "14/3",
+                "expected_delta": "7/12",
+                "expected_present": true,
+                "institution_id": "I4210106614"
+              }
+            ],
+            "work_id": "W4406937308"
+          }
+        }
+      },
+      "id": "q3_english_author",
+      "policy": "author",
+      "split": "holdout-cs",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "policy": "full",
+      "split": "holdout-econ",
+      "sql_sha256": "83942c4c1f91abab4815f647f2c8434f05520d263dcf29ef98527d011ea62623",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "sql_sha256": "9041bad69e88756716876f9a91d2e23dd06ee398056255a7c6af22eecfecc456",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "policy": "author",
+      "split": "holdout-econ",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "policy": "link",
+      "split": "holdout-econ",
+      "sql_sha256": "a20368033f7fa814529bce4b5c570313857119c7fb2007b1ae57620b52698f90",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "policy": "author",
+      "split": "holdout-econ",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "policy": "link",
+      "split": "holdout-econ",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "policy": "full",
+      "split": "holdout-econ",
+      "sql_sha256": "02c912094d37b76ff9a233f29299d932ba0c04465b98d3e3987c1b81e356ac37",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "policy": "author",
+      "split": "holdout-econ",
+      "sql_sha256": "5deedd8d0a4d5492bffc1586d92c097a6e1a9612735cef213a5baaeb363bd70d",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "policy": "link",
+      "split": "holdout-econ",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "id",
+      "id": "q3_example_full",
+      "policy": "full",
+      "split": "holdout-econ",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "policy": "link",
+      "split": "holdout-econ",
+      "sql_sha256": "bb8720bb5211149295505ce54a58619b16c7e1d6fb24934f3da50a7d967591d4",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 2,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "all",
+          "path": [],
+          "planned_screens": 1,
+          "replays": 0,
+          "rounds": 1,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        },
+        "blocks": {
+          "block_sizes": [
+            120,
+            14,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 80,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "blocks",
+          "path": [],
+          "planned_screens": 79,
+          "replays": 0,
+          "rounds": 79,
+          "status": "certified",
+          "steps": 0,
+          "witness": null
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 9,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "code",
+          "path": [],
+          "planned_screens": 8,
+          "replays": 0,
+          "rounds": 8,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        }
+      },
+      "id": "q3_english_full",
+      "policy": "full",
+      "split": "holdout-econ",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "policy": "equal",
+      "split": "holdout-econ",
+      "sql_sha256": "a6efea97783eeb4d0914c57366c17786c35465d0df98f5e2f9c0e4d520c1aad5",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 10,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "all",
+          "path": [
+            {
+              "keep": "left",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 2
+            }
+          ],
+          "planned_screens": 1,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 7,
+          "witness": {
+            "citations": 43,
+            "groups": [
+              {
+                "actual_after": "55",
+                "actual_before": "219/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "154/3",
+                "expected_before": "307/6",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I40120149"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "22/3",
+                "expected_before": "43/6",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I4210140326"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "44/3",
+                "expected_before": "43/3",
+                "expected_delta": "1/3",
+                "expected_present": true,
+                "institution_id": "I44713367"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "44/3",
+                "expected_before": "43/3",
+                "expected_delta": "1/3",
+                "expected_present": true,
+                "institution_id": "I46860202"
+              }
+            ],
+            "work_id": "W2921906707"
+          }
+        },
+        "blocks": {
+          "block_sizes": [
+            120,
+            14,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 10,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "blocks",
+          "path": [
+            {
+              "keep": "left",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 2
+            }
+          ],
+          "planned_screens": 79,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 7,
+          "witness": {
+            "citations": 43,
+            "groups": [
+              {
+                "actual_after": "55",
+                "actual_before": "219/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "154/3",
+                "expected_before": "307/6",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I40120149"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "22/3",
+                "expected_before": "43/6",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I4210140326"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "44/3",
+                "expected_before": "43/3",
+                "expected_delta": "1/3",
+                "expected_present": true,
+                "institution_id": "I44713367"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "44/3",
+                "expected_before": "43/3",
+                "expected_delta": "1/3",
+                "expected_present": true,
+                "institution_id": "I46860202"
+              }
+            ],
+            "work_id": "W2921906707"
+          }
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 9,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "code/0",
+            "n": 100
+          },
+          "method": "code",
+          "path": [
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 2
+            }
+          ],
+          "planned_screens": 8,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 6,
+          "witness": {
+            "citations": 43,
+            "groups": [
+              {
+                "actual_after": "55",
+                "actual_before": "219/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "154/3",
+                "expected_before": "307/6",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I40120149"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "22/3",
+                "expected_before": "43/6",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I4210140326"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "44/3",
+                "expected_before": "43/3",
+                "expected_delta": "1/3",
+                "expected_present": true,
+                "institution_id": "I44713367"
+              },
+              {
+                "actual_after": "11",
+                "actual_before": "43/4",
+                "actual_delta": "1/4",
+                "actual_present": true,
+                "expected_after": "44/3",
+                "expected_before": "43/3",
+                "expected_delta": "1/3",
+                "expected_present": true,
+                "institution_id": "I46860202"
+              }
+            ],
+            "work_id": "W2921906707"
+          }
+        }
+      },
+      "id": "q3_english_author",
+      "policy": "author",
+      "split": "holdout-econ",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "policy": "full",
+      "split": "holdout-eng",
+      "sql_sha256": "83942c4c1f91abab4815f647f2c8434f05520d263dcf29ef98527d011ea62623",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "sql_sha256": "9041bad69e88756716876f9a91d2e23dd06ee398056255a7c6af22eecfecc456",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "policy": "author",
+      "split": "holdout-eng",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "policy": "link",
+      "split": "holdout-eng",
+      "sql_sha256": "a20368033f7fa814529bce4b5c570313857119c7fb2007b1ae57620b52698f90",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "policy": "author",
+      "split": "holdout-eng",
+      "sql_sha256": "ab87934b3b9b4aecc5fcaa2c283665ef5e68074fe37045359be965703ebcf830",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "policy": "link",
+      "split": "holdout-eng",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "policy": "full",
+      "split": "holdout-eng",
+      "sql_sha256": "02c912094d37b76ff9a233f29299d932ba0c04465b98d3e3987c1b81e356ac37",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "policy": "author",
+      "split": "holdout-eng",
+      "sql_sha256": "5deedd8d0a4d5492bffc1586d92c097a6e1a9612735cef213a5baaeb363bd70d",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "policy": "link",
+      "split": "holdout-eng",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "id",
+      "id": "q3_example_full",
+      "policy": "full",
+      "split": "holdout-eng",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "policy": "link",
+      "split": "holdout-eng",
+      "sql_sha256": "bb8720bb5211149295505ce54a58619b16c7e1d6fb24934f3da50a7d967591d4",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 2,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "all",
+          "path": [],
+          "planned_screens": 1,
+          "replays": 0,
+          "rounds": 1,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        },
+        "blocks": {
+          "block_sizes": [
+            129,
+            15,
+            7,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 68,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "blocks",
+          "path": [],
+          "planned_screens": 67,
+          "replays": 0,
+          "rounds": 67,
+          "status": "certified",
+          "steps": 0,
+          "witness": null
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 9,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "code",
+          "path": [],
+          "planned_screens": 8,
+          "replays": 0,
+          "rounds": 8,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        }
+      },
+      "id": "q3_english_full",
+      "policy": "full",
+      "split": "holdout-eng",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass"
+    },
+    {
+      "by_method": {},
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "policy": "equal",
+      "split": "holdout-eng",
+      "sql_sha256": "a6efea97783eeb4d0914c57366c17786c35465d0df98f5e2f9c0e4d520c1aad5",
+      "status": "unsupported"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 11,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "all",
+          "path": [
+            {
+              "keep": "left",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 1,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 8,
+          "witness": {
+            "citations": 6,
+            "groups": [
+              {
+                "actual_after": "7/5",
+                "actual_before": "6/5",
+                "actual_delta": "1/5",
+                "actual_present": true,
+                "expected_after": "7/6",
+                "expected_before": "1",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I4403928416"
+              },
+              {
+                "actual_after": "7/5",
+                "actual_before": "6/5",
+                "actual_delta": "1/5",
+                "actual_present": true,
+                "expected_after": "7/6",
+                "expected_before": "1",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I4610292"
+              },
+              {
+                "actual_after": "21/5",
+                "actual_before": "18/5",
+                "actual_delta": "3/5",
+                "actual_present": true,
+                "expected_after": "14/3",
+                "expected_before": "4",
+                "expected_delta": "2/3",
+                "expected_present": true,
+                "institution_id": "I99065089"
+              }
+            ],
+            "work_id": "W3167667302"
+          }
+        },
+        "blocks": {
+          "block_sizes": [
+            129,
+            15,
+            7,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 11,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "blocks",
+          "path": [
+            {
+              "keep": "left",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 67,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 8,
+          "witness": {
+            "citations": 6,
+            "groups": [
+              {
+                "actual_after": "7/5",
+                "actual_before": "6/5",
+                "actual_delta": "1/5",
+                "actual_present": true,
+                "expected_after": "7/6",
+                "expected_before": "1",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I4403928416"
+              },
+              {
+                "actual_after": "7/5",
+                "actual_before": "6/5",
+                "actual_delta": "1/5",
+                "actual_present": true,
+                "expected_after": "7/6",
+                "expected_before": "1",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I4610292"
+              },
+              {
+                "actual_after": "21/5",
+                "actual_before": "18/5",
+                "actual_delta": "3/5",
+                "actual_present": true,
+                "expected_after": "14/3",
+                "expected_before": "4",
+                "expected_delta": "2/3",
+                "expected_present": true,
+                "institution_id": "I99065089"
+              }
+            ],
+            "work_id": "W3167667302"
+          }
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 9,
+          "current_agreement": false,
+          "first_difference": {
+            "mask": "code/0",
+            "n": 100
+          },
+          "method": "code",
+          "path": [
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "right",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 2
+            }
+          ],
+          "planned_screens": 8,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 6,
+          "witness": {
+            "citations": 15,
+            "groups": [
+              {
+                "actual_after": "48/7",
+                "actual_before": "45/7",
+                "actual_delta": "3/7",
+                "actual_present": true,
+                "expected_after": "20/3",
+                "expected_before": "25/4",
+                "expected_delta": "5/12",
+                "expected_present": true,
+                "institution_id": "I204778367"
+              },
+              {
+                "actual_after": "16/7",
+                "actual_before": "15/7",
+                "actual_delta": "1/7",
+                "actual_present": true,
+                "expected_after": "8/3",
+                "expected_before": "5/2",
+                "expected_delta": "1/6",
+                "expected_present": true,
+                "institution_id": "I4210127905"
+              },
+              {
+                "actual_after": "48/7",
+                "actual_before": "45/7",
+                "actual_delta": "3/7",
+                "actual_present": true,
+                "expected_after": "20/3",
+                "expected_before": "25/4",
+                "expected_delta": "5/12",
+                "expected_present": true,
+                "institution_id": "I4387930256"
+              }
+            ],
+            "work_id": "W4206582962"
+          }
+        }
+      },
+      "id": "q3_english_author",
+      "policy": "author",
+      "split": "holdout-eng",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail"
+    }
+  ],
+  "schema": "sharecheck.deterministic_comparison.v1",
+  "snapshots": [
+    {
+      "field_id": "17",
+      "id": "dev",
+      "n_byline": 719,
+      "n_empty": 2,
+      "n_missing": 58,
+      "n_multi": 29,
+      "n_organizations": 65,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "9d84076f701a0faf27b9d5fabc9f4b74ce8b028dcb6fb61f21092c582dce0905",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2024%2Ctype%3Aarticle%2Ctopics.field.id%3A17&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=127&per_page=200",
+      "year": 2024
+    },
+    {
+      "field_id": "17",
+      "id": "holdout-cs",
+      "n_byline": 667,
+      "n_empty": 0,
+      "n_missing": 65,
+      "n_multi": 25,
+      "n_organizations": 66,
+      "n_works": 200,
+      "n_zero": 85,
+      "sha256": "a160ac9734bebeeb92447e00f7b8318f23d072fe3fd4ca473007ef426c9092c6",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2025%2Ctype%3Aarticle%2Ctopics.field.id%3A17&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8131&per_page=200",
+      "year": 2025
+    },
+    {
+      "field_id": "20",
+      "id": "holdout-econ",
+      "n_byline": 488,
+      "n_empty": 1,
+      "n_missing": 67,
+      "n_multi": 27,
+      "n_organizations": 61,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "e1c94e06c17d37c3296352aa4c14003a487b7b862d6520b399f985b7842fe013",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2023%2Ctype%3Aarticle%2Ctopics.field.id%3A20&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8132&per_page=200",
+      "year": 2023
+    },
+    {
+      "field_id": "22",
+      "id": "holdout-eng",
+      "n_byline": 867,
+      "n_empty": 2,
+      "n_missing": 50,
+      "n_multi": 51,
+      "n_organizations": 88,
+      "n_works": 200,
+      "n_zero": 34,
+      "sha256": "c5b654684d0f953d20011d04db42a9086964456f26cd6e11aa33814f4467a73d",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2022%2Ctype%3Aarticle%2Ctopics.field.id%3A22&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8133&per_page=200",
+      "year": 2022
+    }
+  ],
+  "source": "external",
+  "summary": [
+    {
+      "basis_calls": 201,
+      "by_method": {
+        "all": {
+          "calls": 13,
+          "fail_calls": 11,
+          "false_positive": 0,
+          "max_screens": 1,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 2,
+          "replays": 1,
+          "rounds": 2,
+          "steps": 8
+        },
+        "blocks": {
+          "calls": 83,
+          "fail_calls": 11,
+          "false_positive": 0,
+          "max_screens": 71,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 72,
+          "replays": 1,
+          "rounds": 72,
+          "steps": 8
+        },
+        "code": {
+          "calls": 19,
+          "fail_calls": 10,
+          "false_positive": 0,
+          "max_screens": 8,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 9,
+          "replays": 1,
+          "rounds": 9,
+          "steps": 7
+        }
+      },
+      "fail": 1,
+      "max_support": 60,
+      "n": 16,
+      "pass": 1,
+      "split": "dev",
+      "unsupported": 14
+    },
+    {
+      "basis_calls": 201,
+      "by_method": {
+        "all": {
+          "calls": 12,
+          "fail_calls": 10,
+          "false_positive": 0,
+          "max_screens": 1,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 2,
+          "replays": 1,
+          "rounds": 2,
+          "steps": 7
+        },
+        "blocks": {
+          "calls": 89,
+          "fail_calls": 10,
+          "false_positive": 0,
+          "max_screens": 78,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 79,
+          "replays": 1,
+          "rounds": 79,
+          "steps": 7
+        },
+        "code": {
+          "calls": 19,
+          "fail_calls": 10,
+          "false_positive": 0,
+          "max_screens": 8,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 9,
+          "replays": 1,
+          "rounds": 9,
+          "steps": 7
+        }
+      },
+      "fail": 1,
+      "max_support": 65,
+      "n": 16,
+      "pass": 1,
+      "split": "holdout-cs",
+      "unsupported": 14
+    },
+    {
+      "basis_calls": 201,
+      "by_method": {
+        "all": {
+          "calls": 12,
+          "fail_calls": 10,
+          "false_positive": 0,
+          "max_screens": 1,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 2,
+          "replays": 1,
+          "rounds": 2,
+          "steps": 7
+        },
+        "blocks": {
+          "calls": 90,
+          "fail_calls": 10,
+          "false_positive": 0,
+          "max_screens": 79,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 80,
+          "replays": 1,
+          "rounds": 80,
+          "steps": 7
+        },
+        "code": {
+          "calls": 18,
+          "fail_calls": 9,
+          "false_positive": 0,
+          "max_screens": 8,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 9,
+          "replays": 1,
+          "rounds": 9,
+          "steps": 6
+        }
+      },
+      "fail": 1,
+      "max_support": 68,
+      "n": 16,
+      "pass": 1,
+      "split": "holdout-econ",
+      "unsupported": 14
+    },
+    {
+      "basis_calls": 201,
+      "by_method": {
+        "all": {
+          "calls": 13,
+          "fail_calls": 11,
+          "false_positive": 0,
+          "max_screens": 1,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 2,
+          "replays": 1,
+          "rounds": 2,
+          "steps": 8
+        },
+        "blocks": {
+          "calls": 79,
+          "fail_calls": 11,
+          "false_positive": 0,
+          "max_screens": 67,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 68,
+          "replays": 1,
+          "rounds": 68,
+          "steps": 8
+        },
+        "code": {
+          "calls": 18,
+          "fail_calls": 9,
+          "false_positive": 0,
+          "max_screens": 8,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 9,
+          "replays": 1,
+          "rounds": 9,
+          "steps": 6
+        }
+      },
+      "fail": 1,
+      "max_support": 52,
+      "n": 16,
+      "pass": 1,
+      "split": "holdout-eng",
+      "unsupported": 14
+    }
+  ]
+}

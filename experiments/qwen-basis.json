@@ -1,0 +1,56 @@
+{
+  "interventions": 1600,
+  "rows": [
+    {
+      "id": "q3_english_full",
+      "interventions": 200,
+      "split": "dev",
+      "wrong": 0
+    },
+    {
+      "id": "q3_english_author",
+      "interventions": 200,
+      "split": "dev",
+      "wrong": 26
+    },
+    {
+      "id": "q3_english_full",
+      "interventions": 200,
+      "split": "holdout-cs",
+      "wrong": 0
+    },
+    {
+      "id": "q3_english_author",
+      "interventions": 200,
+      "split": "holdout-cs",
+      "wrong": 22
+    },
+    {
+      "id": "q3_english_full",
+      "interventions": 200,
+      "split": "holdout-econ",
+      "wrong": 0
+    },
+    {
+      "id": "q3_english_author",
+      "interventions": 200,
+      "split": "holdout-econ",
+      "wrong": 21
+    },
+    {
+      "id": "q3_english_full",
+      "interventions": 200,
+      "split": "holdout-eng",
+      "wrong": 0
+    },
+    {
+      "id": "q3_english_author",
+      "interventions": 200,
+      "split": "holdout-eng",
+      "wrong": 42
+    }
+  ],
+  "schema": "sharecheck.basis.v1",
+  "source": "external",
+  "unsupported": 56
+}

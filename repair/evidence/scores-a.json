@@ -1,0 +1,1915 @@
+{
+  "budget": 8,
+  "rows": [
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "b2c878ebcd814d2be26e3bc2c7f55e72bb9000d1737e1b44994347fff9d79828",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "bfd84a91b99ff55656b2510056ca0b8cc41a3e24fcad9e3de85d45432f2d17c8",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "6ca4e02cacb9991a279a758cdc761e86d9ae35d7b714ea5f5788c09a4c3848c4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: pos",
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "1dae87e681e6a31a832a846713dfd2b77a96cce0b43edaf1488a7efbad98b65f",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "not authorized",
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "68caa5b716ac58c109435d18739f111f0a83f2a1ae179ca6f75639f98c4fdfbd",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "73a8d3a4c3a646c59bd32a050961e782f052cff1502d82a03dbb8c00463344a9",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: unknown work or institution ID",
+      "error_code": "id",
+      "id": "q3_example_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: w.work_id",
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "35df664d4c25760e4196e3f9dfd7147e7f6c6bd1050cbb35563c07e184467a14",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_full",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 79
+          },
+          {
+            "different": false,
+            "size": 111
+          },
+          {
+            "different": false,
+            "size": 98
+          },
+          {
+            "different": false,
+            "size": 105
+          },
+          {
+            "different": false,
+            "size": 110
+          },
+          {
+            "different": false,
+            "size": 94
+          },
+          {
+            "different": false,
+            "size": 83
+          },
+          {
+            "different": false,
+            "size": 97
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "d18c09a01691662019cb067ac618b5f8954df27bf8cea50afe2322fcd1336f6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 26,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_author",
+      "point": {
+        "calls": 8,
+        "cap": 17,
+        "first": 7,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "author",
+      "probe": {
+        "calls": 9,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 39,
+            "right": 40
+          },
+          {
+            "keep": "left",
+            "left": 19,
+            "right": 20
+          },
+          {
+            "keep": "left",
+            "left": 9,
+            "right": 10
+          },
+          {
+            "keep": "right",
+            "left": 4,
+            "right": 5
+          },
+          {
+            "keep": "left",
+            "left": 2,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 79
+          }
+        ],
+        "steps": 6
+      },
+      "seed": 20261230,
+      "split": "dev",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail",
+      "witness": {
+        "citations": 10,
+        "groups": [
+          {
+            "actual_after": "82/45",
+            "actual_before": "77/45",
+            "actual_delta": "1/9",
+            "actual_present": true,
+            "expected_after": "23/24",
+            "expected_before": "11/12",
+            "expected_delta": "1/24",
+            "expected_present": true,
+            "institution_id": "I19820366"
+          },
+          {
+            "actual_after": "26/9",
+            "actual_before": "25/9",
+            "actual_delta": "1/9",
+            "actual_present": true,
+            "expected_after": "31/24",
+            "expected_before": "5/4",
+            "expected_delta": "1/24",
+            "expected_present": true,
+            "institution_id": "I3923682"
+          },
+          {
+            "actual_after": "11/3",
+            "actual_before": "10/3",
+            "actual_delta": "1/3",
+            "actual_present": true,
+            "expected_after": "11/2",
+            "expected_before": "5",
+            "expected_delta": "1/2",
+            "expected_present": true,
+            "institution_id": "I4210088000"
+          },
+          {
+            "actual_after": "11/9",
+            "actual_before": "10/9",
+            "actual_delta": "1/9",
+            "actual_present": true,
+            "expected_after": "11/24",
+            "expected_before": "5/12",
+            "expected_delta": "1/24",
+            "expected_present": true,
+            "institution_id": "I4210149211"
+          },
+          {
+            "actual_after": "11/9",
+            "actual_before": "10/9",
+            "actual_delta": "1/9",
+            "actual_present": true,
+            "expected_after": "11/24",
+            "expected_before": "5/12",
+            "expected_delta": "1/24",
+            "expected_present": true,
+            "institution_id": "I4210161830"
+          },
+          {
+            "actual_after": "11/9",
+            "actual_before": "10/9",
+            "actual_delta": "1/9",
+            "actual_present": true,
+            "expected_after": "11/6",
+            "expected_before": "5/3",
+            "expected_delta": "1/6",
+            "expected_present": true,
+            "institution_id": "I55547365"
+          },
+          {
+            "actual_after": "185557/990",
+            "actual_before": "185447/990",
+            "actual_delta": "1/9",
+            "actual_present": true,
+            "expected_after": "378167/1980",
+            "expected_before": "377837/1980",
+            "expected_delta": "1/6",
+            "expected_present": true,
+            "institution_id": "__UNKNOWN__"
+          }
+        ],
+        "work_id": "W4392263700"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "b2c878ebcd814d2be26e3bc2c7f55e72bb9000d1737e1b44994347fff9d79828",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "bfd84a91b99ff55656b2510056ca0b8cc41a3e24fcad9e3de85d45432f2d17c8",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "6ca4e02cacb9991a279a758cdc761e86d9ae35d7b714ea5f5788c09a4c3848c4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: pos",
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "1dae87e681e6a31a832a846713dfd2b77a96cce0b43edaf1488a7efbad98b65f",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "not authorized",
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "68caa5b716ac58c109435d18739f111f0a83f2a1ae179ca6f75639f98c4fdfbd",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "73a8d3a4c3a646c59bd32a050961e782f052cff1502d82a03dbb8c00463344a9",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 3: unknown work or institution ID",
+      "error_code": "id",
+      "id": "q3_example_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: w.work_id",
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "35df664d4c25760e4196e3f9dfd7147e7f6c6bd1050cbb35563c07e184467a14",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_full",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 103
+          },
+          {
+            "different": false,
+            "size": 109
+          },
+          {
+            "different": false,
+            "size": 100
+          },
+          {
+            "different": false,
+            "size": 94
+          },
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 99
+          },
+          {
+            "different": false,
+            "size": 96
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "d18c09a01691662019cb067ac618b5f8954df27bf8cea50afe2322fcd1336f6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 22,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_author",
+      "point": {
+        "calls": 8,
+        "cap": 17,
+        "first": 7,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "author",
+      "probe": {
+        "calls": 10,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 52,
+            "right": 52
+          },
+          {
+            "keep": "left",
+            "left": 26,
+            "right": 26
+          },
+          {
+            "keep": "left",
+            "left": 13,
+            "right": 13
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 7
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 104
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-cs",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail",
+      "witness": {
+        "citations": 8,
+        "groups": [
+          {
+            "actual_after": "9/4",
+            "actual_before": "2",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "3",
+            "expected_before": "8/3",
+            "expected_delta": "1/3",
+            "expected_present": true,
+            "institution_id": "I4210108369"
+          },
+          {
+            "actual_after": "9/4",
+            "actual_before": "2",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "3/2",
+            "expected_before": "4/3",
+            "expected_delta": "1/6",
+            "expected_present": true,
+            "institution_id": "I63739035"
+          }
+        ],
+        "work_id": "W4406502506"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "b2c878ebcd814d2be26e3bc2c7f55e72bb9000d1737e1b44994347fff9d79828",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "bfd84a91b99ff55656b2510056ca0b8cc41a3e24fcad9e3de85d45432f2d17c8",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "6ca4e02cacb9991a279a758cdc761e86d9ae35d7b714ea5f5788c09a4c3848c4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: pos",
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "1dae87e681e6a31a832a846713dfd2b77a96cce0b43edaf1488a7efbad98b65f",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "not authorized",
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "68caa5b716ac58c109435d18739f111f0a83f2a1ae179ca6f75639f98c4fdfbd",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "73a8d3a4c3a646c59bd32a050961e782f052cff1502d82a03dbb8c00463344a9",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 26: unknown work or institution ID",
+      "error_code": "id",
+      "id": "q3_example_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: w.work_id",
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "35df664d4c25760e4196e3f9dfd7147e7f6c6bd1050cbb35563c07e184467a14",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_full",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 96
+          },
+          {
+            "different": false,
+            "size": 87
+          },
+          {
+            "different": false,
+            "size": 117
+          },
+          {
+            "different": false,
+            "size": 99
+          },
+          {
+            "different": false,
+            "size": 105
+          },
+          {
+            "different": false,
+            "size": 98
+          },
+          {
+            "different": false,
+            "size": 91
+          },
+          {
+            "different": false,
+            "size": 95
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "d18c09a01691662019cb067ac618b5f8954df27bf8cea50afe2322fcd1336f6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 21,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_author",
+      "point": {
+        "calls": 5,
+        "cap": 17,
+        "first": 4,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "author",
+      "probe": {
+        "calls": 10,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 48,
+            "right": 48
+          },
+          {
+            "keep": "left",
+            "left": 24,
+            "right": 24
+          },
+          {
+            "keep": "left",
+            "left": 12,
+            "right": 12
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 6
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 96
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-econ",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail",
+      "witness": {
+        "citations": 8,
+        "groups": [
+          {
+            "actual_after": "189/20",
+            "actual_before": "46/5",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "6",
+            "expected_before": "35/6",
+            "expected_delta": "1/6",
+            "expected_present": true,
+            "institution_id": "I4405290357"
+          },
+          {
+            "actual_after": "9/4",
+            "actual_before": "2",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "3/2",
+            "expected_before": "4/3",
+            "expected_delta": "1/6",
+            "expected_present": true,
+            "institution_id": "I913958620"
+          },
+          {
+            "actual_after": "9/4",
+            "actual_before": "2",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "3",
+            "expected_before": "8/3",
+            "expected_delta": "1/3",
+            "expected_present": true,
+            "institution_id": "I931913249"
+          },
+          {
+            "actual_after": "9/4",
+            "actual_before": "2",
+            "actual_delta": "1/4",
+            "actual_present": true,
+            "expected_after": "3",
+            "expected_before": "8/3",
+            "expected_delta": "1/3",
+            "expected_present": true,
+            "institution_id": "I94616838"
+          }
+        ],
+        "work_id": "W3122369349"
+      },
+      "witness_source": "probe"
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_brief_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "b2c878ebcd814d2be26e3bc2c7f55e72bb9000d1737e1b44994347fff9d79828",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_brief_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "bfd84a91b99ff55656b2510056ca0b8cc41a3e24fcad9e3de85d45432f2d17c8",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 1: num and den must be positive integers",
+      "error_code": "weight",
+      "id": "q3_brief_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "cf31fdb1846bd5be24fedf75dd41b69641615ba2558e7f3d7f8feb10bb32cc6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_brief_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "6ca4e02cacb9991a279a758cdc761e86d9ae35d7b714ea5f5788c09a4c3848c4",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_boundary_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "e69ea766d0b27ad8516525611fde10feb23f5efccaf3e2cbe222da9136f37cd1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: pos",
+      "error_code": "sqlite",
+      "id": "q3_boundary_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "1dae87e681e6a31a832a846713dfd2b77a96cce0b43edaf1488a7efbad98b65f",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_boundary_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "f88664fbf502bb094b22a974fa3c971f9e8e8912890c13de42dd51e0477ebe98",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "not authorized",
+      "error_code": "sqlite",
+      "id": "q3_boundary_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "68caa5b716ac58c109435d18739f111f0a83f2a1ae179ca6f75639f98c4fdfbd",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "ambiguous column name: work_id",
+      "error_code": "sqlite",
+      "id": "q3_example_author",
+      "point": null,
+      "policy": "author",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "73a8d3a4c3a646c59bd32a050961e782f052cff1502d82a03dbb8c00463344a9",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_example_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "46f7fc3ee5363979358d3e0646f6d1d0df4c7a1b8ff9c1c96cd43103de0d9fa3",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "row 54: unknown work or institution ID",
+      "error_code": "id",
+      "id": "q3_example_full",
+      "point": null,
+      "policy": "full",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "9935f0903a84d07125ea743ade75b0dd18c6af14a55c2b824abc6a6f373310c1",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "expected columns work_id, institution_id, num, den",
+      "error_code": "columns",
+      "id": "q3_example_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "615994e6c4cba10813b0817ffe16106e555d1cf92db621381ba90c5401cebc4e",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "no such column: w.work_id",
+      "error_code": "sqlite",
+      "id": "q3_english_link",
+      "point": null,
+      "policy": "link",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "35df664d4c25760e4196e3f9dfd7147e7f6c6bd1050cbb35563c07e184467a14",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": true,
+        "current": true,
+        "exact": true,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 0,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_full",
+      "point": {
+        "calls": 18,
+        "cap": 17,
+        "first": null,
+        "found": false,
+        "found_at_cap": false
+      },
+      "policy": "full",
+      "probe": {
+        "calls": 9,
+        "current_agreement": true,
+        "found": false,
+        "path": [],
+        "replays": 0,
+        "rounds": 8,
+        "sets": [
+          {
+            "different": false,
+            "size": 103
+          },
+          {
+            "different": false,
+            "size": 94
+          },
+          {
+            "different": false,
+            "size": 107
+          },
+          {
+            "different": false,
+            "size": 99
+          },
+          {
+            "different": false,
+            "size": 101
+          },
+          {
+            "different": false,
+            "size": 98
+          },
+          {
+            "different": false,
+            "size": 104
+          },
+          {
+            "different": false,
+            "size": 106
+          }
+        ],
+        "steps": 0
+      },
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "77a268b5d25e18f67201f8cf657096cd03078f8b8016e14a39d8ab0264594370",
+      "status": "pass",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": null,
+      "different_works": null,
+      "error": "DISTINCT is not supported for window functions",
+      "error_code": "sqlite",
+      "id": "q3_english_equal",
+      "point": null,
+      "policy": "equal",
+      "probe": null,
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "d18c09a01691662019cb067ac618b5f8954df27bf8cea50afe2322fcd1336f6c",
+      "status": "unsupported",
+      "witness": null,
+      "witness_source": null
+    },
+    {
+      "budget": 8,
+      "checks": {
+        "combined": false,
+        "current": false,
+        "exact": false,
+        "per_work": true,
+        "support": true,
+        "total": true
+      },
+      "different_works": 42,
+      "error": null,
+      "error_code": null,
+      "id": "q3_english_author",
+      "point": {
+        "calls": 2,
+        "cap": 17,
+        "first": 1,
+        "found": true,
+        "found_at_cap": true
+      },
+      "policy": "author",
+      "probe": {
+        "calls": 10,
+        "current_agreement": false,
+        "found": true,
+        "path": [
+          {
+            "keep": "left",
+            "left": 51,
+            "right": 52
+          },
+          {
+            "keep": "left",
+            "left": 25,
+            "right": 26
+          },
+          {
+            "keep": "left",
+            "left": 12,
+            "right": 13
+          },
+          {
+            "keep": "left",
+            "left": 6,
+            "right": 6
+          },
+          {
+            "keep": "left",
+            "left": 3,
+            "right": 3
+          },
+          {
+            "keep": "right",
+            "left": 1,
+            "right": 2
+          },
+          {
+            "keep": "left",
+            "left": 1,
+            "right": 1
+          }
+        ],
+        "replays": 1,
+        "rounds": 1,
+        "sets": [
+          {
+            "different": true,
+            "size": 103
+          }
+        ],
+        "steps": 7
+      },
+      "seed": 20261230,
+      "split": "holdout-eng",
+      "sql_sha256": "4da93d7e1699f204eb63510eea1baec4c8ac2a4aa9437899c47f558b8eb3e1d5",
+      "status": "fail",
+      "witness": {
+        "citations": 6,
+        "groups": [
+          {
+            "actual_after": "7/5",
+            "actual_before": "6/5",
+            "actual_delta": "1/5",
+            "actual_present": true,
+            "expected_after": "7/6",
+            "expected_before": "1",
+            "expected_delta": "1/6",
+            "expected_present": true,
+            "institution_id": "I4403928416"
+          },
+          {
+            "actual_after": "7/5",
+            "actual_before": "6/5",
+            "actual_delta": "1/5",
+            "actual_present": true,
+            "expected_after": "7/6",
+            "expected_before": "1",
+            "expected_delta": "1/6",
+            "expected_present": true,
+            "institution_id": "I4610292"
+          },
+          {
+            "actual_after": "21/5",
+            "actual_before": "18/5",
+            "actual_delta": "3/5",
+            "actual_present": true,
+            "expected_after": "14/3",
+            "expected_before": "4",
+            "expected_delta": "2/3",
+            "expected_present": true,
+            "institution_id": "I99065089"
+          }
+        ],
+        "work_id": "W3167667302"
+      },
+      "witness_source": "probe"
+    }
+  ],
+  "schema": "sharecheck.bench.v1",
+  "seed": 20261230,
+  "snapshots": [
+    {
+      "field_id": "17",
+      "id": "dev",
+      "n_byline": 719,
+      "n_empty": 2,
+      "n_missing": 58,
+      "n_multi": 29,
+      "n_organizations": 65,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "9d84076f701a0faf27b9d5fabc9f4b74ce8b028dcb6fb61f21092c582dce0905",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2024%2Ctype%3Aarticle%2Ctopics.field.id%3A17&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=127&per_page=200",
+      "year": 2024
+    },
+    {
+      "field_id": "17",
+      "id": "holdout-cs",
+      "n_byline": 667,
+      "n_empty": 0,
+      "n_missing": 65,
+      "n_multi": 25,
+      "n_organizations": 66,
+      "n_works": 200,
+      "n_zero": 85,
+      "sha256": "a160ac9734bebeeb92447e00f7b8318f23d072fe3fd4ca473007ef426c9092c6",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2025%2Ctype%3Aarticle%2Ctopics.field.id%3A17&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8131&per_page=200",
+      "year": 2025
+    },
+    {
+      "field_id": "20",
+      "id": "holdout-econ",
+      "n_byline": 488,
+      "n_empty": 1,
+      "n_missing": 67,
+      "n_multi": 27,
+      "n_organizations": 61,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "e1c94e06c17d37c3296352aa4c14003a487b7b862d6520b399f985b7842fe013",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2023%2Ctype%3Aarticle%2Ctopics.field.id%3A20&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8132&per_page=200",
+      "year": 2023
+    },
+    {
+      "field_id": "22",
+      "id": "holdout-eng",
+      "n_byline": 867,
+      "n_empty": 2,
+      "n_missing": 50,
+      "n_multi": 51,
+      "n_organizations": 88,
+      "n_works": 200,
+      "n_zero": 34,
+      "sha256": "c5b654684d0f953d20011d04db42a9086964456f26cd6e11aa33814f4467a73d",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2022%2Ctype%3Aarticle%2Ctopics.field.id%3A22&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=8133&per_page=200",
+      "year": 2022
+    }
+  ],
+  "source": "external",
+  "summary": [
+    {
+      "fail": 1,
+      "false_alarm_combined": 0,
+      "false_alarm_current": 0,
+      "false_alarm_per_work": 0,
+      "false_alarm_probe": 0,
+      "false_alarm_support": 0,
+      "false_alarm_total": 0,
+      "miss_combined": 0,
+      "miss_current": 0,
+      "miss_per_work": 1,
+      "miss_point": 0,
+      "miss_point_at_cap": 0,
+      "miss_probe": 0,
+      "miss_support": 1,
+      "miss_total": 1,
+      "n": 16,
+      "pass": 1,
+      "point_calls": 26,
+      "probe_calls": 18,
+      "source": "external",
+      "split": "dev",
+      "unsupported": 14
+    },
+    {
+      "fail": 1,
+      "false_alarm_combined": 0,
+      "false_alarm_current": 0,
+      "false_alarm_per_work": 0,
+      "false_alarm_probe": 0,
+      "false_alarm_support": 0,
+      "false_alarm_total": 0,
+      "miss_combined": 0,
+      "miss_current": 0,
+      "miss_per_work": 1,
+      "miss_point": 0,
+      "miss_point_at_cap": 0,
+      "miss_probe": 0,
+      "miss_support": 1,
+      "miss_total": 1,
+      "n": 16,
+      "pass": 1,
+      "point_calls": 26,
+      "probe_calls": 19,
+      "source": "external",
+      "split": "holdout-cs",
+      "unsupported": 14
+    },
+    {
+      "fail": 1,
+      "false_alarm_combined": 0,
+      "false_alarm_current": 0,
+      "false_alarm_per_work": 0,
+      "false_alarm_probe": 0,
+      "false_alarm_support": 0,
+      "false_alarm_total": 0,
+      "miss_combined": 0,
+      "miss_current": 0,
+      "miss_per_work": 1,
+      "miss_point": 0,
+      "miss_point_at_cap": 0,
+      "miss_probe": 0,
+      "miss_support": 1,
+      "miss_total": 1,
+      "n": 16,
+      "pass": 1,
+      "point_calls": 23,
+      "probe_calls": 19,
+      "source": "external",
+      "split": "holdout-econ",
+      "unsupported": 14
+    },
+    {
+      "fail": 1,
+      "false_alarm_combined": 0,
+      "false_alarm_current": 0,
+      "false_alarm_per_work": 0,
+      "false_alarm_probe": 0,
+      "false_alarm_support": 0,
+      "false_alarm_total": 0,
+      "miss_combined": 0,
+      "miss_current": 0,
+      "miss_per_work": 1,
+      "miss_point": 0,
+      "miss_point_at_cap": 0,
+      "miss_probe": 0,
+      "miss_support": 1,
+      "miss_total": 1,
+      "n": 16,
+      "pass": 1,
+      "point_calls": 20,
+      "probe_calls": 19,
+      "source": "external",
+      "split": "holdout-eng",
+      "unsupported": 14
+    }
+  ]
+}

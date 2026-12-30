@@ -1,0 +1,1 @@
+"""ShareCheck test suite."""

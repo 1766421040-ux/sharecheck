@@ -1,0 +1,593 @@
+{
+  "post_hoc": true,
+  "rows": [
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 2,
+          "current_agreement": true,
+          "first_difference": null,
+          "method": "all",
+          "path": [],
+          "planned_screens": 1,
+          "replays": 0,
+          "rounds": 1,
+          "status": "inconclusive",
+          "steps": 0,
+          "witness": null
+        },
+        "blocks": {
+          "block_sizes": [
+            135,
+            7,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 15,
+          "current_agreement": true,
+          "first_difference": {
+            "mask": "block/0/bit/4",
+            "n": 64
+          },
+          "method": "blocks",
+          "path": [
+            {
+              "keep": "left",
+              "left": 32,
+              "right": 32
+            },
+            {
+              "keep": "left",
+              "left": 16,
+              "right": 16
+            },
+            {
+              "keep": "right",
+              "left": 8,
+              "right": 8
+            },
+            {
+              "keep": "left",
+              "left": 4,
+              "right": 4
+            },
+            {
+              "keep": "left",
+              "left": 2,
+              "right": 2
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 71,
+          "replays": 1,
+          "rounds": 7,
+          "status": "counterexample",
+          "steps": 6,
+          "witness": {
+            "citations": 1,
+            "groups": [
+              {
+                "actual_after": "1",
+                "actual_before": "1",
+                "actual_delta": "0",
+                "actual_present": true,
+                "expected_after": "2",
+                "expected_before": "1",
+                "expected_delta": "1",
+                "expected_present": true,
+                "institution_id": "I1328775524"
+              },
+              {
+                "actual_after": "2",
+                "actual_before": "1",
+                "actual_delta": "1",
+                "actual_present": true,
+                "expected_after": "1",
+                "expected_before": "1",
+                "expected_delta": "0",
+                "expected_present": true,
+                "institution_id": "I4405260563"
+              }
+            ],
+            "work_id": "W4393454990"
+          }
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 9,
+          "current_agreement": true,
+          "first_difference": {
+            "mask": "code/0",
+            "n": 100
+          },
+          "method": "code",
+          "path": [
+            {
+              "keep": "left",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "right",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 7
+            },
+            {
+              "keep": "right",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 2
+            }
+          ],
+          "planned_screens": 8,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 6,
+          "witness": {
+            "citations": 1,
+            "groups": [
+              {
+                "actual_after": "1",
+                "actual_before": "1",
+                "actual_delta": "0",
+                "actual_present": true,
+                "expected_after": "2",
+                "expected_before": "1",
+                "expected_delta": "1",
+                "expected_present": true,
+                "institution_id": "I1328775524"
+              },
+              {
+                "actual_after": "2",
+                "actual_before": "1",
+                "actual_delta": "1",
+                "actual_present": true,
+                "expected_after": "1",
+                "expected_before": "1",
+                "expected_delta": "0",
+                "expected_present": true,
+                "institution_id": "I4405260563"
+              }
+            ],
+            "work_id": "W4393454990"
+          }
+        }
+      },
+      "id": "swap_same_count",
+      "policy": "equal",
+      "split": "dev",
+      "sql_sha256": "528b42f0e21d3bc20c474c93267fa34ff493dec18a2c994eed592ef2e86ad541",
+      "status": "fail"
+    },
+    {
+      "by_method": {
+        "all": {
+          "block_sizes": [],
+          "calls": 11,
+          "current_agreement": true,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "all",
+          "path": [
+            {
+              "keep": "right",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "right",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "right",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 1,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 8,
+          "witness": {
+            "citations": 0,
+            "groups": [
+              {
+                "actual_after": "340",
+                "actual_before": "340",
+                "actual_delta": "0",
+                "actual_present": true,
+                "expected_after": "341",
+                "expected_before": "340",
+                "expected_delta": "1",
+                "expected_present": true,
+                "institution_id": "__UNKNOWN__"
+              }
+            ],
+            "work_id": "W4410456934"
+          }
+        },
+        "blocks": {
+          "block_sizes": [
+            135,
+            7,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "calls": 11,
+          "current_agreement": true,
+          "first_difference": {
+            "mask": "all",
+            "n": 200
+          },
+          "method": "blocks",
+          "path": [
+            {
+              "keep": "right",
+              "left": 100,
+              "right": 100
+            },
+            {
+              "keep": "right",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "left",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "right",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "left",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 71,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 8,
+          "witness": {
+            "citations": 0,
+            "groups": [
+              {
+                "actual_after": "340",
+                "actual_before": "340",
+                "actual_delta": "0",
+                "actual_present": true,
+                "expected_after": "341",
+                "expected_before": "340",
+                "expected_delta": "1",
+                "expected_present": true,
+                "institution_id": "__UNKNOWN__"
+              }
+            ],
+            "work_id": "W4410456934"
+          }
+        },
+        "code": {
+          "block_sizes": [],
+          "calls": 10,
+          "current_agreement": true,
+          "first_difference": {
+            "mask": "code/0",
+            "n": 100
+          },
+          "method": "code",
+          "path": [
+            {
+              "keep": "right",
+              "left": 50,
+              "right": 50
+            },
+            {
+              "keep": "right",
+              "left": 25,
+              "right": 25
+            },
+            {
+              "keep": "left",
+              "left": 12,
+              "right": 13
+            },
+            {
+              "keep": "left",
+              "left": 6,
+              "right": 6
+            },
+            {
+              "keep": "right",
+              "left": 3,
+              "right": 3
+            },
+            {
+              "keep": "right",
+              "left": 1,
+              "right": 2
+            },
+            {
+              "keep": "left",
+              "left": 1,
+              "right": 1
+            }
+          ],
+          "planned_screens": 8,
+          "replays": 1,
+          "rounds": 1,
+          "status": "counterexample",
+          "steps": 7,
+          "witness": {
+            "citations": 0,
+            "groups": [
+              {
+                "actual_after": "340",
+                "actual_before": "340",
+                "actual_delta": "0",
+                "actual_present": true,
+                "expected_after": "341",
+                "expected_before": "340",
+                "expected_delta": "1",
+                "expected_present": true,
+                "institution_id": "__UNKNOWN__"
+              }
+            ],
+            "work_id": "W4410456934"
+          }
+        }
+      },
+      "id": "lose_zero",
+      "policy": "full",
+      "split": "dev",
+      "sql_sha256": "5bb872ec706cfbdd513b55d94f845a19365738789a345385e962306c058d4332",
+      "status": "fail"
+    }
+  ],
+  "schema": "sharecheck.deterministic_comparison.v1",
+  "snapshots": [
+    {
+      "field_id": "17",
+      "id": "dev",
+      "n_byline": 719,
+      "n_empty": 2,
+      "n_missing": 58,
+      "n_multi": 29,
+      "n_organizations": 65,
+      "n_works": 200,
+      "n_zero": 64,
+      "sha256": "9d84076f701a0faf27b9d5fabc9f4b74ce8b028dcb6fb61f21092c582dce0905",
+      "source_url": "https://api.openalex.org/works?filter=publication_year%3A2024%2Ctype%3Aarticle%2Ctopics.field.id%3A17&select=id%2Cpublication_year%2Ccited_by_count%2Cinstitutions_distinct_count%2Cis_authors_truncated%2Cauthorships%2Ctopics&sample=200&seed=127&per_page=200",
+      "year": 2024
+    }
+  ],
+  "source": "hand_stress",
+  "summary": [
+    {
+      "basis_calls": 201,
+      "by_method": {
+        "all": {
+          "calls": 13,
+          "fail_calls": 13,
+          "false_positive": 0,
+          "max_screens": 1,
+          "miss_both": 1,
+          "miss_witness": 1,
+          "pass_calls": 0,
+          "replays": 1,
+          "rounds": 2,
+          "steps": 8
+        },
+        "blocks": {
+          "calls": 26,
+          "fail_calls": 26,
+          "false_positive": 0,
+          "max_screens": 71,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 0,
+          "replays": 2,
+          "rounds": 8,
+          "steps": 14
+        },
+        "code": {
+          "calls": 19,
+          "fail_calls": 19,
+          "false_positive": 0,
+          "max_screens": 8,
+          "miss_both": 0,
+          "miss_witness": 0,
+          "pass_calls": 0,
+          "replays": 2,
+          "rounds": 2,
+          "steps": 13
+        }
+      },
+      "fail": 2,
+      "max_support": 60,
+      "n": 2,
+      "pass": 0,
+      "split": "dev",
+      "unsupported": 0
+    }
+  ]
+}
